@@ -2,7 +2,18 @@
 
 import Image from "next/image";
 import { useEffect, useRef } from "react";
+import { preload } from "react-dom";
 import type { SceneStore } from "@/components/sceneStore";
+
+/*
+ * Photo aérienne = élément LCP de l'accueil. Le site est servi sans
+ * optimiseur d'images (Cloudflare Workers, `unoptimized`) : on fournit donc
+ * nous-mêmes des tailles adaptées, sinon le mobile télécharge 700 Ko.
+ */
+const PARCEL_SRC = "/house/parcelle-1280.webp";
+const PARCEL_SRCSET =
+  "/house/parcelle-828.webp 828w, /house/parcelle-1280.webp 1280w, /house/parcelle-1920.webp 1920w, /house/parcelle.webp 2688w";
+const PARCEL_SIZES = "(max-width: 768px) 135vw, 58vw";
 
 /**
  * Scène photoréaliste fixe derrière la page, en deux actes :
@@ -67,6 +78,25 @@ export function HousePhotoStack({
   const labelRef = useRef<HTMLSpanElement>(null);
   const counterRef = useRef<HTMLSpanElement>(null);
   const chapterRef = useRef(-1);
+
+  // Préchargement prioritaire de l'image LCP, émis dans le <head> au rendu serveur.
+  preload(PARCEL_SRC, { as: "image", imageSrcSet: PARCEL_SRCSET, imageSizes: PARCEL_SIZES, fetchPriority: "high" });
+
+  // La vidéo (4,7 Mo) ne doit pas concurrencer l'image LCP : on ne charge que
+  // ses métadonnées au départ, puis tout le fichier une fois la page chargée.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return undefined;
+    const upgrade = () => {
+      video.preload = "auto";
+    };
+    if (document.readyState === "complete") {
+      upgrade();
+      return undefined;
+    }
+    window.addEventListener("load", upgrade, { once: true });
+    return () => window.removeEventListener("load", upgrade);
+  }, [reduced]);
 
   // Tracé du contour à l'arrivée : une courte animation, puis il reste en place.
   useEffect(() => {
@@ -166,14 +196,15 @@ export function HousePhotoStack({
       <div ref={dollyRef} className="house-photo-mask absolute inset-0 will-change-transform">
         {/* Acte 1 : parcelle réelle vue du ciel, contour tracé par-dessus. */}
         <div ref={aerialRef} className="absolute inset-0">
-          <Image
-            src="/house/parcelle.webp"
+          {/* eslint-disable-next-line @next/next/no-img-element -- srcset manuel : pas d'optimiseur d'images sur Workers */}
+          <img
+            src={PARCEL_SRC}
+            srcSet={PARCEL_SRCSET}
+            sizes={PARCEL_SIZES}
             alt=""
-            fill
-            sizes="(max-width: 768px) 135vw, 58vw"
-            unoptimized
-            className="object-cover"
-            priority
+            fetchPriority="high"
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover"
           />
           <svg
             className="absolute inset-0 h-full w-full"
@@ -209,7 +240,7 @@ export function HousePhotoStack({
               poster="/house/stage-1.webp"
               muted
               playsInline
-              preload="auto"
+              preload="metadata"
               disablePictureInPicture
               tabIndex={-1}
             />
