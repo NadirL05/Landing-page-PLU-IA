@@ -197,7 +197,7 @@ export default function Home() {
                   Essai gratuit
                 </TrackedCta>
               </div>
-              <span className="mt-4 inline-block text-[13px]" style={{ color: "var(--ink-soft)" }}>Échange personnalisé autour de votre projet foncier.</span>
+              <span className="mt-4 inline-block text-[13px]" style={{ color: "var(--ink-soft)" }}>Rendez-vous : échange personnalisé autour de votre projet foncier.</span>
             </div>
 
             {/* Colonne laissée libre : la scène 3D fixe y passe (décalée à
@@ -447,7 +447,10 @@ export default function Home() {
                   <div className="mt-4 flex items-baseline gap-2">
                     <span className="font-display text-4xl font-normal xl:text-[32px]" style={{ color: "var(--ink)" }}>{plan.priceLabel}</span>
                   </div>
-                  <p className="mt-1.5 text-[12px] leading-snug" style={{ color: "var(--ink-soft)" }}>{PRICE_TAX_NOTICE}</p>
+                  {/* Mention fiscale inutile sur l'offre gratuite ; elle reste sous chaque prix payant. */}
+                  {plan.id === "FREE" ? null : (
+                    <p className="mt-1.5 text-[12px] leading-snug" style={{ color: "var(--ink-soft)" }}>{PRICE_TAX_NOTICE}</p>
+                  )}
                   <p className="mt-2 text-[13px]" style={{ color: "var(--ink-soft)" }}>{plan.tagline}</p>
                   <div className="mt-4 px-3 py-2 text-[13px]" style={{ background: "var(--brand-soft)", color: "var(--ink)" }}>
                     {plan.quotaLabel}

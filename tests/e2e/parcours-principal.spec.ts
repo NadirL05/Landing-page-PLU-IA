@@ -69,6 +69,8 @@ test.describe("Parcours principal — accueil", () => {
     await expect(trial).toHaveAttribute("href", APP_SIGNUP_URL);
     // Mention fiscale : franchise en base de TVA (art. 293 B du CGI).
     await expect(tarifs.getByText("Prix nets — TVA non applicable, article 293 B du code général des impôts.").first()).toBeVisible();
+    // Pas de mention fiscale sur les cartes : 3 offres payantes, pas la Découverte gratuite.
+    await expect(tarifs.getByText("Prix nets — TVA non applicable, article 293 B du code général des impôts.", { exact: true })).toHaveCount(3);
     await expect(page.getByText(/hors taxes|TVA 20 %/)).toHaveCount(0);
     // Deux souscriptions (Starter, Pro) + un contact (Entreprise).
     const subscribe = tarifs.getByRole("link", { name: "Souscrire" });
