@@ -3,7 +3,7 @@ Cadrage validé par Nadir le 2026-10-20 (« je valide », dans le chat).
 [À CONFIRMER] restants au moment de la validation (bloquent seulement l'étape qui en dépend) :
 1. Cibles (marchands de biens / développeurs fonciers / architectes) et segment prioritaire. (PRD)
 2. Prix de config/plans.ts identiques à sas-plu-3d/src/config/plans.ts. (PRD)
-3. Offre Découverte encore active côté app. (PRD)
+3. Offre Découverte encore active côté app. (PRD) — tranché, voir plus bas.
 4. Valeurs cibles et échéances des indicateurs (RDV, souscriptions, abonnements, indexation, GEO). (PRD)
 5. Activer preserveQuery sur les CTA vers l'app. (PRD, plan D4)
 6. URL de la page LinkedIn Fonciable pour Organization.sameAs. (PRD, plan D3)
@@ -21,4 +21,4 @@ Cadrage validé par Nadir le 2026-10-20 (« je valide », dans le chat).
 
 Tranché depuis la validation :
 - Item 9 (slug, H1 et exemple réel de la page PLU) : tranché le 20/10 par Nadir (`/analyse-plu-parcelle`, H1 validé, exemple réel du refus de Nantes PC0441092600175).
-- Item 3 (offre Découverte) : tranché le 21/10 par Nadir, offre gratuite retirée de la landing. Retrait côté app (`sas-plu-3d`) hors de ce dépôt.
+- Item 3 (offre Découverte) : tranché le 21/10 par Nadir, offre gratuite retirée de la landing. Retour de l'essai le 10/12/2026 (décision de Nadir, AGE-169) : l'application l'a rouvert le 04/12/2026 (2 analyses offertes au total, sans carte bancaire) et la landing l'affiche de nouveau (carte Découverte, boutons « Essayer gratuitement » / « Essai gratuit » vers `APP_SIGNUP_URL`, FAQ, JSON-LD, `llms.txt`).

@@ -8,7 +8,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { IconArrow, IconCheck, IconX } from "@/components/icons";
 import { TrackedCta } from "@/components/analytics/tracked-cta";
-import { BRAND_NAME, BRAND_URL, APP_URL } from "@/config/brand";
+import { BRAND_NAME, BRAND_URL, APP_URL, APP_SIGNUP_URL } from "@/config/brand";
 import { PUBLIC_PLAN_LIST, PRICE_TAX_NOTICE } from "@/config/plans";
 import { CALENDLY_URL, DATA_ATTRIBUTION, DISCLAIMER_SHORT } from "@/config/site-content";
 import { GUIDE_PAGES, SOLUTION_PAGES } from "@/config/solutions";
@@ -55,6 +55,14 @@ const softwareApplicationSchema = {
     const offer = { "@type": "Offer", name: plan.name };
     if (plan.id === "ENTERPRISE") {
       return { ...offer, description: "Tarification sur mesure selon les volumes et besoins." };
+    }
+    if (plan.id === "FREE") {
+      return {
+        ...offer,
+        description: "Essai gratuit : 2 analyses offertes au total, sans carte bancaire.",
+        price: "0",
+        priceCurrency: "EUR",
+      };
     }
     return {
       ...offer,
@@ -178,6 +186,15 @@ export default function Home() {
                 >
                   Prendre rendez-vous
                   <IconArrow />
+                </TrackedCta>
+                <TrackedCta
+                  href={APP_SIGNUP_URL}
+                  eventName="start_free_trial"
+                  eventParams={{ cta_location: "hero" }}
+                  className="btn-ghost inline-flex items-center gap-2 px-7 text-sm font-semibold"
+                  style={{ height: 52 }}
+                >
+                  Essai gratuit
                 </TrackedCta>
               </div>
               <span className="mt-4 inline-block text-[13px]" style={{ color: "var(--ink-soft)" }}>Échange personnalisé autour de votre projet foncier.</span>
@@ -413,11 +430,11 @@ export default function Home() {
               Un quota d&apos;analyses.<br />Pas de surprise.
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
-              Choisissez l&apos;offre adaptée à votre volume d&apos;analyses ou échangeons sur votre projet. Les quotas sont comptés sur une fenêtre glissante de 30 jours.
+              Choisissez l&apos;offre adaptée à votre volume d&apos;analyses ou échangeons sur votre projet. Les quotas des offres payantes sont comptés sur une fenêtre glissante de 30 jours ; l&apos;essai gratuit offre 2 analyses au total, non renouvelées.
             </p>
           </Reveal>
 
-          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-px sm:grid-cols-2 lg:grid-cols-3" style={{ background: "var(--line-strong)", border: "1px solid var(--line-strong)" }}>
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-px sm:grid-cols-2 xl:grid-cols-4" style={{ background: "var(--line-strong)", border: "1px solid var(--line-strong)" }}>
             {PUBLIC_PLAN_LIST.map((plan, i) => {
               return (
                 <Reveal key={plan.id} delay={i * 100} variant="up">
@@ -428,7 +445,7 @@ export default function Home() {
                   <div className="flex flex-1 flex-col p-7">
                   <div className="text-xs font-semibold uppercase tracking-[0.14em]" style={{ color: "var(--ink-soft)" }}>{plan.name}</div>
                   <div className="mt-4 flex items-baseline gap-2">
-                    <span className="font-display text-4xl font-normal" style={{ color: "var(--ink)" }}>{plan.priceLabel}</span>
+                    <span className="font-display text-4xl font-normal xl:text-[32px]" style={{ color: "var(--ink)" }}>{plan.priceLabel}</span>
                   </div>
                   <p className="mt-1.5 text-[12px] leading-snug" style={{ color: "var(--ink-soft)" }}>{PRICE_TAX_NOTICE}</p>
                   <p className="mt-2 text-[13px]" style={{ color: "var(--ink-soft)" }}>{plan.tagline}</p>
@@ -455,7 +472,16 @@ export default function Home() {
                       </li>
                     )}
                   </ul>
-                  {plan.id === "ENTERPRISE" ? (
+                  {plan.id === "FREE" ? (
+                    <TrackedCta
+                      href={APP_SIGNUP_URL}
+                      eventName="start_free_trial"
+                      eventParams={{ cta_location: "pricing", plan: plan.id }}
+                      className="btn-brand mt-7 flex h-11 w-full items-center justify-center text-sm font-medium"
+                    >
+                      Essayer gratuitement
+                    </TrackedCta>
+                  ) : plan.id === "ENTERPRISE" ? (
                     <TrackedCta
                       href={CALENDLY_URL}
                       eventName="book_demo"

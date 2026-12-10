@@ -9,6 +9,7 @@ export interface FaqItem {
 
 function faqPlanPrice(plan: (typeof PUBLIC_PLAN_LIST)[number]): string {
   if (plan.id === "ENTERPRISE") return "sur mesure";
+  if (plan.id === "FREE") return "gratuit, 2 analyses offertes au total, sans carte bancaire";
   return plan.priceLabel.replace(/\s*\/\s*/g, "/");
 }
 
