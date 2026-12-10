@@ -15,6 +15,13 @@
   "offers": [
     {
       "@type": "Offer",
+      "name": "Découverte",
+      "description": "Essai gratuit : 2 analyses offertes au total, sans carte bancaire.",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    {
+      "@type": "Offer",
       "name": "Starter",
       "price": "79",
       "priceCurrency": "EUR"

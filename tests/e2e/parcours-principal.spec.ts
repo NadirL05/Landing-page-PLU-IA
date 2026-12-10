@@ -1,3 +1,4 @@
+import { APP_SIGNUP_URL } from "../../config/brand";
 import { SOLUTION_PAGES } from "../../config/solutions";
 import { APP_URL, CALENDLY_URL, expect, readJsonLd, schemaTypes, test } from "./fixtures";
 
@@ -25,19 +26,20 @@ test.describe("Parcours principal — accueil", () => {
     expect(headers["x-content-type-options"]).toBe("nosniff");
   });
 
-  test("§3.3 JSON-LD : SoftwareApplication avec Starter 79 et Pro 199", async ({ page }) => {
+  test("§3.3 JSON-LD : SoftwareApplication avec Découverte 0, Starter 79 et Pro 199", async ({ page }) => {
     await page.goto("/");
     const blocks = await readJsonLd(page);
     expect(schemaTypes(blocks)).toContain("SoftwareApplication");
     const app = blocks.find(
       (b) => (b as Record<string, unknown>)["@type"] === "SoftwareApplication"
     ) as { offers: { name: string; price?: string }[] };
-    expect(app.offers.map((o) => o.name)).toEqual(["Starter", "Pro", "Entreprise"]);
+    expect(app.offers.map((o) => o.name)).toEqual(["Découverte", "Starter", "Pro", "Entreprise"]);
     const prices = Object.fromEntries(app.offers.map((o) => [o.name, o.price]));
     expect(prices.Starter).toBe("79");
     expect(prices.Pro).toBe("199");
-    // Aucune offre gratuite (offre retirée le 21/10/2026).
-    expect(app.offers.some((o) => o.price === "0")).toBe(false);
+    // Essai gratuit : seule l'offre Découverte est à 0 (retour de l'essai le 10/12/2026).
+    expect(prices.Découverte).toBe("0");
+    expect(app.offers.filter((o) => o.price === "0")).toHaveLength(1);
   });
 
   test("§3.4 sans consentement : aucun traceur GA ni Meta dans le DOM", async ({ page }) => {
@@ -47,7 +49,7 @@ test.describe("Parcours principal — accueil", () => {
     await expect(page.locator('script[src*="connect.facebook.net"]')).toHaveCount(0);
   });
 
-  test("§3.5 ancre Tarifs : section visible, 3 offres, aucune offre gratuite", async ({ page }) => {
+  test("§3.5 ancre Tarifs : section visible, 4 offres dont l'essai gratuit Découverte", async ({ page }) => {
     await page.goto("/");
     await page
       .getByRole("navigation", { name: "Navigation principale", exact: true })
@@ -56,11 +58,15 @@ test.describe("Parcours principal — accueil", () => {
     await expect(page).toHaveURL(/#tarifs$/);
     const tarifs = page.locator("#tarifs");
     await expect(tarifs).toBeInViewport();
-    for (const name of ["Starter", "Pro", "Entreprise"]) {
+    for (const name of ["Découverte", "Starter", "Pro", "Entreprise"]) {
       await expect(tarifs.getByText(name, { exact: true })).toHaveCount(1);
     }
-    await expect(tarifs.getByText("Découverte", { exact: true })).toHaveCount(0);
-    await expect(tarifs.getByText(/gratuit/i)).toHaveCount(0);
+    await expect(tarifs.getByText("2 analyses offertes (essai gratuit)", { exact: true })).toHaveCount(1);
+    await expect(tarifs.getByText(/fenêtre glissante de 30 jours/)).toContainText("l'essai gratuit offre 2 analyses au total");
+    // Essai gratuit : un seul CTA d'inscription, vers l'application.
+    const trial = tarifs.getByRole("link", { name: "Essayer gratuitement" });
+    await expect(trial).toHaveCount(1);
+    await expect(trial).toHaveAttribute("href", APP_SIGNUP_URL);
     // Mention fiscale : franchise en base de TVA (art. 293 B du CGI).
     await expect(tarifs.getByText("Prix nets — TVA non applicable, article 293 B du code général des impôts.").first()).toBeVisible();
     await expect(page.getByText(/hors taxes|TVA 20 %/)).toHaveCount(0);
@@ -84,6 +90,15 @@ test.describe("Parcours principal — accueil", () => {
     expect(stubbed).toContain(CALENDLY_URL);
     // L'onglet d'origine reste sur la landing.
     expect(new URL(page.url()).pathname).toBe("/");
+  });
+
+  test("§3.6b CTA hero « Essai gratuit » mène à la page d’inscription", async ({ page, stubbed }) => {
+    await page.goto("/");
+    const cta = page.getByRole("main").getByRole("link", { name: "Essai gratuit", exact: true }).first();
+    await expect(cta).toHaveAttribute("href", APP_SIGNUP_URL);
+    await cta.click();
+    await expect(page).toHaveURL(APP_SIGNUP_URL);
+    expect(stubbed).toContain(APP_SIGNUP_URL);
   });
 
   test("§3.7 « Souscrire » Pro mène à app.fonciable.fr/checkout/pro", async ({ page, stubbed }) => {
