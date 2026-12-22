@@ -32,7 +32,7 @@ export const ZONE_UB: MetierPageContent = {
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
   related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/surface-de-plancher", "/certificat-urbanisme"],
 
-  metaTitle: "Zone UB du PLU : c’est quoi, que peut-on construire ?",
+  metaTitle: "Zone UB du PLU : c’est quoi, que construire ?",
   metaDescription:
     "UB : souvent les quartiers qui prolongent le centre. Ce qu’on y construit dépend du PLU de la commune : exemples réels et règles à lire.",
   dateModified: "2026-10-30",

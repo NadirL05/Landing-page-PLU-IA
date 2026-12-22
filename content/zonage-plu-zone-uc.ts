@@ -33,7 +33,7 @@ export const ZONE_UC: MetierPageContent = {
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
   related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/division-parcellaire", "/dent-creuse", "/emprise-au-sol"],
 
-  metaTitle: "Zone UC du PLU : c’est quoi ? Pavillonnaire ou collectif",
+  metaTitle: "Zone UC du PLU : c’est quoi, que construire ?",
   metaDescription:
     "UC : souvent des quartiers moins denses que le centre, mais pas partout. Exemples réels et règles à lire avant de construire ou diviser.",
   dateModified: "2026-10-30",

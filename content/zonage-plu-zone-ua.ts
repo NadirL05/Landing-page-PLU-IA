@@ -37,7 +37,7 @@ export const ZONE_UA: MetierPageContent = {
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
   related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/emprise-au-sol", "/terrain-constructible"],
 
-  metaTitle: "Zone UA du PLU : c’est quoi, que peut-on construire ?",
+  metaTitle: "Zone UA du PLU : c’est quoi, que construire ?",
   metaDescription:
     "UA : souvent le centre ancien. Ce qu’on peut y construire dépend du règlement de la commune : exemples réels et où le lire.",
   dateModified: "2026-10-30",
