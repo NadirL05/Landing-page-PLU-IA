@@ -89,7 +89,7 @@ Relevées par `grep -rn "process\.env"` le 2026-10-20 :
 
 | Nom | Usage | Exposée au client |
 |---|---|---|
-| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | ID GA4 (`.trim()` obligatoire) | oui (publique par nature) |
+| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | ID GA4 (`.trim()` obligatoire) ; posé par `build:worker` pour la production (propriété « PLU-IA », `G-2VYCQX7XM0`) | oui (publique par nature) |
 | `NEXT_PUBLIC_GOOGLE_ADS_ID` | ID Google Ads | oui |
 | `NEXT_PUBLIC_META_PIXEL_ID` | ID Meta Pixel | oui |
 | `CI` | rend le plugin Sentry verbeux en CI | non |

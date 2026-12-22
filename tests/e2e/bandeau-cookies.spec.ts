@@ -30,3 +30,11 @@ for (const path of ["/", "/bilan-promoteur", "/dent-creuse"]) {
     expect(pageErrors.map((error) => error.message)).toEqual([]);
   });
 }
+
+test("CSP : Google Analytics peut envoyer ses mesures, y compris vers ses serveurs régionaux", async ({ page }) => {
+  const response = await page.goto("/");
+  const csp = response!.headers()["content-security-policy"];
+  const connect = csp.split(";").find((d) => d.trim().startsWith("connect-src"))!;
+  expect(connect).toContain("https://*.google-analytics.com");
+  expect(connect).toContain("https://*.analytics.google.com");
+});
