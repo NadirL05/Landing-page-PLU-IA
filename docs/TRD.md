@@ -6,14 +6,14 @@
 
 | Choix | Version (`package.json`) | Raison |
 |---|---|---|
-| Next.js App Router | `next` 16.3.1 | Pages pré-rendues (SSG) indexables, `metadata` API pour SEO, routes `sitemap.ts` / `opengraph-image.tsx` / route handlers statiques ; hébergement natif Vercel. [Lu : `x-nextjs-prerender: 1` en prod] |
+| Next.js App Router | `next` 16.5.1 | Pages pré-rendues (SSG) indexables, `metadata` API pour SEO, routes `sitemap.ts` / `opengraph-image.tsx` / route handlers statiques ; hébergement natif Vercel. [Lu : `x-nextjs-prerender: 1` en prod] |
 | React | 19.2.8 | Imposé par Next 16. |
 | TypeScript | ^5 | Contrats typés pour le contenu éditorial (`MetierPageContent`) et les plans. |
 | Tailwind CSS v4 | ^4 (`@tailwindcss/postcss`) | Styles utilitaires sans runtime ; tokens dans `app/globals.css`. |
 | three + @react-three/fiber | ^0.185.1 / ^9.7.0 | Scène 3D parcelle → maison au scroll (`components/PageScene.tsx`, `ParcelMassingScene.tsx`). |
 | framer-motion | ^14.1.0 | Animations d'apparition. [Déduit : composants `Reveal`, `MobileNav`] |
-| @sentry/nextjs | ^10.71.0 | Suivi d'erreurs client/serveur/edge + replays. |
-| ESLint 9 + eslint-config-next | 16.3.1 | Seul contrôle qualité automatisé aujourd'hui. |
+| @sentry/nextjs | ^10.78.0 | Suivi d'erreurs client/serveur/edge + replays. |
+| ESLint 9 + eslint-config-next | 16.5.1 | Seul contrôle qualité automatisé aujourd'hui. |
 | Polices | `next/font/google` (Instrument Serif, Plus Jakarta Sans, Space Mono) | Auto-hébergées au build → `font-src 'self'` suffit. |
 
 Attention [Lu : `AGENTS.md`] : Next 16 a des changements cassants ; lire `node_modules/next/dist/docs/` avant d'écrire du code.
@@ -119,7 +119,7 @@ Le DSN Sentry est écrit en dur dans 3 fichiers (valeur publique par conception,
 - Le CMP consentmanager est partagé avec 2 autres dépôts (hostia, hector) : toute modification de CSP/CMP doit être propagée. [Lu : `CLAUDE.md`]
 - Valeurs d'env Vercel à coller sans retour à la ligne (incident du 21/08). [Lu : `CLAUDE.md`]
 - CI GitHub Actions (`.github/workflows/ci.yml`, depuis le 2026-10-21) : lint, typecheck, build et E2E Playwright Chromium sur chaque PR et push sur `main`, sans secret ; voir `TESTING.md` §1. Le déploiement reste géré par Vercel.
-- `next` 16.3.1 est dans la plage vulnérable signalée par `npm audit` (voir `SECURITY.md`).
+- `next` 16.5.1 est dans la plage vulnérable signalée par `npm audit` (voir `SECURITY.md`).
 
 ## Démonstration Fonciable — remise en place du 21 octobre 2026
 
