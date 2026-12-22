@@ -35,7 +35,7 @@ export const ZONE_U: MetierPageContent = {
   slug: "/zonage-plu/zone-u",
   navLabel: "Zone U",
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
-  related: ["/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/zonage-plu/zone-au", "/zonage-plu/zone-a", "/zonage-plu/zone-n", "/terrain-constructible", "/emprise-au-sol"],
+  related: ["/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/zonage-plu/zone-au", "/zonage-plu/zone-a", "/zonage-plu/zone-n", "/terrain-constructible", "/emprise-au-sol", "/charge-fonciere", "/dent-creuse"],
 
   metaTitle: "Zone U du PLU : que veulent dire UA, UB et UC ?",
   metaDescription:
