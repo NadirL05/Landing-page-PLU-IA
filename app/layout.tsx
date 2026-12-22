@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Plus_Jakarta_Sans, Space_Mono } from "next/font/google";
+import Script from "next/script";
 import { ConsentGate } from "@/components/analytics/consent-gate";
 import { GoogleTag } from "@/components/analytics/google-tag";
 import { MetaPixel } from "@/components/analytics/meta-pixel";
@@ -93,22 +94,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
          * suivre la langue du navigateur (fallback EN sinon — paramètre
          * officiel `cmp_setlang`, doc consentmanager.net "client-side
          * configuration options"). Contenu statique, pas d'input externe.
-         * `async` : audit SEO 2026-08-21, le script synchrone faisait de la
-         * bannière elle-même l'élément LCP (render-blocking). Mode
-         * semi-automatique (pas d'interception DOM, cf. plus haut) : async
-         * n'affecte pas le fix Meta Pixel du 21/08.
          */}
         <script>{'window.cmp_setlang="FR";'}</script>
-        <script
-          async
-          type="text/javascript"
-          data-cmp-ab="1"
-          src="https://cdn.consentmanager.net/delivery/js/semiautomatic.min.js"
-          data-cmp-cdid="a9d3fcbcd2398"
-          data-cmp-host="a.delivery.consentmanager.net"
-          data-cmp-cdn="cdn.consentmanager.net"
-          data-cmp-codesrc="0"
-        />
       </head>
       <body>
         {/* Sans JS, la choréographie de scroll (composants Reveal) ne
@@ -129,6 +116,23 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <MetaPixel />
         </ConsentGate>
         {children}
+        {/*
+         * `afterInteractive` : le script n'est ajouté qu'après la reprise de la
+         * page par React. La bannière insère son conteneur dans <body> ; chargée
+         * plus tôt, elle provoquait une erreur d'hydratation (React #418, vue en
+         * ligne le 22/12/2026). Elle reste hors du chemin de rendu (audit SEO du
+         * 21/08 : le script synchrone faisait de la bannière l'élément LCP).
+         */}
+        <Script
+          id="consentmanager"
+          strategy="afterInteractive"
+          src="https://cdn.consentmanager.net/delivery/js/semiautomatic.min.js"
+          data-cmp-ab="1"
+          data-cmp-cdid="a9d3fcbcd2398"
+          data-cmp-host="a.delivery.consentmanager.net"
+          data-cmp-cdn="cdn.consentmanager.net"
+          data-cmp-codesrc="0"
+        />
       </body>
     </html>
   );
