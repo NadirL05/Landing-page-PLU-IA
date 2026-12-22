@@ -35,6 +35,7 @@ Fonciable est édité par AgentImpact (https://www.agentimpact.fr/). Ce site (fo
 
 ## Tarifs
 
+- Découverte — gratuit (essai) : 2 analyses offertes au total, sans carte bancaire, non renouvelées ; prospection foncière réservée aux abonnés (démonstration disponible), 1 territoire en veille, sans support par e-mail. Inscription depuis le bouton « Essai gratuit » de la page d’accueil.
 - Starter — 79 € / mois : 30 analyses / 30 jours, 3 scans de prospection foncière / mois, 3 territoires en veille, simulation de division d'un terrain, support par e-mail
 - Pro — 199 € / mois : tout Starter, plus étude de lotissement (lots à bâtir, voie nouvelle, variantes), espace d'équipe partagé, 100 analyses / 30 jours, 10 scans de prospection foncière / mois, 5 territoires en veille, support par e-mail prioritaire
 - Entreprise — sur mesure : volume d'analyses, scans et territoires adaptés, accompagnement à la prise en main

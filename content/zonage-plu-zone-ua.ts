@@ -35,17 +35,17 @@ export const ZONE_UA: MetierPageContent = {
   slug: "/zonage-plu/zone-ua",
   navLabel: "Zone UA",
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
-  related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/emprise-au-sol", "/terrain-constructible"],
+  related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/emprise-au-sol", "/terrain-constructible", "/charge-fonciere", "/dent-creuse"],
 
-  metaTitle: "Zone UA du PLU : définition et règles à lire",
+  metaTitle: "Zone UA du PLU : c’est quoi, que construire ?",
   metaDescription:
-    "Zone UA : secteur de la zone urbaine créé par chaque PLU, souvent le centre ancien. Ce que dit le code, exemples réels, où lire les règles de la commune.",
-  dateModified: "2026-10-30",
+    "UA : souvent le centre ancien. Ce qu’on peut y construire dépend du règlement de la commune : exemples réels et où le lire.",
+  dateModified: "2026-12-22",
 
   eyebrow: "Zonage PLU · zone urbaine · secteur UA",
   h1: "Zone UA du PLU : un secteur local, souvent le centre ancien",
   lede:
-    "« Zone UA » ne figure nulle part dans le code de l'urbanisme. C'est le nom qu'un plan local d'urbanisme donne à l'un des secteurs de sa zone urbaine, très souvent le centre ancien. Ce que l'on peut y construire dépend donc du règlement de la commune, et de lui seul. Cette page explique d'où vient ce nom, ce qu'il recouvre en pratique, des exemples réels relevés au Géoportail de l'Urbanisme, et comment lire les règles d'un secteur UA.",
+    "Que peut-on construire en zone UA ? Cela dépend du règlement du PLU de la commune : il fixe les usages admis et peut encadrer l’implantation, la hauteur, l’emprise au sol et le stationnement. « Zone UA » ne figure nulle part dans le code de l'urbanisme. C'est le nom qu'un plan local d'urbanisme donne à l'un des secteurs de sa zone urbaine, très souvent le centre ancien. Ce que l'on peut y construire dépend donc du règlement de la commune, et de lui seul. Cette page explique d'où vient ce nom, ce qu'il recouvre en pratique, des exemples réels relevés au Géoportail de l'Urbanisme, et comment lire les règles d'un secteur UA.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   ctaNote: "Parlons d'une parcelle en centre ancien.",
 

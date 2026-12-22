@@ -17,6 +17,11 @@
  *
  * 2026-10-24 : grille définitive (décision de Nadir) : Starter 79 €/mois
  * (30 analyses, 3 scans, 3 veilles), Pro 199 €/mois. Ne plus y toucher.
+ *
+ * 2026-12-10 : retour de l'essai gratuit (décision de Nadir, cadrage AGE-169).
+ * L'application l'a rouvert le 2026-12-04 (sas-plu-3d/docs/essai-gratuit.md) :
+ * plan Découverte (id FREE), 2 analyses offertes AU TOTAL, sans carte bancaire.
+ * Starter, Pro et Entreprise sont inchangés.
  */
 
 export interface PlanFeature {
@@ -26,7 +31,7 @@ export interface PlanFeature {
 }
 
 export interface Plan {
-  id: "STARTER" | "PRO" | "ENTERPRISE";
+  id: "FREE" | "STARTER" | "PRO" | "ENTERPRISE";
   name: string;
   tagline: string;
   priceLabel: string;
@@ -62,6 +67,23 @@ const CORE_FEATURES: PlanFeature[] = [
  * côté application (sas-plu-3d, hasProCapabilities).
  */
 export const PLAN_LIST: readonly Plan[] = [
+  {
+    id: "FREE",
+    name: "Découverte",
+    tagline: "Essai gratuit : 2 analyses offertes, sans carte bancaire.",
+    priceLabel: "Gratuit",
+    // Total à vie par compte, jamais renouvelé (pas de fenêtre de 30 jours).
+    quotaLabel: "2 analyses offertes (essai gratuit)",
+    retentionLabel: "Conservation de vos analyses sans limite de durée",
+    features: [
+      ...CORE_FEATURES,
+      { label: "Prospection foncière (scan de gisement)", included: false, note: "réservée aux abonnés, démonstration disponible" },
+      { label: "Veille territoriale", included: true, note: "1 territoire surveillé" },
+      { label: "Étude de lotissement : lots à bâtir, voie nouvelle, variantes", included: false },
+      { label: "Espace d'équipe partagé avec vos collaborateurs", included: false },
+      { label: "Support par e-mail", included: false },
+    ],
+  },
   {
     id: "STARTER",
     name: "Starter",

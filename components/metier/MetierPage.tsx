@@ -108,6 +108,11 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   {content.ctaPrimaryLabel}
                   <IconArrow />
                 </TrackedCta>
+                {content.download ? (
+                  <a href="#modele-excel" className="inline-flex items-center px-2 py-3 text-sm font-semibold underline underline-offset-4" style={{ color: "var(--ink)" }}>
+                    Télécharger le modèle Excel gratuit
+                  </a>
+                ) : null}
               </div>
               <span className="mt-4 inline-block text-[13px]" style={{ color: "var(--ink-soft)" }}>{content.ctaNote}</span>
             </Reveal>

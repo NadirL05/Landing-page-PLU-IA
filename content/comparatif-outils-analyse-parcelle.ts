@@ -42,7 +42,7 @@ import type { MetierPageContent } from "@/components/metier/types";
  * Affirmations sur Fonciable : uniquement ce qui est déjà publié sur
  * fonciable.fr (content/analyse-plu-parcelle.ts et ses preuves
  * docs/PREUVES-page-analyse-plu.md, public/llms.txt) et config/plans.ts
- * (Starter 79 €/mois, Pro 199 €/mois, Entreprise sur mesure, PRICE_TAX_NOTICE).
+ * (Découverte gratuite : 2 analyses ; Starter 79 €/mois, Pro 199 €/mois, Entreprise sur mesure, PRICE_TAX_NOTICE).
  */
 export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
   slug: "/comparatif-outils-analyse-parcelle",
@@ -76,7 +76,7 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
           "Promoteurs, marchands de biens, architectes et professionnels de l'immobilier",
           "Zone et règles du PLU avec leur source, enveloppe constructible théorique en 3D, servitudes publiées, risques, comparables DVF, bilan promoteur, export PDF",
           "Cadastre IGN (API Carto), Géoportail de l'Urbanisme, DVF, Géorisques, servitudes (API Carto GPU), Base Adresse Nationale",
-          "Starter 79 € / mois, Pro 199 € / mois, Entreprise sur mesure ; prix nets, TVA non applicable (art. 293 B du CGI)",
+          "Essai gratuit de 2 analyses (sans carte bancaire), puis Starter 79 € / mois, Pro 199 € / mois, Entreprise sur mesure ; prix nets, TVA non applicable (art. 293 B du CGI)",
         ],
       },
       {
@@ -312,7 +312,7 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
     },
     {
       q: "Quel est le prix d'un outil d'analyse de parcelle ?",
-      a: "Selon leurs sites au 27 octobre 2026 : le Géoportail de l'Urbanisme et France Cadastre sont gratuits, LandUp est gratuit pour le propriétaire, Terranota affiche une grille à l'acte, Kel Foncier n'indique pas de prix, Fonciable est à 79 € ou 199 € par mois (prix nets, TVA non applicable).",
+      a: "Selon leurs sites au 27 octobre 2026 : le Géoportail de l'Urbanisme et France Cadastre sont gratuits, LandUp est gratuit pour le propriétaire, Terranota affiche une grille à l'acte, Kel Foncier n'indique pas de prix, Fonciable offre 2 analyses d'essai gratuites, puis coûte 79 € ou 199 € par mois (prix nets, TVA non applicable).",
     },
     {
       q: "Qui publie ce comparatif ?",

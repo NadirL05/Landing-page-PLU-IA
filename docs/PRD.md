@@ -96,11 +96,12 @@ Copie d'affichage de `config/plans.ts` (source de vérité : `sas-plu-3d/src/con
 
 | Plan | Prix affiché | Quota | Prospection | Veille | Support e-mail | Affiché sur la landing |
 |---|---|---|---|---|---|---|
+| Découverte (FREE) | Gratuit | 2 analyses offertes au total (non renouvelées) | non incluse (réservée aux abonnés, démonstration) | 1 territoire | non | Oui (CTA « Essayer gratuitement » → `APP_SIGNUP_URL`) |
 | Starter | 79 € / mois | 30 analyses / 30 j | 3 scans / mois | 3 territoires | oui | Oui |
 | Pro | 199 € / mois | 100 analyses / 30 j | 10 scans / mois | 5 territoires | oui | Oui |
 | Entreprise | Sur mesure | sur mesure | sur demande | sur demande | oui | Oui (CTA Calendly) |
 
-Modèle : abonnement mensuel SaaS vendu sur `app.fonciable.fr` (checkout Stripe côté app). Trois offres seulement : Starter 79 €/mois, Pro 199 €/mois, Entreprise sur devis. L'offre gratuite a été retirée le 21/10/2026 (décision de Nadir) : plus aucune mention sur la landing, la FAQ, le JSON-LD ni `llms.txt`. Retrait de l'offre gratuite côté app (`sas-plu-3d`) : hors de ce dépôt, **[À CONFIRMER]**.
+Modèle : abonnement mensuel SaaS vendu sur `app.fonciable.fr` (checkout Stripe côté app). Quatre offres : Découverte (essai gratuit : 2 analyses offertes au total, sans carte bancaire, jamais renouvelées), Starter 79 €/mois, Pro 199 €/mois, Entreprise sur devis. Historique : l'offre gratuite avait été retirée le 21/10/2026 ; l'application a rouvert l'essai le 04/12/2026 (`sas-plu-3d/docs/essai-gratuit.md`) et Nadir a validé son retour sur la landing le 10/12/2026 (AGE-169). Affichage : carte Découverte en tête de la grille tarifaire, boutons « Essayer gratuitement » (tarifs) et « Essai gratuit » (haut de l'accueil) vers `APP_SIGNUP_URL`, FAQ, JSON-LD (offre à 0 EUR) et `llms.txt` alignés. Les quotas payants restent comptés sur une fenêtre glissante de 30 jours ; l'essai est un total. L'inscription dépend du réglage Clerk « Access mode » de l'app (Open), hors de ce dépôt : **[À CONFIRMER]** avant mise en production de la landing.
 
 ## 7. Indicateurs de succès (mesurables)
 
@@ -118,7 +119,7 @@ Aucune donnée GA4/GSC/Calendly n'est accessible depuis ce dépôt → toutes le
 ## 8. Hypothèses à valider
 
 1. Les acheteurs cherchent avec le vocabulaire « analyse PLU », « constructibilité », « IA » (proxy SERP non localisé, sans volumes) → à confirmer par GSC sous 4-6 semaines.
-2. La prise de rendez-vous convertit mieux que les anciens CTA d'essai (le commit `a51b4fc` les a remplacés par la prise de RDV ; l'offre gratuite est retirée depuis le 21/10/2026) — **[À CONFIRMER]** par les chiffres.
+2. La prise de rendez-vous convertit mieux que les anciens CTA d'essai (le commit `a51b4fc` les a remplacés par la prise de RDV ; l'offre gratuite, retirée le 21/10/2026, est de retour depuis le 10/12/2026 : comparer RDV et inscriptions à l'essai via l'événement GA4 `start_free_trial`) — **[À CONFIRMER]** par les chiffres.
 3. Les personas marchand de biens / développeur foncier / architecte sont pertinents — **[À CONFIRMER]**.
 4. Les prix de `config/plans.ts` sont identiques à la source de vérité `sas-plu-3d` — **[À CONFIRMER]**.
 5. Une page métier dédiée améliore la visibilité sur « analyse PLU parcelle » (à mesurer par GSC + panel GEO).

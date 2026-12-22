@@ -2,6 +2,16 @@
 
 Journal des changements SEO de la landing. Une entrée par lot, la plus récente en haut.
 
+## 2026-12-10 — branche `age-169-essai-gratuit-vitrine` (retour de l'essai gratuit, AGE-169)
+
+Décision de Nadir le 10/12/2026. Non déployé : merge et mise en production par Nadir.
+
+| Thème | Fichiers | Changement | Retour arrière |
+|---|---|---|---|
+| Offres / JSON-LD | `config/plans.ts`, `app/page.tsx`, `public/schema/software-application.json` | Offre « Découverte » (price 0 EUR) en tête des offers du `SoftwareApplication` | revert du commit |
+| FAQ | `components/FaqSection.tsx`, `public/schema/faq.json` | « Combien ça coûte ? » mentionne l'essai gratuit (2 analyses offertes, sans carte bancaire) | revert du commit |
+| Découverte GEO | `public/llms.txt`, `content/comparatif-outils-analyse-parcelle.ts` | Offre Découverte ajoutée aux tarifs ; ligne prix et FAQ du comparatif alignées | revert du commit |
+
 ## 2026-11-03 — branche `content/charge-fonciere-zone-u` (Search Console, 28 j au 01/11, kit RosoAI V4, mission « amélioration »)
 
 Accord de Nadir le 03/11. Non déployé : merge et mise en production par Nadir.
