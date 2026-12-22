@@ -31,17 +31,17 @@ export const ZONE_UC: MetierPageContent = {
   slug: "/zonage-plu/zone-uc",
   navLabel: "Zone UC",
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
-  related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/division-parcellaire", "/dent-creuse", "/emprise-au-sol"],
+  related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/division-parcellaire", "/dent-creuse", "/emprise-au-sol", "/charge-fonciere", "/dent-creuse"],
 
   metaTitle: "Zone UC du PLU : c’est quoi, que construire ?",
   metaDescription:
     "UC : souvent des quartiers moins denses que le centre, mais pas partout. Exemples réels et règles à lire avant de construire ou diviser.",
-  dateModified: "2026-10-30",
+  dateModified: "2026-12-22",
 
   eyebrow: "Zonage PLU · zone urbaine · secteur UC",
   h1: "Zone UC du PLU : un nom, des tissus urbains très différents",
   lede:
-    "Dans de nombreux PLU, la zone UC désigne des quartiers résidentiels plus récents et moins denses que le centre, souvent pavillonnaires. Dans d'autres, le même nom couvre des immeubles collectifs denses ou des quartiers mixtes. Le code de l'urbanisme ne tranche pas : UC est un secteur que chaque PLU crée et réglemente. Voici comment l'identifier, ce qu'il recouvre dans des documents réels, et ce qu'il faut lire avant un projet de construction ou de division.",
+    "Que peut-on construire en zone UC ? Cela dépend du règlement du PLU de la commune : il fixe les usages admis et peut encadrer l’implantation, la hauteur, l’emprise au sol et le stationnement. Dans de nombreux PLU, la zone UC désigne des quartiers résidentiels plus récents et moins denses que le centre, souvent pavillonnaires. Dans d'autres, le même nom couvre des immeubles collectifs denses ou des quartiers mixtes. Le code de l'urbanisme ne tranche pas : UC est un secteur que chaque PLU crée et réglemente. Voici comment l'identifier, ce qu'il recouvre dans des documents réels, et ce qu'il faut lire avant un projet de construction ou de division.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   ctaNote: "Parlons d'une parcelle en zone UC.",
 

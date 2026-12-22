@@ -30,17 +30,17 @@ export const ZONE_UB: MetierPageContent = {
   slug: "/zonage-plu/zone-ub",
   navLabel: "Zone UB",
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
-  related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/surface-de-plancher", "/certificat-urbanisme"],
+  related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/surface-de-plancher", "/certificat-urbanisme", "/charge-fonciere", "/dent-creuse"],
 
   metaTitle: "Zone UB du PLU : c’est quoi, que construire ?",
   metaDescription:
     "UB : souvent les quartiers qui prolongent le centre. Ce qu’on y construit dépend du PLU de la commune : exemples réels et règles à lire.",
-  dateModified: "2026-10-30",
+  dateModified: "2026-12-22",
 
   eyebrow: "Zonage PLU · zone urbaine · secteur UB",
   h1: "Zone UB du PLU : définition, exemples réels et règles à lire",
   lede:
-    "Une zone UB est un secteur de la zone urbaine d'un plan local d'urbanisme. Le code de l'urbanisme ne la définit pas : c'est chaque PLU qui la crée, la délimite et lui donne ses règles. Très souvent, UB désigne les quartiers qui prolongent le centre ancien, mais pas toujours. Voici la définition juste, ce que recouvre UB dans des PLU réels, et la méthode pour lire les règles d'une parcelle classée UB.",
+    "Que peut-on construire en zone UB ? Cela dépend du règlement du PLU de la commune : il fixe les usages admis et peut encadrer l’implantation, la hauteur, l’emprise au sol et le stationnement. Une zone UB est un secteur de la zone urbaine d'un plan local d'urbanisme. Le code de l'urbanisme ne la définit pas : c'est chaque PLU qui la crée, la délimite et lui donne ses règles. Très souvent, UB désigne les quartiers qui prolongent le centre ancien, mais pas toujours. Voici la définition juste, ce que recouvre UB dans des PLU réels, et la méthode pour lire les règles d'une parcelle classée UB.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   ctaNote: "Parlons d'une parcelle en zone UB.",
 
