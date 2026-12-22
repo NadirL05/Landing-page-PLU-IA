@@ -45,9 +45,9 @@ export const CHARGE_FONCIERE: MetierPageContent = {
   navLabel: "Charge foncière",
   related: ["/bilan-promoteur", "/faisabilite-fonciere", "/analyse-plu-parcelle", "/terrain-constructible", "/prospection-fonciere", "/surface-de-plancher", "/prix-terrain-constructible"],
 
-  metaTitle: "Charge foncière : définition, formule et exemple",
+  metaTitle: "Charge foncière : définition, calcul et exemple",
   metaDescription:
-    "Charge foncière : définition, formule du compte à rebours, exemple chiffré fictif poste par poste, incidence foncière au m² et erreurs à éviter.",
+    "Le coût total du terrain d’une opération : formule du compte à rebours, exemple fictif chiffré, incidence au m² et modèle à télécharger.",
   dateModified: "2026-11-03",
 
   eyebrow: "Foncier · compte à rebours · incidence foncière",

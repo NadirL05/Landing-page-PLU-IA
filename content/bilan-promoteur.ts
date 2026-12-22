@@ -54,9 +54,9 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
   // Requête n° 1 du site en Search Console (19-27/10/2026) : « bilan
   // promoteur excel ». Title remanié le 2026-10-30 pour la placer en tête,
   // « en ligne » conservé.
-  metaTitle: "Bilan promoteur Excel gratuit et bilan en ligne",
+  metaTitle: "Bilan promoteur Excel gratuit à télécharger",
   metaDescription:
-    "Modèle de bilan promoteur Excel gratuit, sans inscription : compte à rebours, charge foncière, marge. La méthode, les postes et le bilan en ligne.",
+    "Modèle Excel gratuit, sans inscription : compte à rebours, charge foncière, marge. La méthode poste par poste et le bilan en ligne.",
   dateModified: "2026-10-30",
 
   eyebrow: "Recettes · dépenses · marge · charge foncière",
