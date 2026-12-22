@@ -42,9 +42,9 @@ export const DENT_CREUSE: MetierPageContent = {
   navLabel: "Dent creuse",
   related: ["/prospection-fonciere", "/division-parcellaire", "/zonage-plu", "/analyse-plu-parcelle", "/surface-de-plancher"],
 
-  metaTitle: "Dent creuse : définition et densification",
+  metaTitle: "Dent creuse en urbanisme : définition et repérage",
   metaDescription:
-    "Dent creuse : définition en urbanisme, place dans la densification et la sobriété foncière, comment repérer ces terrains et les pièges à éviter.",
+    "Qu’est-ce qu’une dent creuse ? Définition, lien avec la densification, comment repérer ces terrains et les pièges à éviter.",
   dateModified: "2026-10-26",
   article: { datePublished: "2026-10-26" },
 

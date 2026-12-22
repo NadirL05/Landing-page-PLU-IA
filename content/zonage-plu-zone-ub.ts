@@ -32,9 +32,9 @@ export const ZONE_UB: MetierPageContent = {
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
   related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/surface-de-plancher", "/certificat-urbanisme"],
 
-  metaTitle: "Zone UB du PLU : définition et exemples réels",
+  metaTitle: "Zone UB du PLU : c’est quoi, que peut-on construire ?",
   metaDescription:
-    "Zone UB, définition : un secteur de la zone urbaine nommé par chaque PLU, souvent les extensions du centre. Exemples réels et lecture du règlement local.",
+    "UB : souvent les quartiers qui prolongent le centre. Ce qu’on y construit dépend du PLU de la commune : exemples réels et règles à lire.",
   dateModified: "2026-10-30",
 
   eyebrow: "Zonage PLU · zone urbaine · secteur UB",

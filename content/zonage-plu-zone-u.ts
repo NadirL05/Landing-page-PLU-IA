@@ -37,9 +37,9 @@ export const ZONE_U: MetierPageContent = {
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
   related: ["/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/zonage-plu/zone-au", "/zonage-plu/zone-a", "/zonage-plu/zone-n", "/terrain-constructible", "/emprise-au-sol"],
 
-  metaTitle: "Zone U du PLU : définition, zones UA, UB et UC",
+  metaTitle: "Zone U du PLU : que veulent dire UA, UB et UC ?",
   metaDescription:
-    "Zone U du PLU : la définition du code (art. R151-18), puis les zones UA, UB et UC expliquées avec des exemples réels. Les règles varient selon la commune.",
+    "La zone U est la zone urbaine du PLU. Définition du code (art. R151-18), puis UA, UB et UC avec des exemples réels. Règles propres à chaque commune.",
   dateModified: "2026-11-03",
 
   eyebrow: "Zonage PLU · zone urbaine · UA · UB",
