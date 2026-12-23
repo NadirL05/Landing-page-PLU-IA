@@ -36,6 +36,8 @@ export const PROSPECTION_FONCIERE: MetierPageContent = {
   lede:
     "La prospection foncière consiste à faire remonter, sur un territoire donné, les terrains dont le potentiel constructible n'est pas encore consommé. Cette page explique la méthode, les données qu'elle mobilise et — surtout — les faux positifs qu'elle peut produire.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Essayer sur une parcelle",
+  trialNote: "Les scans de prospection sont réservés aux abonnés.",
   ctaNote: "Échangeons sur votre territoire de prospection.",
 
   problem: {

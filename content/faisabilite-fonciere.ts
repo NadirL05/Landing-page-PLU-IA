@@ -42,6 +42,7 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
   lede:
     "L'étude de faisabilité foncière répond à une seule question, le plus tôt possible : ce terrain peut-il porter une opération ? Cette page explique quelles informations réunir, comment les lire, et ce que Fonciable rassemble automatiquement à partir des données publiques.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Tester la faisabilité d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de vos questions de faisabilité.",
 
   problem: {

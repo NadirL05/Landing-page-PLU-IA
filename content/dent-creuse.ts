@@ -53,6 +53,8 @@ export const DENT_CREUSE: MetierPageContent = {
   lede:
     "Une dent creuse est un terrain non bâti, ou peu bâti, situé au milieu de constructions existantes. Ce n'est pas une catégorie juridique du code de l'urbanisme mais une expression d'usage, très employée depuis que la sobriété foncière pousse à construire dans l'enveloppe urbaine plutôt qu'en extension. Cette page explique la notion, son lien avec la densification, la façon de repérer ces terrains et ce que fait le moteur de gisement de Fonciable.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Essayer sur une parcelle",
+  trialNote: "Les scans de prospection sont réservés aux abonnés.",
   ctaNote: "Parlons d'un territoire où vous cherchez du foncier.",
 
   guide: {

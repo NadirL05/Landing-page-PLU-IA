@@ -53,6 +53,10 @@ export interface MetierPageContent {
   readonly h1: string;
   readonly lede: string;
   readonly ctaPrimaryLabel: string;
+  /** Bouton vers l'essai gratuit (APP_SIGNUP_URL), propre au sujet de la page. Ne promettre que ce que l'offre Découverte contient. */
+  readonly trialCtaLabel: string;
+  /** Précision sur l'essai quand la page parle d'une fonction réservée aux abonnés (scans de prospection). */
+  readonly trialNote?: string;
   /** Mention sous le bouton de prise de rendez-vous. */
   readonly ctaNote: string;
 
@@ -140,7 +144,7 @@ export interface MetierPageContent {
     readonly label: string;
     readonly format: string;
     readonly note: string;
-    /** Renvoi honnête vers l'application (sans promesse chiffrée). */
+    /** Renvoi honnête vers l'essai gratuit (sans promesse chiffrée). */
     readonly appCta?: { readonly text: string; readonly label: string };
   };
 

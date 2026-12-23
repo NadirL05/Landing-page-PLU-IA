@@ -42,6 +42,7 @@ export const ZONE_UB: MetierPageContent = {
   lede:
     "Que peut-on construire en zone UB ? Cela dépend du règlement du PLU de la commune : il fixe les usages admis et peut encadrer l’implantation, la hauteur, l’emprise au sol et le stationnement. Une zone UB est un secteur de la zone urbaine d'un plan local d'urbanisme. Le code de l'urbanisme ne la définit pas : c'est chaque PLU qui la crée, la délimite et lui donne ses règles. Très souvent, UB désigne les quartiers qui prolongent le centre ancien, mais pas toujours. Voici la définition juste, ce que recouvre UB dans des PLU réels, et la méthode pour lire les règles d'une parcelle classée UB.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'une parcelle en zone UB.",
 
   guide: {

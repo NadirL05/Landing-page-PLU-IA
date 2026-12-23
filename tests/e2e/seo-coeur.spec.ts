@@ -1,3 +1,5 @@
+import { APP_SIGNUP_URL } from "../../config/brand";
+import { FREE_TRIAL_TAGLINE } from "../../config/plans";
 import { ALL_EDITORIAL_PAGES, GUIDE_PAGES, ZONE_PAGES } from "../../config/solutions";
 import { BRAND_URL, expect, readJsonLd, schemaTypes, test } from "./fixtures";
 
@@ -22,7 +24,8 @@ test.describe("E1 — /bilan-promoteur", () => {
     const section = page.locator("section#modele-excel");
     await expect(section.getByRole("heading", { level: 2, name: "Télécharger le modèle de bilan promoteur Excel" })).toBeVisible();
     await expect(section.locator('a[href="/modeles/bilan-promoteur-exemple-fictif.xlsx"]')).toHaveAttribute("download", "");
-    await expect(section.locator('a[href="https://app.fonciable.fr"]')).toHaveCount(1);
+    const trial = section.getByRole("link", { name: "Essayer gratuitement sur une parcelle" });
+    await expect(trial).toHaveAttribute("href", APP_SIGNUP_URL);
     await expect(page.locator("#faq").getByText("Comment utiliser le modèle de bilan promoteur Excel ?")).toBeVisible();
 
     const file = await request.get("/modeles/bilan-promoteur-exemple-fictif.xlsx");
@@ -433,5 +436,40 @@ test.describe("K1 — /comparatif-outils-analyse-parcelle", () => {
     await expect(page.locator("main").getByText(/publié par l'éditeur de Fonciable/).first()).toBeVisible();
     await expect(table.locator("caption")).toContainText("27 octobre 2026");
     await expect(page.locator("main").getByText("Non indiqué sur son site ; essai gratuit de 48 h proposé")).toBeVisible();
+  });
+});
+
+test.describe("Essai gratuit sur les pages métier (M1)", () => {
+  test("chaque page propose l'essai en haut et en bas, à côté du rendez-vous, avec ses conditions", async ({ page }) => {
+    for (const { slug } of ALL_EDITORIAL_PAGES) {
+      await page.goto(slug, { waitUntil: "domcontentloaded" });
+      const hero = page.locator('main section[aria-labelledby="page-title"]');
+      const final = page.locator('main section[aria-labelledby="cta-heading"]');
+      for (const block of [hero, final]) {
+        await expect(block.getByRole("link", { name: "Prendre rendez-vous" }), slug).toHaveCount(1);
+        await expect(block.locator(`a[href="${APP_SIGNUP_URL}"]`), slug).toHaveCount(1);
+      }
+      await expect(hero.getByText(FREE_TRIAL_TAGLINE), slug).toHaveCount(1);
+      await expect(hero.getByRole("link", { name: "Voir les tarifs" }), slug).toHaveAttribute("href", "/#tarifs");
+    }
+  });
+
+  test("les pages de prospection disent que les scans sont réservés aux abonnés", async ({ page }) => {
+    for (const slug of ["/prospection-fonciere", "/dent-creuse"]) {
+      await page.goto(slug);
+      await expect(page.locator('main section[aria-labelledby="page-title"]')).toContainText("Les scans de prospection sont réservés aux abonnés");
+    }
+  });
+
+  test("à 320 px, les boutons ne font pas défiler la page en largeur", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 800 });
+    for (const slug of ["/", "/charge-fonciere", "/prix-terrain-constructible", "/bilan-promoteur", "/faisabilite-fonciere"]) {
+      await page.goto(slug);
+      const cta = page.locator(`main a[href="${APP_SIGNUP_URL}"]`).first();
+      const box = await cta.boundingBox();
+      expect(box, slug).not.toBeNull();
+      expect(box!.x + box!.width, slug).toBeLessThanOrEqual(320);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), slug).toBeLessThanOrEqual(320);
+    }
   });
 });

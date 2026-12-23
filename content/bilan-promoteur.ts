@@ -64,6 +64,7 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
   lede:
     "Le bilan promoteur dit si une opération immobilière tient debout : ce qu'elle rapportera, ce qu'elle coûtera, ce qu'il restera. Cette page détaille ses postes, la méthode du compte à rebours qui en tire le prix d'un terrain, propose un modèle Excel à télécharger, et explique ce que Fonciable calcule à partir des données publiques d'une parcelle.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Calculer le bilan d'une parcelle",
   ctaNote: "Échangeons sur vos hypothèses et votre opération.",
 
   guide: {
@@ -267,8 +268,8 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
     format: "Excel .xlsx, 3 onglets",
     note: "Gratuit, sans inscription, sans adresse e-mail. Formules simples (sommes, produits, divisions). Exemple fictif ; ni certificat d'urbanisme, ni avis financier.",
     appCta: {
-      text: "Le modèle se remplit à la main. Dans Fonciable, le bilan part de la parcelle : surface de plancher potentielle déduite des règles lues, prix de sortie appuyé sur les mutations DVF voisines, hypothèses de départ que vous remplacez par les vôtres. Les résultats restent à confirmer par les professionnels de l'opération.",
-      label: "Ouvrir l'application Fonciable",
+      text: "Envie de remplir ce bilan à partir des règles d'une vraie parcelle ? Fonciable le calcule depuis une adresse : surface de plancher potentielle déduite des règles lues, prix de sortie appuyé sur les mutations DVF voisines, hypothèses de départ que vous remplacez par les vôtres. Les résultats restent à confirmer par les professionnels de l'opération.",
+      label: "Essayer gratuitement sur une parcelle",
     },
   },
 

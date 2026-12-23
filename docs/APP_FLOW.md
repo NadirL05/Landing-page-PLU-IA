@@ -36,6 +36,7 @@ Sorties externes : Calendly (nouvel onglet), `app.fonciable.fr/dashboard`, `/che
 3. **Action**, au choix :
    - a. **Prendre rendez-vous** : clic sur un CTA Calendly (hero, milieu, tarif Entreprise, CTA final, pied de page) → événement `book_demo` (avec `cta_location`) → nouvel onglet Calendly. [Lu]
    - b. **Souscrire** Starter/Pro : clic « Souscrire » → `start_paid_checkout` (avec `plan`) → `app.fonciable.fr/checkout/{plan}` (checkout invité Stripe côté app). [Lu]
+   - b bis. **Essayer gratuitement** : bouton du haut de l'accueil, de la carte Découverte et, depuis le 23/12/2026, du haut et du bas de chaque page métier (plus le renvoi sous le modèle Excel) → `start_free_trial` (avec `cta_location` et `page`) → `app.fonciable.fr/sign-up`.
    - c. **Ouvrir l'application** : bouton d'en-tête / menu mobile / 404 → `app.fonciable.fr/dashboard` (non instrumenté). [Lu]
 4. **Fin du parcours landing** : la suite (créneau Calendly, compte Clerk, paiement Stripe) est hors dépôt.
 

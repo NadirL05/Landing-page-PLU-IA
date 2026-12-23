@@ -49,6 +49,7 @@ export const CERTIFICAT_URBANISME: MetierPageContent = {
   lede:
     "Le certificat d'urbanisme est un document gratuit, délivré au nom de la commune ou de l'État, qui indique les règles d'urbanisme applicables à un terrain et, s'il est opérationnel, si un projet précis y est réalisable. Il fige ces règles pendant dix-huit mois. Voici les deux types de certificat, les délais, la validité, ce qu'il garantit ou non, et ce qu'on peut vérifier avant.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Lire les règles d'une parcelle",
   ctaNote: "Parlons d'un terrain avant votre demande de certificat.",
 
   guide: {

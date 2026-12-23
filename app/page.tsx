@@ -171,7 +171,10 @@ export default function Home() {
               </h1>
 
               <p className="mt-8 max-w-xl text-[17px] leading-relaxed md:text-[19px]" style={{ color: "var(--ink-soft)" }}>
-                {BRAND_NAME} croise le cadastre IGN, le Géoportail de l&apos;Urbanisme, les transactions DVF et les risques Géorisques, puis en tire une enveloppe constructible maximale théorique et un bilan promoteur. Chaque résultat indique la source dont il provient.
+                {BRAND_NAME} croise le cadastre IGN, le Géoportail de l&apos;Urbanisme, les transactions DVF et les risques Géorisques, puis en tire une enveloppe constructible maximale théorique et un bilan promoteur.
+              </p>
+              <p className="mt-4 max-w-xl text-[15px] leading-relaxed md:text-[16px]" style={{ color: "var(--ink)" }}>
+                Chaque résultat indique la source dont il provient. Pour une règle lue dans le PLU, la page et l&apos;extrait du règlement sont cités quand ils sont disponibles. Une donnée manquante est signalée, jamais présentée comme une absence de contrainte.
               </p>
 
               <div className="mt-9 flex flex-wrap items-center gap-3">

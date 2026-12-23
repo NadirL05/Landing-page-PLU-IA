@@ -103,6 +103,13 @@ test.describe("Parcours principal — accueil", () => {
     expect(stubbed).toContain(APP_SIGNUP_URL);
   });
 
+  test("§3.6c le haut de l'accueil dit que la page et l'extrait du règlement sont cités", async ({ page }) => {
+    await page.goto("/");
+    const hero = page.locator("main section").first();
+    await expect(hero).toContainText("la page et l'extrait du règlement sont cités quand ils sont disponibles");
+    await expect(hero).toContainText("jamais présentée comme une absence de contrainte");
+  });
+
   test("§3.7 « Souscrire » Pro mène à app.fonciable.fr/checkout/pro", async ({ page, stubbed }) => {
     await page.goto("/#tarifs");
     const proCard = page

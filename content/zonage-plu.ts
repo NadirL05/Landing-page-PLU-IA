@@ -44,6 +44,7 @@ export const ZONAGE_PLU: MetierPageContent = {
   lede:
     "Le zonage du plan local d'urbanisme découpe la commune en zones, chacune avec ses règles. Le code de l'urbanisme fixe quatre familles de zones ; chaque commune les subdivise ensuite à sa façon. Cette page explique ce que dit le code, comment lire le nom d'une zone, comment trouver celle d'une parcelle, et ce que Fonciable en lit automatiquement.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de sa zone.",
 
   guide: {

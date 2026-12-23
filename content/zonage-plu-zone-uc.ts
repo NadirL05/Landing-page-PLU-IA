@@ -43,6 +43,7 @@ export const ZONE_UC: MetierPageContent = {
   lede:
     "Que peut-on construire en zone UC ? Cela dépend du règlement du PLU de la commune : il fixe les usages admis et peut encadrer l’implantation, la hauteur, l’emprise au sol et le stationnement. Dans de nombreux PLU, la zone UC désigne des quartiers résidentiels plus récents et moins denses que le centre, souvent pavillonnaires. Dans d'autres, le même nom couvre des immeubles collectifs denses ou des quartiers mixtes. Le code de l'urbanisme ne tranche pas : UC est un secteur que chaque PLU crée et réglemente. Voici comment l'identifier, ce qu'il recouvre dans des documents réels, et ce qu'il faut lire avant un projet de construction ou de division.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'une parcelle en zone UC.",
 
   guide: {

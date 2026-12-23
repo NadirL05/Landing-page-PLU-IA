@@ -37,6 +37,7 @@ export const ZONE_AU: MetierPageContent = {
   lede:
     "La zone AU accueille l'urbanisation future de la commune. Le code de l'urbanisme distingue deux situations : la zone ouverte, où l'on peut construire selon des conditions d'aménagement, et la zone fermée, qui attend une évolution du PLU. Voici la définition exacte, la lecture des appellations 1AU, 2AU ou AUa, et ce que Fonciable signale.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'un terrain en zone à urbaniser.",
 
   guide: {

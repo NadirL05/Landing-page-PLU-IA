@@ -47,6 +47,7 @@ export const ZONE_U: MetierPageContent = {
   lede:
     "La zone U est la zone urbaine du plan local d'urbanisme. Le code de l'urbanisme la définit en une phrase ; chaque commune la découpe ensuite en secteurs (UA, UB, UC…) aux règles différentes. Voici la définition exacte, la façon de lire ces secteurs, et ce qu'il reste à vérifier avant de construire.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'une parcelle en zone urbaine.",
 
   guide: {

@@ -2,6 +2,18 @@
 
 Journal des changements SEO de la landing. Une entrée par lot, la plus récente en haut.
 
+## 2026-12-23 — branche `seo/essai-guides-accueil-2026-12-23` (diagnostic de fonciable.fr du 23/12)
+
+Demande de Nadir le 23/12/2026. Merge par Nadir.
+
+| Thème | Fichiers | Changement | Retour arrière |
+|---|---|---|---|
+| Essai sur les pages métier | `components/metier/MetierPage.tsx`, `components/metier/types.ts`, `content/*.ts` | 21 pages : bouton vers l'essai (`APP_SIGNUP_URL`), libellé propre au sujet, en haut et en bas de page, à côté du rendez-vous ; conditions de l'essai et lien « Voir les tarifs » sous les boutons ; `/prospection-fonciere` et `/dent-creuse` précisent que les scans sont réservés aux abonnés ; `dateModified` inchangé (pas de changement éditorial) | revert du commit |
+| Accueil | `app/page.tsx`, `app/sitemap.ts` | Page et extrait du règlement cités, donnée manquante signalée : dit dans le premier bloc (preuves : `docs/PREUVES-page-analyse-plu.md`, AP.03) ; lastmod de l'accueil 2026-12-23 | revert du commit |
+| Modèle Excel | `content/bilan-promoteur.ts` | Le renvoi sous le téléchargement mène à l'inscription à l'essai, plus à la racine de l'application | revert du commit |
+
+À suivre dans GA4 : `start_free_trial` par `page` et `cta_location` (`hero`, `final_cta`, `download`), comparé à `book_demo`.
+
 ## 2026-12-10 — branche `age-169-essai-gratuit-vitrine` (retour de l'essai gratuit, AGE-169)
 
 Décision de Nadir le 10/12/2026. Non déployé : merge et mise en production par Nadir.

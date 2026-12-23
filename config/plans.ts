@@ -48,6 +48,9 @@ export interface Plan {
  */
 export const PRICE_TAX_NOTICE = "Prix nets — TVA non applicable, article 293 B du code général des impôts.";
 
+/** Phrase de l'essai gratuit, commune à la carte Découverte et aux boutons d'essai des pages métier. */
+export const FREE_TRIAL_TAGLINE = "Essai gratuit : 2 analyses offertes, sans carte bancaire.";
+
 const CORE_FEATURES: PlanFeature[] = [
   { label: "Analyse automatisée du PLU (zonage, règles, contraintes)", included: true },
   { label: "Bilan promoteur et étude de faisabilité financière", included: true },
@@ -70,7 +73,7 @@ export const PLAN_LIST: readonly Plan[] = [
   {
     id: "FREE",
     name: "Découverte",
-    tagline: "Essai gratuit : 2 analyses offertes, sans carte bancaire.",
+    tagline: FREE_TRIAL_TAGLINE,
     priceLabel: "Gratuit",
     // Total à vie par compte, jamais renouvelé (pas de fenêtre de 30 jours).
     quotaLabel: "2 analyses offertes (essai gratuit)",

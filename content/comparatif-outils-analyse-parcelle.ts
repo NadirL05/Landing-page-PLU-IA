@@ -60,6 +60,7 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
   lede:
     "Pour connaître les règles d'une parcelle, on peut passer par un service public gratuit, un site du cadastre, un logiciel de prospection foncière, un cabinet d'urbanisme ou un outil d'aide à la décision. Ce comparatif présente six outils : public, fonctions, données et prix public. Il est publié par l'éditeur de Fonciable, qui figure dans la liste : chaque information sur les autres outils vient de leur site officiel, lu le 27 octobre 2026.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Essayer Fonciable sur une parcelle",
   ctaNote: "Parlons de votre besoin d'analyse de parcelle.",
 
   comparison: {

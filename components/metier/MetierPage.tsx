@@ -6,7 +6,8 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { IconArrow, IconCheck } from "@/components/icons";
 import { TrackedCta } from "@/components/analytics/tracked-cta";
-import { APP_URL, BRAND_NAME } from "@/config/brand";
+import { APP_SIGNUP_URL, APP_URL, BRAND_NAME } from "@/config/brand";
+import { FREE_TRIAL_TAGLINE } from "@/config/plans";
 import { CALENDLY_URL, DISCLAIMER_SHORT } from "@/config/site-content";
 import { relatedPages } from "@/config/solutions";
 import { buildArticleSchema, buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/page-schema";
@@ -108,6 +109,15 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   {content.ctaPrimaryLabel}
                   <IconArrow />
                 </TrackedCta>
+                <TrackedCta
+                  href={APP_SIGNUP_URL}
+                  eventName="start_free_trial"
+                  eventParams={{ cta_location: "hero", page: pageParam }}
+                  className="btn-ghost inline-flex items-center justify-center px-7 py-2 text-center text-sm font-semibold"
+                  style={{ minHeight: 52 }}
+                >
+                  {content.trialCtaLabel}
+                </TrackedCta>
                 {content.download ? (
                   <a href="#modele-excel" className="inline-flex items-center px-2 py-3 text-sm font-semibold underline underline-offset-4" style={{ color: "var(--ink)" }}>
                     Télécharger le modèle Excel gratuit
@@ -115,6 +125,10 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 ) : null}
               </div>
               <span className="mt-4 inline-block text-[13px]" style={{ color: "var(--ink-soft)" }}>{content.ctaNote}</span>
+              <p className="mt-1 max-w-2xl text-[13px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
+                {FREE_TRIAL_TAGLINE}{content.trialNote ? ` ${content.trialNote}` : null}{" "}
+                <Link href="/#tarifs" className="underline underline-offset-2 transition hover:opacity-70">Voir les tarifs</Link>
+              </p>
             </Reveal>
             <p className="mt-10 max-w-2xl text-[12px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{DISCLAIMER_SHORT}</p>
           </div>
@@ -431,9 +445,15 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 {content.download.appCta ? (
                   <p className="border-t pt-5 text-[14px] leading-relaxed" style={{ borderColor: "var(--line)", color: "var(--ink-soft)" }}>
                     {content.download.appCta.text}{" "}
-                    <a href={APP_URL} className="font-semibold underline transition hover:opacity-70" style={{ color: "var(--brand)" }}>
+                    <TrackedCta
+                      href={APP_SIGNUP_URL}
+                      eventName="start_free_trial"
+                      eventParams={{ cta_location: "download", page: pageParam }}
+                      className="font-semibold underline transition hover:opacity-70"
+                      style={{ color: "var(--brand)" }}
+                    >
                       {content.download.appCta.label}
-                    </a>
+                    </TrackedCta>
                   </p>
                 ) : null}
               </div>
@@ -500,6 +520,15 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                     >
                       {content.finalCta.label}
                       <IconArrow />
+                    </TrackedCta>
+                    <TrackedCta
+                      href={APP_SIGNUP_URL}
+                      eventName="start_free_trial"
+                      eventParams={{ cta_location: "final_cta", page: pageParam }}
+                      className="btn-ghost inline-flex items-center justify-center px-6 py-2 text-center text-sm font-semibold"
+                      style={{ minHeight: 52 }}
+                    >
+                      {content.trialCtaLabel}
                     </TrackedCta>
                   </div>
                 </div>

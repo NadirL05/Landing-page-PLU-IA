@@ -60,6 +60,7 @@ export const PRIX_TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
   lede:
     "Il n'existe pas de prix de référence d'un terrain constructible : il s'estime à partir des ventes de terrains comparables, puis s'ajuste à ce que le terrain permet réellement de construire. Cette page indique où trouver les ventes réelles, ce qui fait varier le prix, comment comparer deux terrains, et la différence entre le prix du marché et le prix qu'un promoteur peut payer.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Calculer un prix admissible",
   ctaNote: "Parlons d'un terrain et du prix qu'on vous en demande.",
 
   guide: {
