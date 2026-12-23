@@ -35,6 +35,8 @@ import { COMPARATIF_OUTILS_ANALYSE_PARCELLE } from "@/content/comparatif-outils-
  * d'une modification éditoriale substantielle.
  */
 const SITE_LAST_MODIFIED = "2026-10-21";
+/** Accueil : dernière modification de son texte (traçabilité des règles, 23/12/2026). */
+const HOME_LAST_MODIFIED = "2026-12-23";
 
 /**
  * Pages réécrites après le 21/10/2026 : leur lastmod reprend le
@@ -68,7 +70,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // Sans slash final : identique à la canonical de l'accueil, que Next.js
       // émet toujours sans slash pour la racine (resolve-url.js : origin seul).
       url: BRAND_URL,
-      lastModified: SITE_LAST_MODIFIED,
+      lastModified: HOME_LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 1,
     },
