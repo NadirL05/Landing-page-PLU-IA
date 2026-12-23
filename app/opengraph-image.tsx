@@ -63,7 +63,7 @@ export default function OpengraphImage() {
               maxWidth: 900,
             }}
           >
-            Cadastre IGN · GPU · DVF · Géorisques — sources à l&apos;appui, à la parcelle.
+            Cadastre IGN, GPU, DVF, Géorisques : sources à l&apos;appui, à la parcelle.
           </div>
         </div>
       </div>

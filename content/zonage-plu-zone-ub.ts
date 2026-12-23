@@ -138,10 +138,10 @@ export const ZONE_UB: MetierPageContent = {
     title: "Ce que Fonciable lit pour une parcelle en zone UB",
     intro: "L'outil part du secteur réellement publié pour la parcelle, pas d'une moyenne des zones UB.",
     items: [
-      { ref: "UB.01", title: "Libellé complet et type de zone", body: "Le libellé exact (UB, UBa, UBabf1…) et le type normalisé (U) sont lus dans le Géoportail de l'Urbanisme ; le type fait foi en priorité pour ranger un libellé inhabituel." },
-      { ref: "UB.02", title: "Document en vigueur", body: "Le secteur est rattaché au document en vigueur de la commune ; une zone non identifiée est signalée comme telle." },
-      { ref: "UB.03", title: "Règles avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
-      { ref: "UB.04", title: "Secteurs multiples et servitudes", body: "Tous les secteurs qui touchent la parcelle sont relevés, ainsi que les servitudes d'utilité publique disponibles et les risques recensés." },
+      { title: "Libellé complet et type de zone", body: "Le libellé exact (UB, UBa, UBabf1…) et le type normalisé (U) sont lus dans le Géoportail de l'Urbanisme ; le type fait foi en priorité pour ranger un libellé inhabituel." },
+      { title: "Document en vigueur", body: "Le secteur est rattaché au document en vigueur de la commune ; une zone non identifiée est signalée comme telle." },
+      { title: "Règles avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
+      { title: "Secteurs multiples et servitudes", body: "Tous les secteurs qui touchent la parcelle sont relevés, ainsi que les servitudes d'utilité publique disponibles et les risques recensés." },
     ],
     contextLink: {
       text: "La lecture complète d'une parcelle, avec un exemple réel, est détaillée sur",

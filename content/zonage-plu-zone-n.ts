@@ -97,9 +97,9 @@ export const ZONE_N: MetierPageContent = {
     title: "Comment Fonciable traite une parcelle en zone N",
     intro: "L'outil n'affiche pas de potentiel là où la zone l'exclut.",
     items: [
-      { ref: "ZN.01", title: "Contrainte bloquante « zone naturelle »", body: "L'analyse affiche une contrainte bloquante qui nomme la zone et précise que la construction neuve y est interdite, au titre de la zone naturelle. Aucune surface constructible n'est calculée." },
-      { ref: "ZN.02", title: "Aucun bilan promoteur", body: "Aucun bilan n'est produit en zone naturelle." },
-      { ref: "ZN.03", title: "Risques recensés", body: "Les risques déclarés sur la commune sont relevés via Géorisques ; un plan de prévention du risque inondation est traité comme bloquant en zone rouge." },
+      { title: "Contrainte bloquante « zone naturelle »", body: "L'analyse affiche une contrainte bloquante qui nomme la zone et précise que la construction neuve y est interdite, au titre de la zone naturelle. Aucune surface constructible n'est calculée." },
+      { title: "Aucun bilan promoteur", body: "Aucun bilan n'est produit en zone naturelle." },
+      { title: "Risques recensés", body: "Les risques déclarés sur la commune sont relevés via Géorisques ; un plan de prévention du risque inondation est traité comme bloquant en zone rouge." },
     ],
   },
 

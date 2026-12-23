@@ -139,22 +139,18 @@ export const DIVISION_PARCELLAIRE: MetierPageContent = {
       "Fonciable ne dessine pas de lots et ne dépose aucune demande. Il rassemble les éléments à vérifier en amont, avec leur source.",
     items: [
       {
-        ref: "DV.01",
         title: "Analyse à l'échelle de l'unité foncière",
         body: "Plusieurs parcelles contiguës peuvent être analysées ensemble comme une unité foncière. Si elles ne se touchent pas, la fusion est refusée : leurs surfaces ne s'additionnent pas au sens du PLU.",
       },
       {
-        ref: "DV.02",
         title: "Zones multiples signalées",
         body: "Tous les secteurs de zone qui touchent la parcelle sont relevés. Une unité foncière à cheval sur plusieurs zones fait l'objet d'un avertissement : l'analyse retient la zone de la plus grande parcelle et le reste est à vérifier en mairie.",
       },
       {
-        ref: "DV.03",
         title: "Règles de zone avec leur provenance",
         body: "Emprise au sol, hauteur, retraits et espaces verts sont extraits du règlement de zone ; chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation.",
       },
       {
-        ref: "DV.04",
         title: "Bâti existant et potentiel résiduel",
         body: "En prospection, le potentiel résiduel d'une parcelle est la surface de plancher autorisée moins la surface déjà bâtie, estimée à partir du Référentiel national des bâtiments. Quand le bâti n'est pas connu, l'outil le signale au lieu de supposer un terrain vide.",
       },

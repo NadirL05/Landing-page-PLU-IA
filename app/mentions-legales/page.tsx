@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: "/mentions-legales",
     title: `Mentions légales | ${BRAND_NAME}`,
     description,
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fonciable — Analyse foncière" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fonciable : analyse foncière" }],
   },
   twitter: {
     card: "summary_large_image",

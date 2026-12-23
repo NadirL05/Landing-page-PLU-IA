@@ -146,32 +146,26 @@ export const EMPRISE_AU_SOL: MetierPageContent = {
       "Fonciable lit le CES dans le règlement de zone quand il est disponible, le combine avec la part d'espaces verts et en déduit l'emprise retenue pour l'enveloppe constructible, avec la source de chaque valeur.",
     items: [
       {
-        ref: "ES.01",
         title: "CES extrait du règlement",
         body: "Le coefficient est lu dans le règlement de zone, qu'il soit écrit « 0,5 », « 50 % », « CES = 0.6 » ou « emprise au sol : 40 % ».",
       },
       {
-        ref: "ES.02",
         title: "Source affichée",
         body: "Le CES retenu vient d'abord du règlement, à défaut d'une base de zones, à défaut d'un profil statistique ; la source est indiquée et un avertissement s'affiche si le règlement manque.",
       },
       {
-        ref: "ES.03",
         title: "Plafond par les espaces verts",
         body: "L'emprise retenue est la plus petite de deux valeurs : le CES, et la part de parcelle laissée libre par les espaces verts imposés.",
       },
       {
-        ref: "ES.04",
         title: "Contradictions signalées",
         body: "Si CES et espaces verts additionnés dépassent 100 % de la parcelle, l'outil le signale comme règles contradictoires et plafonne l'emprise.",
       },
       {
-        ref: "ES.05",
         title: "Extrait cité",
         body: "Quand l'extraction le permet, la règle s'accompagne de la page et de l'extrait du règlement d'où elle vient.",
       },
       {
-        ref: "ES.06",
         title: "Seuil d'exploitation",
         body: "Si l'emprise constructible calculée est inférieure à 20 m², l'outil la signale comme non exploitable, par une contrainte bloquante.",
       },

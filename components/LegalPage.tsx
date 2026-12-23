@@ -23,14 +23,13 @@ export function LegalPage({ title, intro, updated, children }: LegalPageProps) {
         </nav>
 
         <header className="mx-auto max-w-[900px] px-6 pb-12 pt-10">
-          <div className="kicker mb-4">Informations juridiques</div>
           <h1 className="font-display text-4xl font-normal leading-tight tracking-tight md:text-5xl" style={{ color: "var(--ink)" }}>
             {title}
           </h1>
           <p className="mt-5 max-w-[68ch] text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
             {intro}
           </p>
-          <p className="font-mono mt-4 text-[11px]" style={{ color: "var(--ink-soft)" }}>
+          <p className="mt-4 text-[13px]" style={{ color: "var(--ink-soft)" }}>
             Dernière mise à jour : {updated}
           </p>
         </header>

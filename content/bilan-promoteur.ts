@@ -149,42 +149,34 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
       "L'outil relie trois choses : les données de la parcelle, le potentiel constructible déduit des règles applicables, et les hypothèses financières que vous ajustez. Le calcul lui-même se fait dans l'application, jamais sur cette page.",
     items: [
       {
-        ref: "BP.01",
         title: "Surface de plancher potentielle",
         body: "L'enveloppe constructible maximale théorique est déduite du zonage et des règles lues dans le document d'urbanisme, puis convertie en surface de plancher. C'est un maximum théorique, hors prospects, gabarit et servitudes non modélisés.",
       },
       {
-        ref: "BP.02",
         title: "Prix de sortie appuyé sur les mutations locales",
         body: "Le prix de vente au m² s'appuie sur les mutations DVF relevées autour de la parcelle (rayon de 500 m par défaut). Quand aucune mutation exploitable n'est trouvée, l'outil bascule sur une valeur de repli et l'indique explicitement.",
       },
       {
-        ref: "BP.03",
         title: "Hypothèses ajustables",
         body: "Prix du terrain, coût de construction au m², prix de vente au m², loyer annuel et taux de capitalisation, marge cible, prix de vente d'une place de parking, mode constructif : chaque poste est modifiable et le bilan est recalculé.",
       },
       {
-        ref: "BP.04",
         title: "Frais annexes décomposés",
         body: "Sept postes distincts plutôt qu'un forfait : frais de notaire sur le terrain, honoraires de maîtrise d'œuvre, frais financiers, commercialisation, assurances, aléas et taxe d'aménagement.",
       },
       {
-        ref: "BP.05",
         title: "Contraintes qui pèsent sur le coût",
         body: "Les niveaux de sous-sol liés aux places de stationnement et la provision pour la pente du terrain sont chiffrés dans le coût des travaux, pas seulement signalés. En zone agricole ou naturelle, aucun bilan n'est produit.",
       },
       {
-        ref: "BP.06",
         title: "Bilan en HT, TVA exposée à part",
         body: "Le bilan est conduit hors taxes : la TVA collectée sur les ventes et la TVA déductible sur les travaux se neutralisent. Les montants TTC sont affichés à titre informatif, pour situer le prix payé par l'acquéreur.",
       },
       {
-        ref: "BP.07",
         title: "Mode compte à rebours",
         body: "En mode « Compte à rebours », la marge cible pilote directement l'offre d'achat maximale : le prix du terrain n'est plus saisi, il est calculé pour que l'opération atteigne la marge visée.",
       },
       {
-        ref: "BP.08",
         title: "Sensibilité des hypothèses",
         body: "Le bilan est recalculé avec un prix de vente et un coût de travaux à plus ou moins 10 %, et, si vous activez le financement mois par mois, avec une durée allongée et un taux relevé : vous voyez l'effet sur la marge et sur l'acquisition maximale.",
       },

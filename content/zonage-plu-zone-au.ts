@@ -90,9 +90,9 @@ export const ZONE_AU: MetierPageContent = {
     title: "Ce que Fonciable signale pour une zone AU",
     intro: "L'outil distingue les zones à urbaniser ouvertes et fermées, et ne les confond jamais avec les zones agricoles.",
     items: [
-      { ref: "ZAU.01", title: "Zone AU fermée détectée", body: "Une zone AU fermée (type normalisé AUs, ou libellé 2AU) reçoit une contrainte bloquante : ouverture à l'urbanisation conditionnée à une modification du PLU. Aucune surface constructible n'y est calculée." },
-      { ref: "ZAU.02", title: "Type normalisé avant libellé", body: "Les libellés étant libres, le type de zone normalisé fait foi en priorité pour savoir si la zone est ouverte ou fermée." },
-      { ref: "ZAU.03", title: "AU distinguée de A", body: "Les zones à urbaniser ne sont jamais rangées parmi les zones agricoles inconstructibles, y compris en prospection foncière." },
+      { title: "Zone AU fermée détectée", body: "Une zone AU fermée (type normalisé AUs, ou libellé 2AU) reçoit une contrainte bloquante : ouverture à l'urbanisation conditionnée à une modification du PLU. Aucune surface constructible n'y est calculée." },
+      { title: "Type normalisé avant libellé", body: "Les libellés étant libres, le type de zone normalisé fait foi en priorité pour savoir si la zone est ouverte ou fermée." },
+      { title: "AU distinguée de A", body: "Les zones à urbaniser ne sont jamais rangées parmi les zones agricoles inconstructibles, y compris en prospection foncière." },
     ],
   },
 

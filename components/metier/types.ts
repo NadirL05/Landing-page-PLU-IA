@@ -100,7 +100,7 @@ export interface MetierPageContent {
   readonly capabilities: {
     readonly title: string;
     readonly intro: string;
-    readonly items: readonly { readonly ref: string; readonly title: string; readonly body: string }[];
+    readonly items: readonly { readonly title: string; readonly body: string }[];
     /** Lien contextuel optionnel vers une autre page métier (maillage interne). */
     readonly contextLink?: { readonly text: string; readonly href: string; readonly label: string };
   };

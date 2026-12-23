@@ -75,14 +75,14 @@ interface FaqSectionProps {
 export function FaqSection({
   items = HOME_FAQS,
   title = "Questions fréquentes",
-  eyebrow = "PL.07 — FAQ",
+  eyebrow,
   id = "faq",
 }: FaqSectionProps) {
   return (
     <section id={id} aria-labelledby={`${id}-heading`} className="border-t py-28" style={{ borderColor: "var(--line-strong)" }}>
       <JsonLd schema={buildFaqSchema(items)} />
       <div className="mx-auto max-w-3xl px-6">
-        <div className="kicker mb-4">{eyebrow}</div>
+        {eyebrow ? <div className="kicker mb-4">{eyebrow}</div> : null}
         <h2 id={`${id}-heading`} className="font-display mb-14 text-4xl font-normal leading-[1.05] tracking-tight md:text-5xl" style={{ color: "var(--ink)" }}>
           {title}
         </h2>

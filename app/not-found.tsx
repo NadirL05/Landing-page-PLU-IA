@@ -21,7 +21,7 @@ export default function NotFound() {
       <SiteHeader />
       <main className="grid-paper border-b py-28" style={{ borderColor: "var(--line-strong)" }}>
         <div className="mx-auto max-w-[760px] px-6 text-center">
-          <div className="kicker mx-auto mb-5">Erreur 404</div>
+          <p className="mb-5 text-sm" style={{ color: "var(--ink-soft)" }}>Erreur 404</p>
           <h1 className="font-display text-5xl font-normal tracking-tight md:text-6xl" style={{ color: "var(--ink)" }}>
             Cette parcelle du site n’existe pas.
           </h1>

@@ -186,32 +186,22 @@ body {
   font-weight: 700;
 }
 
-.chip {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 6px 12px;
-  font-family: var(--font-mono); font-size: 11.5px; font-weight: 600;
-  background: var(--paper-raised);
-  border: 1px solid var(--line-strong);
-  color: var(--ink-soft);
-  letter-spacing: 0.01em;
-}
-
 /* Boutons rectangulaires (rayon technique, pas de pill) : un plan
    n'a pas de coins arrondis à 999px. */
 .btn-brand {
   background: var(--brand);
   color: white;
   border: 1px solid var(--brand);
-  transition: background 160ms ease, transform 160ms ease;
+  transition: background 160ms ease;
 }
-.btn-brand:hover { background: color-mix(in oklch, var(--brand) 85%, black); transform: translateY(-1px); }
+.btn-brand:hover { background: color-mix(in oklch, var(--brand) 85%, black); }
 .btn-ghost {
   background: var(--paper-raised);
   border: 1px solid var(--line-strong);
   color: var(--ink);
-  transition: border-color 160ms ease, transform 160ms ease;
+  transition: border-color 160ms ease;
 }
-.btn-ghost:hover { border-color: var(--brand); transform: translateY(-1px); }
+.btn-ghost:hover { border-color: var(--brand); }
 
 /* Carte "fiche technique" : remplace le glass-card flouté par un
    panneau plat à bordure encre — lisible comme un document, pas
@@ -222,43 +212,20 @@ body {
   box-shadow: var(--shadow-card);
 }
 
-.card-lift { transition: transform 200ms var(--ease-out, ease), border-color 200ms var(--ease-out, ease); }
-.card-lift:hover {
-  transform: translateY(-3px);
-  border-color: var(--brand);
-}
+.card-lift { transition: background-color 160ms ease; }
+.card-lift:hover { background: var(--brand-soft); }
 
-/* Accent structurel Space Mono : kickers de section, cartouche,
-   coordonnées, numérotation de planche — porte l'identité "document
-   technique" plus que la seule typo display. */
+/* Libellés courts : texte sobre, sans capitales ni couleur d'accent. */
+.kicker,
 .mono-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-/* Kicker en référence de planche : "PL.03" au lieu d'un simple
-   libellé souligné — vocabulaire de plan technique. */
-/* Étiquette d'en-tête de section — même famille que le corps de texte
-   (pas la mono "plan technique"), sans soulignement ni numérotation de
-   planche : une légende éditoriale sobre, dans l'esprit des eyebrow
-   labels Daylight ("A GROWING NETWORK"), pas un repère de document. */
-.kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
   font-family: var(--font-body);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--terracotta);
+  color: var(--ink-soft);
 }
 
 /* Ligne "planche" : timeline verticale, numérotation de feuille
-   (PL.01) en Space Mono, teinte encre/terre-cuite alternée. */
+   (01, 02, 03) en Space Mono, une seule couleur. */
 .process-row {
   position: relative;
   display: grid;
@@ -276,6 +243,7 @@ body {
   font-size: clamp(1.9rem, 1.5rem + 1.6vw, 3rem);
   line-height: 0.85;
   letter-spacing: -0.01em;
+  color: var(--brand);
 }
 
 /* Grille "fiche" : gabarit régulier façon dossier de plans annexes,
@@ -291,20 +259,8 @@ body {
 }
 .spec-grid > * { background: var(--paper-raised); }
 
-/* ============ Hero : surfaces douces ============ */
-/* Le hero sort du vocabulaire "feuille de plan" du reste de la page :
-   fond quasi-blanc sans quadrillage, surfaces à grand rayon et ombres
-   diffuses. Le navy et la terre-cuite y restent, mais comme accents
-   (CTA, soulignement du titre, chiffres) et non comme filets de
-   document technique. En thème sombre, "quasi-blanc" devient la
-   surface haute (--paper-raised) : le contraste relatif est conservé,
-   la page ne bascule pas en clair. */
-.hero-surface {
-  background:
-    radial-gradient(90% 70% at 78% 8%, color-mix(in oklch, var(--brand) 7%, transparent) 0%, transparent 60%),
-    radial-gradient(70% 60% at 5% 100%, color-mix(in oklch, var(--terracotta) 5%, transparent) 0%, transparent 55%),
-    var(--paper-raised);
-}
+/* ============ Hero des pages métier ============ */
+.hero-surface { background: var(--paper-raised); }
 
 /* Panneau accueillant la maquette 3D : rayon généreux, ombre portée
    douce, aucune bordure de filet. */
@@ -317,15 +273,6 @@ body {
   box-shadow:
     0 1px 2px color-mix(in oklch, var(--ink) 6%, transparent),
     0 28px 60px -24px color-mix(in oklch, var(--ink) 22%, transparent);
-}
-
-/* Carte flottante (lecture de mesure, chiffres clés). */
-.soft-card {
-  background: var(--paper-raised);
-  border-radius: 18px;
-  box-shadow:
-    0 1px 2px color-mix(in oklch, var(--ink) 6%, transparent),
-    0 18px 40px -18px color-mix(in oklch, var(--ink) 24%, transparent);
 }
 
 /* ============ Verre liquide (accent, pas traitement global) ============ */
@@ -380,59 +327,40 @@ body {
   .glass { background: var(--paper-raised); }
 }
 
-/* Pastille d'accroche du hero — remplace le cartouche technique. */
-.hero-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 15px 7px 12px;
-  border-radius: 999px;
-  background: var(--paper-raised);
-  box-shadow:
-    0 1px 2px color-mix(in oklch, var(--ink) 6%, transparent),
-    0 10px 24px -14px color-mix(in oklch, var(--ink) 26%, transparent);
-  font-size: 12.5px;
-  font-weight: 600;
-  color: var(--ink-soft);
-}
-.hero-pill::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 999px;
-  background: var(--terracotta);
-}
-
 /* ============ Chiffres clés du hero ============ */
-/* Cartes à ombre douce et rayon généreux, séparées par du vide — plus
-   de bande à filets 1px collée au reste de la page. */
-.stat-cards {
+/* Une ligne de chiffres sous un filet, sans carte ni ombre. */
+.stat-row {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px;
+  gap: 28px 40px;
+  margin-bottom: 0;
 }
-@media (min-width: 640px) {
-  .stat-cards { grid-template-columns: repeat(2, 1fr); }
-}
-@media (min-width: 1024px) {
-  .stat-cards { grid-template-columns: repeat(3, 1fr); }
+.stat-row > div { border-top: 1px solid var(--line-strong); padding-top: 16px; }
+.stat-row dd { margin-left: 0; }
+@media (min-width: 768px) {
+  .stat-row { grid-template-columns: repeat(3, 1fr); }
 }
 .stat-value {
+  margin-top: 8px;
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(2.4rem, 1.7rem + 2.2vw, 3.5rem);
-  line-height: 0.9;
-  letter-spacing: -0.035em;
+  font-size: clamp(2.2rem, 1.7rem + 1.4vw, 3rem);
+  line-height: 1;
   color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
-.stat-unit {
-  margin-left: 0.16em;
-  font-family: var(--font-mono);
-  font-size: 0.34em;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--terracotta);
+.stat-unit { margin-left: 0.2em; font-size: 0.5em; }
+
+/* ============ Fonctionnalités : liste titre / description ============ */
+.feature-list { margin: 0; border-bottom: 1px solid var(--line-strong); }
+.feature-list > div {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line-strong);
+}
+@media (min-width: 768px) {
+  .feature-list > div { grid-template-columns: 5fr 7fr; gap: 40px; align-items: baseline; }
 }
 
 /* ============ FAQ : <details> natifs ============ */
@@ -530,26 +458,8 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
-/* ============ Choréographie de scroll ============ */
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 650ms var(--ease-out-expo), transform 650ms var(--ease-out-expo);
-  transition-delay: var(--reveal-delay, 0ms);
-}
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
-
-.reveal-scale {
-  opacity: 0;
-  transform: translateY(18px) scale(0.97);
-  transition: opacity 750ms var(--ease-out-expo), transform 750ms var(--ease-out-expo);
-  transition-delay: var(--reveal-delay, 0ms);
-}
-.reveal-scale.is-visible { opacity: 1; transform: translateY(0) scale(1); }
-
 @media (prefers-reduced-motion: reduce) {
   .btn-brand, .btn-ghost, .faq-summary::after, html { transition: none !important; scroll-behavior: auto !important; }
-  .reveal, .reveal-scale { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
 
 /* Voile des sections de contenu au-dessus de la scène 3D fixe : assez
@@ -559,6 +469,21 @@ button:focus-visible {
   background: color-mix(in srgb, var(--paper) 94%, transparent);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
+}
+
+/* Sous 1024 px, le texte défile par-dessus la scène fixe : il porte son
+   propre fond, pour ne jamais se lire sur la photo. `.hero-scene-slot`
+   réserve la hauteur de la photo au-dessus du titre. */
+@media (max-width: 1023px) {
+  .text-veil {
+    margin-inline: -1.5rem;
+    padding-inline: 1.5rem;
+    background: color-mix(in srgb, var(--paper) 95%, transparent);
+  }
+  .hero-scene-slot { height: calc(15vh + 33vw - 90px); }
+}
+@media (max-width: 767px) {
+  .hero-scene-slot { height: calc(62vw - 24px); }
 }
 
 /* Photos de la maison : leur fond ivoire se fond dans le papier de la page

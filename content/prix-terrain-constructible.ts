@@ -160,27 +160,22 @@ export const PRIX_TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
       "Fonciable n'estime pas le prix de marché d'un terrain à bâtir. Il utilise DVF pour le prix de vente des logements, c'est-à-dire la recette d'une opération, et calcule le prix qu'une opération peut payer pour le terrain.",
     items: [
       {
-        ref: "PT.01",
         title: "Comparables de logements, pas de terrains",
         body: "Les ventes DVF retenues sont des ventes de maisons et d'appartements avec une surface bâtie : elles servent à estimer un prix de sortie au m², pas un prix de terrain.",
       },
       {
-        ref: "PT.02",
         title: "Ventes douteuses écartées",
         body: "Une vente sans type de bien fiable ou sans surface bâtie est écartée, et un filtre de plausibilité du prix au m² limite l'effet des ventes de plusieurs lots.",
       },
       {
-        ref: "PT.03",
         title: "Portée indiquée",
         body: "Le prix médian au m² bâti est calculé dans un rayon d'environ 500 m, sur la section cadastrale ou sur la commune, et la portée retenue est indiquée.",
       },
       {
-        ref: "PT.04",
         title: "Alsace-Moselle signalée",
         body: "DVF ne couvrant pas ces départements, une estimation régionale est affichée avec un avertissement, jamais comme une vente réelle.",
       },
       {
-        ref: "PT.05",
         title: "Prix admissible du terrain",
         body: "En mode compte à rebours, l'application calcule le prix maximal du terrain compatible avec votre marge cible, déduit de la charge foncière admissible : ce n'est pas un prix de marché.",
       },

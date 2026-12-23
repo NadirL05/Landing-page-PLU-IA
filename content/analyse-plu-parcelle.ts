@@ -77,32 +77,26 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
       "Chaque élément ci-dessous est produit par l'application à partir des données publiques. Chaque règle indique sa provenance, et une donnée manquante est signalée comme telle, jamais présentée comme une absence de contrainte.",
     items: [
       {
-        ref: "AP.01",
         title: "Parcelle et surface cadastrale",
         body: "Recherche par adresse, référence cadastrale ou clic sur la carte. Le contour et la surface de la parcelle proviennent de l'API Carto Cadastre de l'IGN.",
       },
       {
-        ref: "AP.02",
         title: "Zone et secteur du document en vigueur",
         body: "La zone est lue dans le Géoportail de l'Urbanisme et rattachée au document d'urbanisme en vigueur sur la commune. Tous les secteurs qui touchent la parcelle sont relevés ; les zones agricoles et naturelles sont identifiées comme inconstructibles.",
       },
       {
-        ref: "AP.03",
         title: "Règles de la zone, avec leur source",
         body: "Le règlement publié est téléchargé puis lu pour en extraire emprise au sol, hauteur maximale, retraits et espaces verts. Chaque règle indique d'où elle vient (base de zones, lecture du règlement, profil de repli ou estimation), avec la page et l'extrait cités quand ils sont disponibles.",
       },
       {
-        ref: "AP.04",
         title: "Enveloppe constructible théorique",
         body: "Quand l'emprise et la hauteur se traduisent en valeurs simples, une fourchette de surface de plancher est calculée et le volume est visualisé en 3D. Sinon, aucune enveloppe n'est affichée plutôt qu'un chiffre inventé.",
       },
       {
-        ref: "AP.05",
         title: "Servitudes d'utilité publique recensées",
         body: "Les servitudes publiées via l'API Carto du Géoportail de l'Urbanisme sont interrogées à la position de la parcelle. L'absence de résultat ne prouve pas l'absence de servitude.",
       },
       {
-        ref: "AP.06",
         title: "Refus d'urbanisme publiés",
         body: "Dans l'espace de prospection, Fonciable liste les refus de permis de construire et les décisions défavorables sur déclaration préalable publiés en données ouvertes par Paris, Nantes Métropole et Anglet, avec un lien vers la décision à la source et sans aucune donnée sur le demandeur.",
       },

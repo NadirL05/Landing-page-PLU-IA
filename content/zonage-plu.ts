@@ -129,27 +129,22 @@ export const ZONAGE_PLU: MetierPageContent = {
     intro: "Le zonage est lu à la source, et l'outil dit ce qu'il a trouvé, d'où cela vient, et ce qu'il n'a pas pu établir.",
     items: [
       {
-        ref: "ZP.01",
         title: "Zone rattachée au document en vigueur",
         body: "La zone est lue dans le Géoportail de l'Urbanisme et rattachée au document en vigueur de la commune, à partir de la position de la parcelle.",
       },
       {
-        ref: "ZP.02",
         title: "Tous les secteurs de la parcelle",
         body: "Chaque secteur qui touche la parcelle est relevé. Une couche indisponible donne un statut inconnu, jamais une absence.",
       },
       {
-        ref: "ZP.03",
         title: "Type de zone avant libellé",
         body: "Le type de zone normalisé fait foi en priorité sur le libellé libre, pour ranger correctement un secteur au nom inhabituel. Une zone non identifiée est signalée comme telle.",
       },
       {
-        ref: "ZP.04",
         title: "Zones bloquantes signalées",
         body: "Zones agricoles et naturelles, et zones à urbaniser fermées, reçoivent une contrainte bloquante : aucune surface constructible n'est calculée.",
       },
       {
-        ref: "ZP.05",
         title: "Règlement de zone lu",
         body: "Le règlement est téléchargé depuis le Géoportail de l'Urbanisme puis lu pour l'emprise au sol, la hauteur, les retraits et les espaces verts, avec la page citée quand elle est disponible.",
       },

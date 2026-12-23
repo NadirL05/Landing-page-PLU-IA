@@ -87,9 +87,9 @@ export const ZONE_A: MetierPageContent = {
     title: "Comment Fonciable traite une parcelle en zone A",
     intro: "L'outil refuse de produire un potentiel constructible là où le code ne le permet pas.",
     items: [
-      { ref: "ZA.01", title: "Contrainte bloquante « zone agricole »", body: "L'analyse affiche une contrainte bloquante qui nomme la zone et précise que la construction neuve y est interdite, au titre de la zone agricole. L'emprise, la hauteur et la surface de plancher restent à zéro." },
-      { ref: "ZA.02", title: "Aucun bilan promoteur", body: "Aucun bilan promoteur n'est produit en zone agricole : il afficherait une marge sur une opération impossible." },
-      { ref: "ZA.03", title: "Hors du classement de prospection", body: "Lors d'un scan de prospection, une parcelle entièrement agricole n'apparaît pas dans la liste des candidats. Si elle est à cheval sur une zone constructible, seule la surface hors zone A est comptée, et l'outil le signale." },
+      { title: "Contrainte bloquante « zone agricole »", body: "L'analyse affiche une contrainte bloquante qui nomme la zone et précise que la construction neuve y est interdite, au titre de la zone agricole. L'emprise, la hauteur et la surface de plancher restent à zéro." },
+      { title: "Aucun bilan promoteur", body: "Aucun bilan promoteur n'est produit en zone agricole : il afficherait une marge sur une opération impossible." },
+      { title: "Hors du classement de prospection", body: "Lors d'un scan de prospection, une parcelle entièrement agricole n'apparaît pas dans la liste des candidats. Si elle est à cheval sur une zone constructible, seule la surface hors zone A est comptée, et l'outil le signale." },
     ],
   },
 

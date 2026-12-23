@@ -10,8 +10,7 @@ import { APP_ENTRY_PATH } from "@/config/site-content";
  * ce qui ne résout rien depuis une autre route : elles sont ici préfixées par
  * `/` pour rester valides depuis n'importe quelle page.
  *
- * Surface `.glass` : justifiée ici, le contenu de la page défile réellement
- * dessous (bandeau `sticky`).
+ * Fond plein : le contenu défile dessous (bandeau `sticky`).
  */
 
 /** Ancres de l'accueil, écrites en absolu pour rester valides hors de « / ». */
@@ -28,7 +27,7 @@ export const SOLUTIONS_ANCHOR = { label: "Solutions", href: "/#solutions" } as c
 
 export function SiteHeader() {
   return (
-    <header className="glass sticky top-0 z-50 border-b" style={{ borderColor: "var(--line-strong)" }}>
+    <header className="sticky top-0 z-50 border-b" style={{ background: "var(--paper)", borderColor: "var(--line-strong)" }}>
       <div className="relative mx-auto flex h-16 max-w-[1180px] items-center justify-between px-5 sm:px-7">
         <div className="flex min-w-0 items-center gap-10">
           <Link href="/" className="flex shrink-0 items-center gap-2.5">

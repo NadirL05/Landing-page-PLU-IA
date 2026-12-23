@@ -157,32 +157,26 @@ export const TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
       "L'outil rassemble les premières vérifications et dit, pour chacune, ce qu'il a trouvé et d'où cela vient. Rien n'est calculé sur cette page publique.",
     items: [
       {
-        ref: "TC.01",
         title: "Zone rattachée au document en vigueur",
         body: "La zone est lue dans le Géoportail de l'Urbanisme et rattachée au document en vigueur de la commune. Tous les secteurs qui touchent la parcelle sont relevés. Pour une commune au règlement national d'urbanisme ou sans zonage rattaché, aucune règle de zone n'est déduite.",
       },
       {
-        ref: "TC.02",
         title: "Zones agricoles et naturelles signalées bloquantes",
         body: "Une parcelle en zone A ou N reçoit une contrainte bloquante « zone inconstructible » : aucune surface constructible ni aucun bilan ne sont calculés.",
       },
       {
-        ref: "TC.03",
         title: "Zones AU fermées repérées",
         body: "Une zone à urbaniser fermée (2AU, AUs) est signalée comme bloquante tant qu'une modification du PLU ne l'a pas ouverte. Les zones AU ne sont jamais confondues avec les zones agricoles.",
       },
       {
-        ref: "TC.04",
         title: "Servitudes d'utilité publique",
         body: "Les servitudes disponibles via l'API Carto du Géoportail de l'Urbanisme sont relevées. Site classé, espace boisé classé et canalisation de matières dangereuses sont traités comme bloquants ; un plan de prévention des risques l'est en zone rouge.",
       },
       {
-        ref: "TC.05",
         title: "Risques recensés",
         body: "Risques déclarés sur la commune (Géorisques) et exposition au retrait-gonflement des argiles autour de la parcelle.",
       },
       {
-        ref: "TC.06",
         title: "Refus de permis publiés",
         body: "Dans l'espace de prospection, les refus publiés en open data par Paris, Nantes Métropole et Anglet sont affichés avec un lien vers leur source, sans aucune donnée sur le demandeur.",
       },

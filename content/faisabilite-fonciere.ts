@@ -48,7 +48,7 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
   problem: {
     title: "Le coût d'une étude, c'est surtout le temps passé sur les mauvaises parcelles",
     body: [
-      "Une première étude de faisabilité n'a pas vocation à être exacte : elle a vocation à trier. Elle doit dire assez vite si un terrain est constructible, dans quelles limites, et si des contraintes connues suffisent à l'écarter — avant d'y consacrer une visite, un géomètre ou une offre.",
+      "Une première étude de faisabilité n'a pas vocation à être exacte : elle a vocation à trier. Elle doit dire assez vite si un terrain est constructible, dans quelles limites, et si des contraintes connues suffisent à l'écarter, avant d'y consacrer une visite, un géomètre ou une offre.",
       "Le travail de collecte est pourtant toujours le même : trouver la parcelle au cadastre, identifier le document d'urbanisme applicable, retrouver la bonne zone, ouvrir le règlement, en extraire les quelques articles qui déterminent ce qu'on peut construire, puis vérifier les risques et servitudes recensés.",
     ],
     points: [
@@ -62,7 +62,7 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
       },
       {
         title: "Certaines contraintes sont invisibles sur un plan",
-        body: "Risques recensés, aléa argiles, périmètres de protection, servitudes d'utilité publique : ces éléments ne se déduisent pas du terrain, ils se cherchent dans des bases séparées — et se confirment en mairie.",
+        body: "Risques recensés, aléa argiles, périmètres de protection, servitudes d'utilité publique : ces éléments ne se déduisent pas du terrain, ils se cherchent dans des bases séparées et se confirment en mairie.",
       },
     ],
   },
@@ -73,32 +73,26 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
       "Fonciable reconstitue en une fois le dossier d'entrée d'une étude de faisabilité. Chaque élément indique sa source et son niveau de certitude ; rien n'est calculé sur cette page publique.",
     items: [
       {
-        ref: "FF.01",
         title: "Identification de la parcelle",
         body: "Recherche par adresse (Base Adresse Nationale), par référence cadastrale ou par clic sur la carte. Le contour et la surface proviennent de l'API Carto Cadastre de l'IGN.",
       },
       {
-        ref: "FF.02",
         title: "Zonage applicable",
         body: "La zone d'urbanisme couvrant la parcelle est lue dans le Géoportail de l'Urbanisme lorsque la commune y publie son document. Les zones agricoles et naturelles, inconstructibles, sont identifiées comme telles.",
       },
       {
-        ref: "FF.03",
         title: "Lecture des règles de la zone",
         body: "Le règlement de la zone est analysé pour en extraire emprise au sol, hauteur maximale, retraits, espaces verts et règle de stationnement. Chaque règle indique d'où elle vient : base de zones, analyse du règlement, profil de repli par famille de zone, ou estimation.",
       },
       {
-        ref: "FF.04",
         title: "Enveloppe constructible maximale théorique",
         body: "Le volume constructible est déduit des règles retenues et visualisé en 3D avec le terrain et le bâti environnant. C'est un maximum théorique, hors prospects, gabarit et prescriptions non modélisés.",
       },
       {
-        ref: "FF.05",
         title: "Risques et servitudes recensés",
         body: "Risques déclarés sur la commune (Géorisques / GASPAR), aléa retrait-gonflement des argiles à la coordonnée, et servitudes d'utilité publique disponibles via l'API Carto du Géoportail de l'Urbanisme. L'absence de résultat ne garantit pas l'absence de servitude.",
       },
       {
-        ref: "FF.06",
         title: "Comparables DVF",
         body: "Les mutations issues des Demandes de Valeurs Foncières autour de la parcelle (rayon de 500 m par défaut) donnent un prix au m² de référence, qui sert ensuite d'appui au bilan promoteur.",
       },
@@ -142,16 +136,16 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
       "Une première étude de faisabilité ne vaut que par la traçabilité de ses sources. Voici celles réellement interrogées par le produit.",
     items: [
       "Base Adresse Nationale : résolution de l'adresse saisie.",
-      "Cadastre — API Carto de l'IGN : contour, surface et référence de la parcelle.",
+      "Cadastre (API Carto de l'IGN) : contour, surface et référence de la parcelle.",
       "Géoportail de l'Urbanisme (GPU) : zonage et règlement de zone, quand la commune y publie son document.",
       "API Carto du GPU : servitudes d'utilité publique disponibles (ABF, PPRI, PPRT, sites classés).",
-      "Géorisques — GASPAR et aléa retrait-gonflement des argiles : risques recensés.",
-      "DVF — Etalab : mutations autour de la parcelle, prix au m² de référence.",
-      "RGE Alti — IGN : altimétrie, pour apprécier la pente du terrain.",
-      "PVGIS — Commission européenne : irradiation solaire annuelle et orientation optimale.",
+      "Géorisques (GASPAR et aléa retrait-gonflement des argiles) : risques recensés.",
+      "DVF (Etalab) : mutations autour de la parcelle, prix au m² de référence.",
+      "RGE Alti (IGN) : altimétrie, pour apprécier la pente du terrain.",
+      "PVGIS (Commission européenne) : irradiation solaire annuelle et orientation optimale.",
     ],
     note:
-      "Chaque règle affichée porte l'indication de sa provenance — donnée de zone, analyse du règlement, profil de repli ou estimation — pour que vous sachiez ce qui est établi et ce qui reste à confirmer.",
+      "Chaque règle affichée porte l'indication de sa provenance (donnée de zone, analyse du règlement, profil de repli ou estimation) pour que vous sachiez ce qui est établi et ce qui reste à confirmer.",
   },
 
   // TODO(NADIR): cas client réel, avec accord écrit du client. Aucun
@@ -160,10 +154,10 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
     title: "À quoi ressemble une première lecture de parcelle",
     intro:
       "La restitution regroupe en une page ce qu'on cherche habituellement dans quatre outils différents : la parcelle, sa zone, ses règles et le volume qu'elles autorisent.",
-    tag: "Exemple fictif — parcelle AB0142",
+    tag: "Exemple fictif, parcelle AB0142",
     rows: [
       { label: "Surface de la parcelle", value: "1 820 m²" },
-      { label: "Zone d'urbanisme", value: "UB — zone urbaine" },
+      { label: "Zone d'urbanisme", value: "UB (zone urbaine)" },
       { label: "Emprise au sol maximale", value: "40 %" },
       { label: "Hauteur maximale autorisée", value: "12 m" },
       { label: "Surface de plancher potentielle (maximum théorique)", value: "≈ 1 240 m²" },
