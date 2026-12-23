@@ -52,6 +52,7 @@ export const SURFACE_DE_PLANCHER: MetierPageContent = {
   lede:
     "La surface de plancher est la somme des surfaces closes et couvertes d'une construction dont la hauteur sous plafond dépasse 1,80 m, mesurées au nu intérieur des façades, après huit déductions fixées par le code de l'urbanisme. Voici la méthode, un exemple fictif, et la différence avec l'enveloppe théorique qu'autorise un PLU.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Estimer la surface d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de la surface que ses règles permettent.",
 
   guide: {

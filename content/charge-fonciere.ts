@@ -55,6 +55,7 @@ export const CHARGE_FONCIERE: MetierPageContent = {
   lede:
     "La charge foncière est le coût total du terrain pour une opération immobilière : le prix payé au vendeur, les frais d'acquisition et, le cas échéant, les dépenses pour libérer le terrain. Un promoteur la calcule à rebours : prix de vente − coûts hors foncier − marge = charge foncière admissible. Cette page détaille la formule, un exemple chiffré fictif complet, l'incidence foncière au m² de surface de plancher, les erreurs à éviter et ce que Fonciable en chiffre à partir des données publiques d'une parcelle.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Calculer une charge foncière",
   ctaNote: "Parlons d'un terrain et du prix que votre opération peut supporter.",
 
   guide: {

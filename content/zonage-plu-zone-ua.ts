@@ -47,6 +47,7 @@ export const ZONE_UA: MetierPageContent = {
   lede:
     "Que peut-on construire en zone UA ? Cela dépend du règlement du PLU de la commune : il fixe les usages admis et peut encadrer l’implantation, la hauteur, l’emprise au sol et le stationnement. « Zone UA » ne figure nulle part dans le code de l'urbanisme. C'est le nom qu'un plan local d'urbanisme donne à l'un des secteurs de sa zone urbaine, très souvent le centre ancien. Ce que l'on peut y construire dépend donc du règlement de la commune, et de lui seul. Cette page explique d'où vient ce nom, ce qu'il recouvre en pratique, des exemples réels relevés au Géoportail de l'Urbanisme, et comment lire les règles d'un secteur UA.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'une parcelle en centre ancien.",
 
   guide: {

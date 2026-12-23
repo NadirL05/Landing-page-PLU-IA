@@ -38,6 +38,7 @@ export const ZONE_A: MetierPageContent = {
   lede:
     "La zone A protège les terres agricoles. On n'y construit pas librement : le code de l'urbanisme énumère les constructions qui peuvent y être autorisées. Voici la définition exacte, la liste prévue par le code, et ce que cela signifie pour une étude foncière.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'un terrain proche d'une zone agricole.",
 
   guide: {

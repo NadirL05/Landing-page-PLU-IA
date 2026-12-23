@@ -46,6 +46,7 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
   lede:
     "Analyser le PLU d'une parcelle, c'est retrouver la zone qui la couvre, extraire du règlement les quelques règles qui fixent le volume constructible, et savoir d'où vient chacune. Cette page détaille la méthode, les données publiques réellement interrogées par Fonciable, et ce qu'elles ne permettent pas de conclure.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Lire le PLU d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de la lecture de son PLU.",
 
   problem: {

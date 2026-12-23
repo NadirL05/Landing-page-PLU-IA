@@ -48,6 +48,7 @@ export const EMPRISE_AU_SOL: MetierPageContent = {
   lede:
     "L'emprise au sol est la projection verticale du volume d'une construction sur le terrain, débords et surplombs inclus. Le coefficient d'emprise au sol, quand le PLU en fixe un, limite la part de la parcelle que les constructions peuvent couvrir. Voici la définition légale, ce qui est compté, la lecture du CES, un exemple fictif et ce que Fonciable en calcule.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Lire l'emprise d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de l'emprise que son règlement autorise.",
 
   guide: {

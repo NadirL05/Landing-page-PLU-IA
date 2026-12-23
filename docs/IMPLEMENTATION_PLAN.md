@@ -159,6 +159,10 @@ Requête n° 1 du site : « bilan promoteur excel » (24 impressions, 1 clic, `/
 - [x] **L2 — Pages `/zonage-plu/zone-ua`, `zone-ub`, `zone-uc`** (≤ ½ j). Gabarit des pages de zone (fil d'Ariane accueil → Zonage PLU → secteur, WebPage + BreadcrumbList + FAQPage) ; UA, UB, UC présentés comme des conventions locales (le code ne connaît que U, AU, A, N) ; R151-17, R151-18, R151-19, R151-21, R151-39 liés sur Légifrance ; renvoi au Géoportail de l'Urbanisme ; exemples réels = libellés longs publiés au GPU (API Carto, relevé du 30/10/2026), jamais de règle chiffrée. Liens depuis `/zonage-plu` et `/zonage-plu/zone-u` ; sitemap, `llms.txt`. Fini quand : 3 routes ○, test E2E « Zones UA, UB, UC » vert (plus de 1 200 mots dans `<main>`), `seo:check` vert. Réf. : TRD §2, APP_FLOW §1 (E17-E23), §3.
   - Preuve (2026-10-30) : `npm run lint`, `npm run typecheck`, `npm run build -- --webpack` (3 routes ○ ajoutées), `PW_SKIP_BUILD=1 npx playwright test` : 50 passés ; `npm run seo:check` sur `next start` : 24 URL du sitemap, 26 liens internes, OK.
 
+## M — Essai gratuit sur les pages métier (demande de Nadir du 23/12/2026)
+
+- [x] **M1 — Bouton d'essai, traçabilité en haut de l'accueil, modèle Excel relié à l'essai** (≤ ½ j). Champs `trialCtaLabel` (obligatoire) et `trialNote` (optionnel) de `MetierPageContent` ; libellés limités à ce que contient l'offre Découverte. Fini quand : E2E « Essai gratuit sur les pages métier (M1) » et §3.6c verts. Réf. : PRD §6, APP_FLOW, TESTING §7.
+
 ## Exception explicite pour cette tâche — 21 octobre 2026
 
 Après présentation du blocage, Nadir a écrit exactement « skip docs pour cette tâche » dans le chat. L’exception est limitée au remplacement de la démonstration vidéo (PR #34) ; son accord de déploiement était déjà enregistré. Les choix Sentry/RGPD existants ne sont pas déclarés résolus et aucune case de conformité n’est cochée par dérogation.

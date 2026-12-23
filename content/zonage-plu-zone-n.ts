@@ -44,6 +44,7 @@ export const ZONE_N: MetierPageContent = {
   lede:
     "La zone N protège les espaces naturels, les forêts, les paysages et les secteurs exposés à certains risques. Comme en zone agricole, le code de l'urbanisme énumère ce qui peut y être autorisé. Voici la définition exacte, les cinq motifs de classement, et ce que cela implique pour une étude foncière.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'un terrain proche d'une zone naturelle.",
 
   guide: {

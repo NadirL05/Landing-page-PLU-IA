@@ -56,6 +56,7 @@ export const DIVISION_PARCELLAIRE: MetierPageContent = {
   lede:
     "Diviser un terrain pour en détacher un ou plusieurs lots à bâtir est encadré par le code de l'urbanisme : selon le projet, il faut une déclaration préalable ou un permis d'aménager, et les règles du PLU doivent rester respectées. Cette page explique les textes, les étapes, l'effet du PLU sur les lots, et ce que Fonciable aide à vérifier avant de lancer une division.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Simuler la division d'un terrain",
   ctaNote: "Parlons d'un terrain que vous envisagez de diviser.",
 
   guide: {

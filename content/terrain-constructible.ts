@@ -55,6 +55,7 @@ export const TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
   lede:
     "Un terrain est constructible si le document d'urbanisme de la commune l'autorise, si aucune servitude ou aucun risque ne l'interdit, et s'il peut être desservi. Cette page donne la méthode en six vérifications, les textes qui la fondent, et ce que Fonciable vérifie automatiquement à partir des données publiques.",
   ctaPrimaryLabel: "Prendre rendez-vous",
+  trialCtaLabel: "Vérifier une parcelle",
   ctaNote: "Parlons d'un terrain dont vous voulez connaître la constructibilité.",
 
   guide: {
