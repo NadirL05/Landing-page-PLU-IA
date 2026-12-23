@@ -141,10 +141,10 @@ export const ZONE_UC: MetierPageContent = {
     title: "Ce que Fonciable lit pour une parcelle en zone UC",
     intro: "L'outil lit le secteur publié pour la parcelle et le règlement de son document, sans plaquer de règles « typiques » d'une zone UC.",
     items: [
-      { ref: "UC.01", title: "Secteur exact et document en vigueur", body: "Le libellé (UC, UCa, UC4b…) et le type normalisé sont lus dans le Géoportail de l'Urbanisme et rattachés au document en vigueur de la commune." },
-      { ref: "UC.02", title: "Règles avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
-      { ref: "UC.03", title: "Tous les secteurs de la parcelle", body: "Une parcelle à cheval sur deux secteurs est signalée ; chaque secteur qui la touche est relevé." },
-      { ref: "UC.04", title: "Servitudes et risques", body: "Servitudes d'utilité publique disponibles et risques recensés sont ajoutés à la lecture de la zone." },
+      { title: "Secteur exact et document en vigueur", body: "Le libellé (UC, UCa, UC4b…) et le type normalisé sont lus dans le Géoportail de l'Urbanisme et rattachés au document en vigueur de la commune." },
+      { title: "Règles avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
+      { title: "Tous les secteurs de la parcelle", body: "Une parcelle à cheval sur deux secteurs est signalée ; chaque secteur qui la touche est relevé." },
+      { title: "Servitudes et risques", body: "Servitudes d'utilité publique disponibles et risques recensés sont ajoutés à la lecture de la zone." },
     ],
     contextLink: {
       text: "La lecture complète d'une parcelle, avec un exemple réel, est détaillée sur",

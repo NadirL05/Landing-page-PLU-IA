@@ -244,22 +244,18 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
       "Puisque cette page est publiée par l'éditeur de Fonciable, voici son périmètre exact, tel que décrit sur fonciable.fr.",
     items: [
       {
-        ref: "CO.01",
         title: "Règles sourcées",
         body: "Chaque règle lue indique sa provenance, avec la page du règlement quand elle est disponible.",
       },
       {
-        ref: "CO.02",
         title: "Enveloppe théorique",
         body: "Une fourchette de surface de plancher n'est calculée que si l'emprise et la hauteur sont des valeurs simples.",
       },
       {
-        ref: "CO.03",
         title: "Servitudes publiées seulement",
         body: "Les servitudes interrogées sont celles publiées sur le Géoportail de l'Urbanisme : leur absence de résultat ne prouve pas leur absence.",
       },
       {
-        ref: "CO.04",
         title: "Pas d'acte",
         body: "Fonciable ne délivre aucun document de renseignements d'urbanisme, aucun certificat, aucun acte opposable.",
       },

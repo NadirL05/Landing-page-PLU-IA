@@ -146,10 +146,10 @@ export const ZONE_UA: MetierPageContent = {
     intro:
       "L'outil ne suppose rien à partir des lettres « UA » : il lit le secteur de la parcelle à la source, puis le règlement de ce document, et indique d'où vient chaque valeur.",
     items: [
-      { ref: "UA.01", title: "Secteur exact et document en vigueur", body: "Le libellé du secteur (UA, UAb, UA4…) et son type normalisé sont lus dans le Géoportail de l'Urbanisme et rattachés au document en vigueur de la commune." },
-      { ref: "UA.02", title: "Tous les secteurs de la parcelle", body: "Une limite entre UA et un autre secteur peut couper un terrain : chaque secteur qui touche la parcelle est relevé, et une couche indisponible donne un statut inconnu, jamais une absence." },
-      { ref: "UA.03", title: "Règles avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
-      { ref: "UA.04", title: "Servitudes signalées", body: "Les servitudes d'utilité publique disponibles sont relevées ; site classé, espace boisé classé et canalisation de matières dangereuses sont traités comme bloquants." },
+      { title: "Secteur exact et document en vigueur", body: "Le libellé du secteur (UA, UAb, UA4…) et son type normalisé sont lus dans le Géoportail de l'Urbanisme et rattachés au document en vigueur de la commune." },
+      { title: "Tous les secteurs de la parcelle", body: "Une limite entre UA et un autre secteur peut couper un terrain : chaque secteur qui touche la parcelle est relevé, et une couche indisponible donne un statut inconnu, jamais une absence." },
+      { title: "Règles avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
+      { title: "Servitudes signalées", body: "Les servitudes d'utilité publique disponibles sont relevées ; site classé, espace boisé classé et canalisation de matières dangereuses sont traités comme bloquants." },
     ],
     contextLink: {
       text: "La lecture complète d'une parcelle, avec un exemple réel, est détaillée sur",

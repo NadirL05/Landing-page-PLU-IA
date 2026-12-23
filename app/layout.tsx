@@ -16,7 +16,7 @@ const spaceMono = Space_Mono({ subsets: ["latin"], weight: ["400", "700"], varia
 
 const SITE_DESCRIPTION =
   "Analyse de parcelle, règles d’urbanisme, potentiel constructible et bilan promoteur : Fonciable croise les données publiques pour éclairer vos décisions.";
-const SITE_TITLE = "Fonciable — Analyse foncière, urbanisme et bilan promoteur";
+const SITE_TITLE = "Fonciable : analyse foncière, urbanisme et bilan promoteur";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND_URL),
@@ -98,12 +98,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script>{'window.cmp_setlang="FR";'}</script>
       </head>
       <body>
-        {/* Sans JS, la choréographie de scroll (composants Reveal) ne
-            s'active jamais : on force le contenu visible pour ne pas le
-            masquer indéfiniment. */}
-        <noscript>
-          <style>{`.reveal, .reveal-scale { opacity: 1 !important; transform: none !important; }`}</style>
-        </noscript>
         {/*
          * GoogleTag/MetaPixel ne se montent qu'après consentement (Google
          * Consent Mode v2, lu depuis dataLayer — voir consent-gate.tsx).

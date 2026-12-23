@@ -151,27 +151,22 @@ export const CERTIFICAT_URBANISME: MetierPageContent = {
       "Fonciable ne délivre pas de certificat d'urbanisme et n'en remplace pas un : c'est un outil d'aide à la décision, pas un acte de l'administration. Il aide à préparer la demande en réunissant les vérifications amont.",
     items: [
       {
-        ref: "CU.01",
         title: "Aucun acte opposable",
         body: "Les résultats sont des estimations issues de sources publiques : ni certificat d'urbanisme, ni autorisation, ni conseil juridique.",
       },
       {
-        ref: "CU.02",
         title: "Zone et document en vigueur",
         body: "Le zonage de la parcelle est lu dans le Géoportail de l'Urbanisme, avec le règlement de zone quand la commune l'y publie.",
       },
       {
-        ref: "CU.03",
         title: "Servitudes publiées",
         body: "Les servitudes d'utilité publique publiées sur le Géoportail de l'Urbanisme sont interrogées via l'API Carto ; leur absence de résultat ne prouve pas leur absence.",
       },
       {
-        ref: "CU.04",
         title: "Risques recensés",
         body: "Les risques connus de Géorisques sont relevés pour la parcelle.",
       },
       {
-        ref: "CU.05",
         title: "Le CUb dans les étapes d'une division",
         body: "Dans le module de division, le certificat d'urbanisme opérationnel est la première étape listée, avant le bornage et la déclaration préalable.",
       },

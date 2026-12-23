@@ -186,32 +186,26 @@ export const CHARGE_FONCIERE: MetierPageContent = {
       "Le calcul se fait dans l'application, à partir de la parcelle choisie et de vos hypothèses. Chaque valeur indique son origine ; rien n'est calculé sur cette page publique.",
     items: [
       {
-        ref: "CF.01",
         title: "Surface de plancher potentielle",
         body: "Surface de la parcelle × emprise au sol maximale × nombre de niveaux permis par la hauteur maximale. Le calcul n'est fait qu'en zone constructible et seulement lorsque l'application des règles à toute la parcelle est vérifiée.",
       },
       {
-        ref: "CF.02",
         title: "Prix de sortie sourcé",
         body: "Le prix de vente au m² s'appuie sur les mutations DVF relevées autour de la parcelle. Sans mutation exploitable, une valeur de repli est utilisée et signalée comme telle.",
       },
       {
-        ref: "CF.03",
         title: "Mode compte à rebours",
         body: "La marge cible pilote directement l'offre d'achat maximale : le prix du terrain n'est plus une saisie, il est calculé pour que l'opération atteigne la marge visée.",
       },
       {
-        ref: "CF.04",
         title: "Frais liés au prix du terrain",
         body: "Les frais de notaire sur le terrain et les frais financiers dépendent eux-mêmes du prix du terrain : le calcul en tient compte au lieu de les figer, pour que la marge obtenue en achetant au prix maximal soit bien la marge visée.",
       },
       {
-        ref: "CF.05",
         title: "Acquisition maximale sous variations",
         body: "L'acquisition maximale est recalculée avec un prix de vente et un coût de travaux à plus ou moins 10 %, et, si le financement mois par mois est activé, avec une durée allongée et un taux relevé.",
       },
       {
-        ref: "CF.06",
         title: "Pas de chiffre sans règles vérifiées",
         body: "Si les règles applicables à la parcelle ne sont pas vérifiées, l'outil indique que la surface de plancher et la charge foncière ne sont pas chiffrables plutôt que d'afficher un montant. En zone agricole ou naturelle, aucun bilan n'est produit.",
       },

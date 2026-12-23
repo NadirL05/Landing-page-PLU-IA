@@ -13,7 +13,7 @@ import type { SceneStore } from "@/components/sceneStore";
 const PARCEL_SRC = "/house/parcelle-1280.webp";
 const PARCEL_SRCSET =
   "/house/parcelle-828.webp 828w, /house/parcelle-1280.webp 1280w, /house/parcelle-1920.webp 1920w, /house/parcelle.webp 2688w";
-const PARCEL_SIZES = "(max-width: 768px) 135vw, 58vw";
+const PARCEL_SIZES = "(max-width: 767px) 110vw, 58vw";
 
 /**
  * Scène photoréaliste fixe derrière la page, en deux actes :
@@ -190,7 +190,7 @@ export function HousePhotoStack({
 
   return (
     <div
-      className="house-photo pointer-events-none fixed z-[1] aspect-video w-[58vw] max-w-[1100px] max-md:left-1/2 max-md:top-[8vh] max-md:w-[135vw] max-md:-translate-x-1/2 md:right-[1vw] md:top-[15vh]"
+      className="house-photo pointer-events-none fixed z-[1] aspect-video w-[58vw] max-w-[1100px] max-md:left-1/2 max-md:top-[64px] max-md:w-[110vw] max-md:-translate-x-1/2 md:right-[1vw] md:top-[15vh]"
       aria-hidden="true"
     >
       <div ref={dollyRef} className="house-photo-mask absolute inset-0 will-change-transform">
@@ -231,7 +231,7 @@ export function HousePhotoStack({
         {/* Acte 2 : construction de la maison, tête de lecture pilotée par le scroll. */}
         <div ref={videoLayerRef} className="absolute inset-0" style={{ opacity: 0, visibility: "hidden" }}>
           {reduced ? (
-            <Image src="/house/stage-5.webp" alt="" fill sizes="(max-width: 768px) 135vw, 58vw" unoptimized className="object-cover" />
+            <Image src="/house/stage-5.webp" alt="" fill sizes="(max-width: 767px) 110vw, 58vw" unoptimized className="object-cover" />
           ) : (
             <video
               ref={videoRef}

@@ -68,9 +68,9 @@ test.describe("Parcours principal — accueil", () => {
     await expect(trial).toHaveCount(1);
     await expect(trial).toHaveAttribute("href", APP_SIGNUP_URL);
     // Mention fiscale : franchise en base de TVA (art. 293 B du CGI).
-    await expect(tarifs.getByText("Prix nets — TVA non applicable, article 293 B du code général des impôts.").first()).toBeVisible();
+    await expect(tarifs.getByText("Prix nets, TVA non applicable, article 293 B du code général des impôts.").first()).toBeVisible();
     // Pas de mention fiscale sur les cartes : 3 offres payantes, pas la Découverte gratuite.
-    await expect(tarifs.getByText("Prix nets — TVA non applicable, article 293 B du code général des impôts.", { exact: true })).toHaveCount(3);
+    await expect(tarifs.getByText("Prix nets, TVA non applicable, article 293 B du code général des impôts.", { exact: true })).toHaveCount(3);
     await expect(page.getByText(/hors taxes|TVA 20 %/)).toHaveCount(0);
     // Deux souscriptions (Starter, Pro) + un contact (Entreprise).
     const subscribe = tarifs.getByRole("link", { name: "Souscrire" });
@@ -145,6 +145,16 @@ test.describe("Parcours principal — mobile 390×844", () => {
     await page.getByRole("button", { name: "Fermer le menu" }).click();
     await expect(panel).toHaveCount(0);
   });
+
+  test("M2 : le titre du hero est sous la photo, le bouton principal dans le premier écran", async ({ page }) => {
+    await page.goto("/");
+    const photo = (await page.locator(".house-photo").boundingBox())!;
+    const title = (await page.locator("h1").boundingBox())!;
+    const cta = (await page.locator("main").getByRole("link", { name: "Prendre rendez-vous" }).first().boundingBox())!;
+    // Les 16 derniers % de la photo sont estompés par son masque.
+    expect(title.y).toBeGreaterThanOrEqual(photo.y + photo.height * 0.84);
+    expect(cta.y + cta.height).toBeLessThanOrEqual(844);
+  });
 });
 
 test.describe("Parcours principal — prefers-reduced-motion", () => {
@@ -166,4 +176,20 @@ test.describe("Parcours principal — prefers-reduced-motion", () => {
     expect(pageErrors.map((e) => e.message)).toEqual([]);
     expect(consoleErrors).toEqual([]);
   });
+});
+
+/** Passe anti-IA (M2, 23/12/2026) : rien n'est masqué en attendant le défilement. */
+test.describe("Passe anti-IA (M2)", () => {
+  for (const path of ["/", "/bilan-promoteur", "/prospection-fonciere", "/faisabilite-fonciere"]) {
+    test(`${path} : texte visible d'emblée, sans tiret cadratin`, async ({ page }) => {
+      await page.goto(path);
+      const main = page.locator("main");
+      await expect(main.locator("h1")).toBeVisible();
+      const hidden = await main.locator("*").evaluateAll(
+        (nodes) => nodes.filter((node) => getComputedStyle(node).opacity === "0" && node.textContent?.trim()).length
+      );
+      expect(hidden).toBe(0);
+      expect(await main.innerText()).not.toContain("—");
+    });
+  }
 });

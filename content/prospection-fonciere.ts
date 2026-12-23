@@ -34,7 +34,7 @@ export const PROSPECTION_FONCIERE: MetierPageContent = {
   eyebrow: "Balayage de territoire · potentiel résiduel · fiabilité",
   h1: "Prospection foncière : repérer les parcelles qui méritent un appel",
   lede:
-    "La prospection foncière consiste à faire remonter, sur un territoire donné, les terrains dont le potentiel constructible n'est pas encore consommé. Cette page explique la méthode, les données qu'elle mobilise et — surtout — les faux positifs qu'elle peut produire.",
+    "La prospection foncière consiste à faire remonter, sur un territoire donné, les terrains dont le potentiel constructible n'est pas encore consommé. Cette page explique la méthode, les données qu'elle mobilise et surtout les faux positifs qu'elle peut produire.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Essayer sur une parcelle",
   trialNote: "Les scans de prospection sont réservés aux abonnés.",
@@ -49,7 +49,7 @@ export const PROSPECTION_FONCIERE: MetierPageContent = {
     points: [
       {
         title: "Le potentiel se mesure en écart, pas en surface",
-        body: "Ce qui compte n'est ni la taille de la parcelle ni celle du bâtiment, mais la différence entre ce que la zone autorise et ce qui est déjà construit. C'est cet écart — la surface de plancher résiduelle — qui décide s'il y a une opération à faire.",
+        body: "Ce qui compte n'est ni la taille de la parcelle ni celle du bâtiment, mais la différence entre ce que la zone autorise et ce qui est déjà construit. C'est cet écart, la surface de plancher résiduelle, qui décide s'il y a une opération à faire.",
       },
       {
         title: "Un candidat non vérifiable n'est pas un candidat",
@@ -68,32 +68,26 @@ export const PROSPECTION_FONCIERE: MetierPageContent = {
       "Le scan compare, parcelle par parcelle, ce que le document d'urbanisme autorise et ce qui est déjà bâti, puis classe les candidats sur un score composite. Le calcul s'exécute dans l'application ; cette page en décrit seulement la logique.",
     items: [
       {
-        ref: "PF.01",
         title: "Emprise de scan",
-        body: "Le balayage porte sur un territoire délimité — une commune ou une zone tracée sur la carte — et sur les types de zones que vous retenez.",
+        body: "Le balayage porte sur un territoire délimité (une commune ou une zone tracée sur la carte) et sur les types de zones que vous retenez.",
       },
       {
-        ref: "PF.02",
         title: "Potentiel de surface de plancher résiduelle",
         body: "Pour chaque parcelle : la surface de plancher autorisée par les règles de la zone, moins la surface de plancher déjà bâtie estimée à partir des bâtiments référencés. L'écart, s'il est positif, constitue le potentiel.",
       },
       {
-        ref: "PF.03",
         title: "Valorisation issue du bilan promoteur",
         body: "Le même moteur de bilan que celui des études individuelles est appliqué au potentiel de chaque candidat, pour vérifier qu'un écart de surface se traduit bien par une opération finançable.",
       },
       {
-        ref: "PF.04",
         title: "Fiabilité des données",
         body: "Chaque candidat porte un indicateur de fiabilité dépendant de la qualité des données disponibles : couverture du bâti, origine de la règle d'urbanisme retenue, présence de mutations exploitables à proximité.",
       },
       {
-        ref: "PF.05",
         title: "Opportunité foncière recensée",
         body: "La proximité d'une friche recensée par Cartofriches (Cerema) ou d'un site foncier d'activités référencé par FUSAC (Cerema) constitue un signal indépendant du calcul d'urbanisme, pris en compte dans le classement lorsque ces référentiels sont disponibles sur le territoire scanné.",
       },
       {
-        ref: "PF.06",
         title: "Zones inconstructibles écartées d'emblée",
         body: "Les parcelles situées en zone agricole ou naturelle sont exclues du scan : y calculer un potentiel n'aurait aucun sens et produirait des candidats systématiquement faux.",
       },
@@ -131,12 +125,12 @@ export const PROSPECTION_FONCIERE: MetierPageContent = {
     intro:
       "Un classement ne vaut que par la qualité de ses entrées. Voici les sources réellement interrogées par le moteur de prospection.",
     items: [
-      "Cadastre — API Carto de l'IGN : contour et surface de chaque parcelle balayée.",
+      "Cadastre (API Carto de l'IGN) : contour et surface de chaque parcelle balayée.",
       "Zonage d'urbanisme issu du Géoportail de l'Urbanisme : règles applicables par zone.",
       "Référentiel National des Bâtiments (RNB) : bâtiments existants sur la parcelle, pour estimer la surface déjà construite.",
-      "DVF — Etalab : mutations locales, qui alimentent la valorisation estimée.",
-      "Cartofriches — Cerema : friches recensées à proximité, signal d'opportunité foncière.",
-      "FUSAC — Cerema : sites fonciers à usage d'activités (industriel, logistique, commercial, tertiaire) recensés à proximité.",
+      "DVF (Etalab) : mutations locales, qui alimentent la valorisation estimée.",
+      "Cartofriches (Cerema) : friches recensées à proximité, signal d'opportunité foncière.",
+      "FUSAC (Cerema) : sites fonciers à usage d'activités (industriel, logistique, commercial, tertiaire) recensés à proximité.",
       "Sitadel (permis de construire) et consommation d'espaces naturels, agricoles et forestiers (période de référence ZAN, Cerema) : contexte de la commune, jamais rattaché à une parcelle.",
     ],
     note:
@@ -149,7 +143,7 @@ export const PROSPECTION_FONCIERE: MetierPageContent = {
     title: "À quoi ressemble un candidat de la liste",
     intro:
       "Chaque ligne du résultat porte son potentiel, sa valorisation estimée et son niveau de fiabilité : de quoi décider d'un appel en connaissance de cause.",
-    tag: "Exemple fictif — parcelle AB0142",
+    tag: "Exemple fictif, parcelle AB0142",
     rows: [
       { label: "Surface de plancher autorisée (maximum théorique)", value: "1 240 m²" },
       { label: "Surface de plancher existante estimée", value: "310 m²" },

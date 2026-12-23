@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
 import { JsonLd } from "@/components/JsonLd";
-import { Reveal } from "@/components/Reveal";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { IconArrow, IconCheck } from "@/components/icons";
@@ -22,8 +21,8 @@ import type { MetierPageContent } from "@/components/metier/types";
  * Aucun calcul n'est exécuté ici — pas de moteur, pas de base, pas de
  * formulaire, aucune donnée personnelle collectée.
  *
- * Composant serveur : le seul JS embarqué vient de <Reveal> (animation
- * d'apparition) et de <TrackedCta> (événement analytics au clic). Le contenu
+ * Composant serveur : le seul JS embarqué vient de
+ * <TrackedCta> (événement analytics au clic). Le contenu
  * complet est présent dans le HTML rendu, sans JavaScript.
  */
 export function MetierPage({ content }: { content: MetierPageContent }) {
@@ -82,10 +81,10 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {/* ===== 2. Hero ===== */}
         <section className="hero-surface relative overflow-hidden" aria-labelledby="page-title">
           <div className="relative z-10 mx-auto max-w-[1180px] px-6 pb-20 pt-10 lg:pb-24">
-            <Reveal>
-              <span className="hero-pill mb-7">{content.eyebrow}</span>
-            </Reveal>
-            <Reveal delay={60}>
+            <div>
+              <p className="kicker mb-5">{content.eyebrow}</p>
+            </div>
+            <div>
               <h1
                 id="page-title"
                 className="font-display max-w-4xl text-[length:var(--text-hero-sub)] font-normal leading-[1.02] tracking-[-0.025em] md:text-[length:var(--text-hero)]"
@@ -129,7 +128,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 {FREE_TRIAL_TAGLINE}{content.trialNote ? ` ${content.trialNote}` : null}{" "}
                 <Link href="/#tarifs" className="underline underline-offset-2 transition hover:opacity-70">Voir les tarifs</Link>
               </p>
-            </Reveal>
+            </div>
             <p className="mt-10 max-w-2xl text-[12px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{DISCLAIMER_SHORT}</p>
           </div>
         </section>
@@ -138,7 +137,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {content.comparison ? (
           <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="comparatif-heading">
             <div className="mx-auto max-w-[1180px] px-6">
-              <Reveal className="mb-10 max-w-3xl">
+              <div className="mb-10 max-w-3xl">
                 <div className="kicker mb-4">{content.comparison.kicker}</div>
                 <h2 id="comparatif-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                   {content.comparison.title}
@@ -146,7 +145,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 {content.comparison.intro ? (
                   <p className="mt-5 max-w-2xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{content.comparison.intro}</p>
                 ) : null}
-              </Reveal>
+              </div>
               {/* Défilement horizontal limité au tableau : la page elle-même
                   ne déborde jamais sur mobile. */}
               <div className="overflow-x-auto" role="region" aria-labelledby="comparatif-heading" tabIndex={0}>
@@ -184,7 +183,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {content.guide ? (
           <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="guide-heading">
             <div className="mx-auto max-w-[1180px] px-6">
-              <Reveal className="mb-12 max-w-3xl">
+              <div className="mb-12 max-w-3xl">
                 <div className="kicker mb-4">{content.guide.kicker}</div>
                 <h2 id="guide-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                   {content.guide.title}
@@ -192,7 +191,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 {content.guide.intro ? (
                   <p className="mt-5 max-w-2xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{content.guide.intro}</p>
                 ) : null}
-              </Reveal>
+              </div>
               <div className="max-w-3xl space-y-12">
                 {content.guide.blocks.map((block) => (
                   <div key={block.title}>
@@ -249,8 +248,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {/* ===== 3. Problème métier ===== */}
         <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="probleme-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal className="mb-12 max-w-3xl">
-              <div className="kicker mb-4">Le problème</div>
+            <div className="mb-12 max-w-3xl">
               <h2 id="probleme-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                 {content.problem.title}
               </h2>
@@ -259,15 +257,15 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   {paragraph}
                 </p>
               ))}
-            </Reveal>
+            </div>
             <div className="metier-grid">
-              {content.problem.points.map((point, i) => (
-                <Reveal key={point.title} delay={i * 70}>
+              {content.problem.points.map((point) => (
+                <div key={point.title}>
                   <div className="h-full p-7">
                     <h3 className="font-display mb-2 text-[15px] font-normal" style={{ color: "var(--ink)" }}>{point.title}</h3>
                     <p className="text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{point.body}</p>
                   </div>
-                </Reveal>
+                </div>
               ))}
             </div>
           </div>
@@ -276,24 +274,22 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {/* ===== 4. Ce que fait réellement l'outil ===== */}
         <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="capacites-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal className="mb-12 max-w-3xl">
-              <div className="kicker mb-4">Ce que fait {BRAND_NAME}</div>
+            <div className="mb-12 max-w-3xl">
               <h2 id="capacites-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                 {content.capabilities.title}
               </h2>
               <p className="mt-5 max-w-2xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                 {content.capabilities.intro}
               </p>
-            </Reveal>
+            </div>
             <div className="metier-grid">
-              {content.capabilities.items.map((item, i) => (
-                <Reveal key={item.title} delay={i * 60}>
+              {content.capabilities.items.map((item) => (
+                <div key={item.title}>
                   <div className="card-lift flex h-full flex-col p-7">
-                    <span className="font-mono mb-4 text-[10px] font-bold tracking-[0.1em]" style={{ color: "var(--terracotta)" }}>{item.ref}</span>
                     <h3 className="font-display mb-2 text-[15px] font-normal" style={{ color: "var(--ink)" }}>{item.title}</h3>
                     <p className="text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{item.body}</p>
                   </div>
-                </Reveal>
+                </div>
               ))}
             </div>
             {content.capabilities.contextLink ? (
@@ -311,26 +307,21 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {/* ===== 5. Parcours ===== */}
         <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="parcours-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal className="mb-8 max-w-2xl">
-              <div className="kicker mb-4">Déroulé</div>
+            <div className="mb-8 max-w-2xl">
               <h2 id="parcours-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                 {content.steps.title}
               </h2>
-            </Reveal>
-            {/* Même gabarit « planche » que l'accueil (.process-row) : des
-                <div> et non une <ol>, parce que <Reveal> insère un conteneur
-                autour de chaque étape — un <div> entre <ol> et <li> serait du
-                HTML invalide. L'ordre est porté par la numérotation visible
-                et par le titre de chaque étape. */}
+            </div>
+            {/* Même gabarit que les étapes de l'accueil (.process-row). */}
             <div>
-              {content.steps.items.map((step, i) => (
-                <Reveal key={step.n} delay={i * 90} className="process-row">
-                  <div className="process-num" style={{ color: i % 2 === 0 ? "var(--terracotta)" : "var(--brand)" }}>{step.n}</div>
+              {content.steps.items.map((step) => (
+                <div key={step.n} className="process-row">
+                  <div className="process-num">{step.n}</div>
                   <div className="pt-1.5 md:pt-3">
                     <h3 className="font-display mb-2.5 text-xl font-normal md:text-2xl" style={{ color: "var(--ink)" }}>{step.title}</h3>
                     <p className="max-w-2xl text-[14.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{step.body}</p>
                   </div>
-                </Reveal>
+                </div>
               ))}
             </div>
           </div>
@@ -339,15 +330,14 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {/* ===== 6. Données et sources réellement utilisées ===== */}
         <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="sources-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal className="mb-10 max-w-3xl">
-              <div className="kicker mb-4">Données</div>
+            <div className="mb-10 max-w-3xl">
               <h2 id="sources-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                 {content.sources.title}
               </h2>
               <p className="mt-5 max-w-2xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                 {content.sources.intro}
               </p>
-            </Reveal>
+            </div>
             <ul className="m-0 grid list-none grid-cols-1 gap-3 p-0 md:grid-cols-2">
               {content.sources.items.map((item) => (
                 <li key={item} className="flex gap-2.5 text-[13.5px] leading-relaxed" style={{ color: "var(--ink)" }}>
@@ -367,16 +357,15 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {proof ? (
         <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="exemple-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal className="mb-10 max-w-3xl">
-              <div className="kicker mb-4">Exemple</div>
+            <div className="mb-10 max-w-3xl">
               <h2 id="exemple-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                 {proof.title}
               </h2>
               <p className="mt-5 max-w-2xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                 {proof.intro}
               </p>
-            </Reveal>
-            <Reveal delay={80}>
+            </div>
+            <div>
               {/* Représentation statique de la lecture proposée par l'outil,
                   construite en HTML/CSS : pas une capture d'écran (aucune
                   n'existe encore dans public/), et surtout pas un faux
@@ -404,7 +393,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   {proof.caption}
                 </figcaption>
               </figure>
-            </Reveal>
+            </div>
           </div>
         </section>
         ) : null}
@@ -413,16 +402,15 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {content.download ? (
         <section id="modele-excel" className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="telechargement-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal className="mb-10 max-w-3xl">
-              <div className="kicker mb-4">Modèle gratuit</div>
+            <div className="mb-10 max-w-3xl">
               <h2 id="telechargement-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                 {content.download.title}
               </h2>
               <p className="mt-5 max-w-2xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                 {content.download.intro}
               </p>
-            </Reveal>
-            <Reveal delay={80}>
+            </div>
+            <div>
               <div className="flex max-w-3xl flex-col gap-5 border p-7 md:p-9" style={{ borderColor: "var(--brand)" }}>
                 <ul className="m-0 list-none space-y-3 p-0 text-[14px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                   {content.download.contents.map((item) => (
@@ -457,7 +445,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   </p>
                 ) : null}
               </div>
-            </Reveal>
+            </div>
           </div>
         </section>
         ) : null}
@@ -465,16 +453,15 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
         {/* ===== 8. Limites et vérifications ===== */}
         <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="limites-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal className="mb-10 max-w-3xl">
-              <div className="kicker mb-4">Limites</div>
+            <div className="mb-10 max-w-3xl">
               <h2 id="limites-heading" className="font-display text-3xl font-normal leading-[1.08] tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                 {content.limits.title}
               </h2>
               <p className="mt-5 max-w-2xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                 {content.limits.intro}
               </p>
-            </Reveal>
-            <Reveal delay={80}>
+            </div>
+            <div>
               <div className="spec-card p-7 md:p-9">
                 <ul className="m-0 list-none space-y-4 p-0 text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                   {content.limits.items.map((item) => (
@@ -486,21 +473,20 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   <a href={`${APP_URL}/cgv`} className="underline transition hover:opacity-70">Conditions générales</a>.
                 </p>
               </div>
-            </Reveal>
+            </div>
           </div>
         </section>
 
         {/* ===== 9. FAQ propre à l'intention de la page ===== */}
-        <FaqSection items={content.faq} eyebrow="FAQ" title="Questions fréquentes" id="faq" />
+        <FaqSection items={content.faq} title="Questions fréquentes" id="faq" />
 
         {/* ===== 10. CTA final ===== */}
         <section className="border-t py-24" style={{ borderColor: "var(--line-strong)" }} aria-labelledby="cta-heading">
           <div className="mx-auto max-w-[1180px] px-6">
-            <Reveal variant="scale">
+            <div>
               <div className="reg-marks grid-paper relative overflow-hidden p-10 md:p-14" style={{ border: "1px solid var(--brand)" }}>
                 <div className="relative grid grid-cols-1 items-center gap-8 md:grid-cols-[1fr_auto]">
                   <div>
-                    <div className="kicker mb-4">Échanger sur votre projet</div>
                     <h2 id="cta-heading" className="font-display text-3xl font-normal leading-tight tracking-tight md:text-4xl" style={{ color: "var(--ink)" }}>
                       {content.finalCta.title}
                     </h2>
@@ -533,7 +519,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   </div>
                 </div>
               </div>
-            </Reveal>
+            </div>
           </div>
         </section>
 
@@ -546,7 +532,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
             <div className="metier-grid">
               {others.map((page) => (
                 <Link key={page.slug} href={page.slug} className="card-lift block h-full p-7">
-                  <span className="mono-label" style={{ color: "var(--terracotta)" }}>{page.navLabel}</span>
+                  <span className="text-[15px] font-semibold" style={{ color: "var(--ink)" }}>{page.navLabel}</span>
                   <p className="mt-3 text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{page.summary}</p>
                   <span className="mt-4 inline-flex items-center gap-2 text-[13px] font-medium" style={{ color: "var(--brand)" }}>
                     {page.linkLabel}
@@ -555,7 +541,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 </Link>
               ))}
               <Link href="/" className="card-lift block h-full p-7">
-                <span className="mono-label" style={{ color: "var(--terracotta)" }}>Accueil</span>
+                <span className="text-[15px] font-semibold" style={{ color: "var(--ink)" }}>Accueil</span>
                 <p className="mt-3 text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
                   Vue d&apos;ensemble de {BRAND_NAME} : fonctionnalités, sources interrogées, périmètre, limites et tarifs.
                 </p>

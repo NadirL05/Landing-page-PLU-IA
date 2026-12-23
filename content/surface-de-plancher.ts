@@ -151,27 +151,22 @@ export const SURFACE_DE_PLANCHER: MetierPageContent = {
       "Fonciable calcule une enveloppe théorique à partir des règles lues. Il n'applique aucune des déductions de l'article R111-22 : la surface de plancher d'un projet se mesure sur plans.",
     items: [
       {
-        ref: "SP.01",
         title: "Surface de plancher maximale théorique",
         body: "Emprise effective × niveaux, soit la partie entière de la hauteur maximale divisée par 3 m par défaut.",
       },
       {
-        ref: "SP.02",
         title: "Hauteur lue en mètres ou en niveaux",
         body: "Une hauteur écrite « 12 m » ou « R+2 » dans le règlement est convertie en nombre de niveaux.",
       },
       {
-        ref: "SP.03",
         title: "Emprise plafonnée par les espaces verts",
         body: "L'emprise retenue ne dépasse pas ce que laisse la part d'espaces verts ; un total supérieur à 100 % est signalé comme contradiction.",
       },
       {
-        ref: "SP.04",
         title: "Origine de chaque limite",
         body: "Une emprise ou une hauteur issue d'un profil statistique, faute de règlement, déclenche un avertissement ; la source de chaque limite est indiquée.",
       },
       {
-        ref: "SP.05",
         title: "Surface vendable pour le bilan",
         body: "Dans le bilan, la surface de plancher devient surface vendable par un coefficient par défaut : 0,88 en collectif, 0,92 en individuel groupé, 0,90 en bureaux.",
       },

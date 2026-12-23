@@ -127,9 +127,9 @@ export const ZONE_U: MetierPageContent = {
     title: "Ce que Fonciable lit pour une parcelle en zone U",
     intro: "L'outil relève le secteur exact et les règles qui en découlent, chacune avec sa source.",
     items: [
-      { ref: "ZU.01", title: "Secteur exact et document en vigueur", body: "Le secteur (par exemple UMap) est lu dans le Géoportail de l'Urbanisme et rattaché au document en vigueur ; tous les secteurs qui touchent la parcelle sont relevés." },
-      { ref: "ZU.02", title: "Règles du secteur avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
-      { ref: "ZU.03", title: "Servitudes bloquantes", body: "Site classé, espace boisé classé et canalisation de matières dangereuses sont traités comme bloquants ; un plan de prévention des risques l'est en zone rouge." },
+      { title: "Secteur exact et document en vigueur", body: "Le secteur (par exemple UMap) est lu dans le Géoportail de l'Urbanisme et rattaché au document en vigueur ; tous les secteurs qui touchent la parcelle sont relevés." },
+      { title: "Règles du secteur avec leur provenance", body: "Emprise au sol, hauteur, retraits et espaces verts : chaque règle indique si elle vient de la base de zones, de la lecture du règlement, d'un profil de repli ou d'une estimation." },
+      { title: "Servitudes bloquantes", body: "Site classé, espace boisé classé et canalisation de matières dangereuses sont traités comme bloquants ; un plan de prévention des risques l'est en zone rouge." },
     ],
   },
 

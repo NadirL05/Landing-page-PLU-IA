@@ -10,8 +10,7 @@
 | React | 19.2.8 | Imposé par Next 16. |
 | TypeScript | ^5 | Contrats typés pour le contenu éditorial (`MetierPageContent`) et les plans. |
 | Tailwind CSS v4 | ^4 (`@tailwindcss/postcss`) | Styles utilitaires sans runtime ; tokens dans `app/globals.css`. |
-| three + @react-three/fiber | ^0.185.1 / ^9.7.0 | Scène 3D parcelle → maison au scroll (`components/PageScene.tsx`, `ParcelMassingScene.tsx`). |
-| framer-motion | ^14.1.0 | Animations d'apparition. [Déduit : composants `Reveal`, `MobileNav`] |
+| three + @react-three/fiber | ^0.185.1 / ^9.7.0 | Scène 3D parcelle → maison au scroll (`components/PageScene.tsx`, `ParcelMassingScene.tsx`). Le texte, lui, est visible d'emblée : `Reveal` et framer-motion retirés le 23/12/2026. |
 | @sentry/nextjs | ^10.78.0 | Suivi d'erreurs client/serveur/edge + replays. |
 | ESLint 9 + eslint-config-next | 16.5.1 | Seul contrôle qualité automatisé aujourd'hui. |
 | Polices | `next/font/google` (Instrument Serif, Plus Jakarta Sans, Space Mono) | Auto-hébergées au build → `font-src 'self'` suffit. |

@@ -135,32 +135,26 @@ export const DENT_CREUSE: MetierPageContent = {
       "Le moteur de prospection de Fonciable ne qualifie pas une parcelle de « dent creuse » : ce mot n'est pas une catégorie de l'outil. Il calcule un potentiel de surface de plancher résiduelle et classe les candidats selon la fiabilité des données.",
     items: [
       {
-        ref: "DC.01",
         title: "Potentiel résiduel",
         body: "Surface de plancher autorisée par le PLU, moins la surface de plancher existante estimée à partir du Référentiel national des bâtiments (RNB). Le potentiel ne descend jamais sous zéro.",
       },
       {
-        ref: "DC.02",
         title: "Bâti absent signalé",
         body: "L'absence de bâtiment dans le RNB est traitée comme le risque principal : la fiabilité du candidat est dégradée et une alerte s'affiche.",
       },
       {
-        ref: "DC.03",
         title: "« Occupation inconnue », jamais « terrain nu »",
         body: "Une parcelle sans bâtiment trouvé est classée en occupation inconnue, pas en terrain nu. Les autres catégories sont la densification d'un terrain bâti et le grand site.",
       },
       {
-        ref: "DC.04",
         title: "Grands sites à part",
         body: "À partir de 20 000 m², une parcelle est classée en grand site pour ne pas être comparée à une parcelle urbaine ordinaire.",
       },
       {
-        ref: "DC.05",
         title: "Zones A et N écartées",
         body: "Les parcelles en zone agricole ou naturelle sont exclues de la liste des candidats.",
       },
       {
-        ref: "DC.06",
         title: "Consommation d'espaces de la commune",
         body: "La fiche d'un candidat affiche l'indicateur communal de consommation d'espaces naturels, agricoles et forestiers sur 2021-2025 ; une donnée absente est affichée « non disponible », jamais 0.",
       },
