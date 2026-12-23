@@ -44,7 +44,8 @@ export interface Plan {
 
 /**
  * Franchise en base de TVA (art. 293 B du CGI), confirmée par Nadir le 24/10/2026 :
- * prix nets, sans HT ni TTC. Même mention que sas-plu-3d (TVA_FRANCHISE_MENTION).
+ * prix nets, sans HT ni TTC. Même mention légale que sas-plu-3d
+ * (TVA_FRANCHISE_MENTION), à la ponctuation près.
  */
 export const PRICE_TAX_NOTICE = "Prix nets, TVA non applicable, article 293 B du code général des impôts.";
 

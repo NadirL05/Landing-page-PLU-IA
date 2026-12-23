@@ -258,13 +258,11 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 </p>
               ))}
             </div>
-            <div className="metier-grid">
+            <div className="feature-list">
               {content.problem.points.map((point) => (
                 <div key={point.title}>
-                  <div className="h-full p-7">
-                    <h3 className="font-display mb-2 text-[15px] font-normal" style={{ color: "var(--ink)" }}>{point.title}</h3>
-                    <p className="text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{point.body}</p>
-                  </div>
+                  <h3 className="font-display text-xl font-normal" style={{ color: "var(--ink)" }}>{point.title}</h3>
+                  <p className="text-[14.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{point.body}</p>
                 </div>
               ))}
             </div>
@@ -282,13 +280,11 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                 {content.capabilities.intro}
               </p>
             </div>
-            <div className="metier-grid">
+            <div className="feature-list">
               {content.capabilities.items.map((item) => (
                 <div key={item.title}>
-                  <div className="card-lift flex h-full flex-col p-7">
-                    <h3 className="font-display mb-2 text-[15px] font-normal" style={{ color: "var(--ink)" }}>{item.title}</h3>
-                    <p className="text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{item.body}</p>
-                  </div>
+                  <h3 className="font-display text-xl font-normal" style={{ color: "var(--ink)" }}>{item.title}</h3>
+                  <p className="text-[14.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>{item.body}</p>
                 </div>
               ))}
             </div>

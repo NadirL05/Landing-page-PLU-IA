@@ -178,6 +178,19 @@ test.describe("Parcours principal — prefers-reduced-motion", () => {
   });
 });
 
+test.describe("Parcours principal — tablette 768×1024", () => {
+  test.use({ viewport: { width: 768, height: 1024 } });
+
+  test("M2 : photo centrée au-dessus du titre, sans vide à gauche", async ({ page }) => {
+    await page.goto("/");
+    const photo = (await page.locator(".house-photo").boundingBox())!;
+    const title = (await page.locator("h1").boundingBox())!;
+    expect(Math.abs(photo.x + photo.width / 2 - 384)).toBeLessThanOrEqual(10);
+    expect(photo.width).toBeGreaterThan(768 * 0.9);
+    expect(title.y).toBeGreaterThanOrEqual(photo.y + photo.height * 0.84);
+  });
+});
+
 /** Passe anti-IA (M2, 23/12/2026) : rien n'est masqué en attendant le défilement. */
 test.describe("Passe anti-IA (M2)", () => {
   for (const path of ["/", "/bilan-promoteur", "/prospection-fonciere", "/faisabilite-fonciere"]) {

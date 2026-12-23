@@ -480,7 +480,7 @@ button:focus-visible {
     padding-inline: 1.5rem;
     background: color-mix(in srgb, var(--paper) 95%, transparent);
   }
-  .hero-scene-slot { height: calc(15vh + 33vw - 90px); }
+  .hero-scene-slot { height: calc(52vw - 32px); }
 }
 @media (max-width: 767px) {
   .hero-scene-slot { height: calc(62vw - 24px); }
