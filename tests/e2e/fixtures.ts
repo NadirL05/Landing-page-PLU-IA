@@ -87,7 +87,7 @@ export const test = base.extend<Fixtures>({
 
 export { expect };
 
-export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/30min";
+export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min";
 export const APP_URL = "https://app.fonciable.fr";
 export const BRAND_URL = "https://fonciable.fr";
 

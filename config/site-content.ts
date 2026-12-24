@@ -11,7 +11,7 @@
  * liens Démo et Contact du pied de page. Ce n'est pas un lien de paiement : la
  * souscription passe par l'application (`APP_URL`).
  */
-export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/30min";
+export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min";
 
 export const DISCLAIMER_SHORT =
   "Estimations d'aide à la décision issues de sources publiques : ni certificat d'urbanisme, ni conseil juridique ou financier. Vérifications en mairie indispensables.";
