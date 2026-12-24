@@ -34,7 +34,7 @@ Visiteur ──HTTPS──> Vercel (fonciable.fr, région cdg1 observée)
                      ├─ /sitemap.xml, /opengraph-image, /.well-known/*  (statique)
                      ├─ /monitoring             tunnel Sentry (withSentryConfig.tunnelRoute)
                      └─ /public/*               llms.txt, robots.txt, rsl.xml, schema/*.json
-CTA ──lien <a>──> calendly.com/nadir-lahyani-agentimpact/30min
+CTA ──lien <a>──> calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min
 CTA ──lien <a>──> app.fonciable.fr/dashboard | /checkout/{starter,pro} | /cgv | /sources | /confidentialite
 ```
 
