@@ -30,7 +30,7 @@ export default function ConfidentialitePage() {
     <LegalPage
       title="Politique de confidentialité"
       intro={`Cette politique décrit les traitements réalisés sur le site public ${BRAND_NAME}. L’application dispose de sa propre politique, accessible depuis app.fonciable.fr.`}
-      updated="12 octobre 2026"
+      updated="25 décembre 2026"
     >
       <LegalSection id="responsable" title="1. Responsable du traitement">
         <p>
