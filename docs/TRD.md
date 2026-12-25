@@ -34,7 +34,7 @@ Visiteur ──HTTPS──> Vercel (fonciable.fr, région cdg1 observée)
                      ├─ /sitemap.xml, /opengraph-image, /.well-known/*  (statique)
                      ├─ /monitoring             tunnel Sentry (withSentryConfig.tunnelRoute)
                      └─ /public/*               llms.txt, robots.txt, rsl.xml, schema/*.json
-CTA ──lien <a>──> calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min
+CTA ──lien <a>──> cal.com/nadir-lahyani-agentimpact/diagnostic-plu-ia
 CTA ──lien <a>──> app.fonciable.fr/dashboard | /checkout/{starter,pro} | /cgv | /sources | /confidentialite
 ```
 
@@ -53,14 +53,14 @@ Pas de base de données. Les « entités » sont des constantes versionnées. [L
 |---|---|---|---|
 | Marque | `config/brand.ts` | `BRAND_NAME`, `BRAND_URL`, `APP_URL`, `COMPANY_NAME`, `COMPANY_URL` (`https://www.agentimpact.fr/`), `CONTACT_EMAIL` | utilisée partout (métadonnées, liens, légal) |
 | Plan | `config/plans.ts` | `id` (FREE/STARTER/PRO/ENTERPRISE), `name`, `priceLabel`, `quotaLabel`, `features[]` | copie de `sas-plu-3d/src/config/plans.ts` ; offre gratuite Découverte (FREE) de retour depuis le 10/12/2026 (retirée le 21/10) ; `PUBLIC_PLAN_LIST` = les 4 offres ; URL d'inscription `APP_SIGNUP_URL` dans `config/brand.ts` ; alimente bloc tarifs + JSON-LD offers |
-| Contenu transverse | `config/site-content.ts` | `CALENDLY_URL`, `DISCLAIMER_SHORT`, `DATA_ATTRIBUTION`, `APP_ENTRY_PATH` | accueil, pages métier, pied de page |
+| Contenu transverse | `config/site-content.ts` | `BOOKING_URL`, `DISCLAIMER_SHORT`, `DATA_ATTRIBUTION`, `APP_ENTRY_PATH` | accueil, pages métier, pied de page |
 | Page solution | `config/solutions.ts` | `slug`, `navLabel`, `linkLabel`, `summary` | 1-1 avec un `content/<slug>.ts` ; trois listes : `SOLUTION_PAGES` (navigation, bloc Solutions), `GUIDE_PAGES` (accueil « Guides pratiques », pied de page), `ZONE_PAGES` (filles de `/zonage-plu`) ; `ALL_EDITORIAL_PAGES` alimente sitemap et tests ; `relatedPages` lève une erreur au build si un lien « À lire aussi » vise une page inconnue |
 | Contenu métier | `content/<slug>.ts` | `MetierPageContent` : méta, `parent` et `related` optionnels (fil d'Ariane, « À lire aussi »), hero, `guide` optionnel (définitions, méthode, liens Légifrance), problem, capabilities (+ `contextLink` optionnel), steps, sources, proof (exemple fictif étiqueté, ou réel vérifié à la source avec preuves dans `docs/PREUVES-*.md`), limits, faq, finalCta | rendu par `MetierPage` |
 | Modèle téléchargeable | `public/modeles/bilan-promoteur-exemple-fictif.xlsx` | 3 onglets (Lisez-moi, Compte à rebours, Bilan direct), formules simples, valeurs fictives ; postes alignés sur le bloc « Les postes d'un bilan promoteur » de la page (30/10/2026) | généré par `scripts/modele-bilan-promoteur.py` (openpyxl dans un environnement Python jetable, ex. `uvx --with openpyxl python scripts/modele-bilan-promoteur.py`, hors dépendances du site) ; présenté par une section dédiée de `MetierPage` (champ `download` : `title`, `intro`, `contents`, `appCta`) ; valeurs reprises dans la section « Exemple » de `content/bilan-promoteur.ts` |
 | Schémas statiques | `public/schema/{organization,website,software-application,faq}.json` | `@id` `https://fonciable.fr/#…` | référencés par `lib/page-schema.ts` |
 | Fichiers de découverte | `public/llms.txt`, `robots.txt`, `rsl.xml` | texte | doivent rester alignés sur `config/plans.ts` (copie manuelle) |
 
-Écart constaté : le commentaire au-dessus de `CALENDLY_URL` dans `config/site-content.ts` parle d'un « Stripe Payment Link mode LIVE » alors que la valeur est l'URL Calendly → commentaire obsolète, à corriger (signalé, non modifié).
+Écart constaté : le commentaire au-dessus de `BOOKING_URL` dans `config/site-content.ts` parle d'un « Stripe Payment Link mode LIVE » alors que la valeur est l'URL Cal.com → commentaire obsolète, à corriger (signalé, non modifié).
 
 ## 4. Auth et rôles
 
@@ -70,7 +70,7 @@ Pas de base de données. Les « entités » sont des constantes versionnées. [L
 
 | Intégration | Mode | Fichier | Données échangées |
 |---|---|---|---|
-| Calendly | Lien sortant `<a target="_blank">` | `config/site-content.ts` | aucune côté landing |
+| Cal.com | Lien sortant `<a target="_blank">` | `config/site-content.ts` | aucune côté landing |
 | app.fonciable.fr | Liens sortants (`/dashboard`, `/checkout/{starter,pro}`, `/cgv`, `/sources`, `/confidentialite`) | `config/brand.ts`, `app/page.tsx` | aucune (attribution `utm_*`/`gclid`/`fbclid` possible via `withCurrentQuery`, non activée) |
 | Google Analytics 4 / Google Ads | `gtag.js` après consentement analytics | `components/analytics/google-tag.tsx` | pages vues, événements CTA |
 | Meta Pixel | `fbevents.js` après consentement marketing | `components/analytics/meta-pixel.tsx` | PageView, événements custom |

@@ -6,12 +6,12 @@
  */
 
 /**
- * Lien Calendly de prise de rendez-vous (créneau de 30 minutes). Utilisé par
+ * Lien Cal.com de prise de rendez-vous (créneau de 30 minutes). Utilisé par
  * les CTA « Prendre rendez-vous » de l'accueil et des pages métier, et par les
  * liens Démo et Contact du pied de page. Ce n'est pas un lien de paiement : la
  * souscription passe par l'application (`APP_URL`).
  */
-export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min";
+export const BOOKING_URL = "https://cal.com/nadir-lahyani-agentimpact/diagnostic-plu-ia";
 
 export const DISCLAIMER_SHORT =
   "Estimations d'aide à la décision issues de sources publiques : ni certificat d'urbanisme, ni conseil juridique ou financier. Vérifications en mairie indispensables.";

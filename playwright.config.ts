@@ -9,7 +9,7 @@ import { defineConfig, devices } from "@playwright/test";
  *   PW_SKIP_BUILD=1 pour ne pas reconstruire une seconde fois.
  * - Analytics : IDs GA4 / Google Ads / Meta vidés, aucun traceur monté.
  * - Réseau : tout appel hors du serveur local est bloqué ou simulé dans
- *   tests/e2e/fixtures.ts (Calendly, app.fonciable.fr, CMP, Sentry…).
+ *   tests/e2e/fixtures.ts (Cal.com, app.fonciable.fr, CMP, Sentry…).
  * - Navigateur : Chromium seul (headless shell), contrainte disque du poste.
  */
 const PORT = 3107;

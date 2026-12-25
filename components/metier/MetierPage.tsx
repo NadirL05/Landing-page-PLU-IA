@@ -7,7 +7,7 @@ import { IconArrow, IconCheck } from "@/components/icons";
 import { TrackedCta } from "@/components/analytics/tracked-cta";
 import { APP_SIGNUP_URL, APP_URL, BRAND_NAME } from "@/config/brand";
 import { FREE_TRIAL_TAGLINE } from "@/config/plans";
-import { CALENDLY_URL, DISCLAIMER_SHORT } from "@/config/site-content";
+import { BOOKING_URL, DISCLAIMER_SHORT } from "@/config/site-content";
 import { relatedPages } from "@/config/solutions";
 import { buildArticleSchema, buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/page-schema";
 import type { MetierPageContent } from "@/components/metier/types";
@@ -97,7 +97,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-3">
                 <TrackedCta
-                  href={CALENDLY_URL}
+                  href={BOOKING_URL}
                   eventName="book_demo"
                   eventParams={{ cta_location: "hero", page: pageParam }}
                   target="_blank"
@@ -492,7 +492,7 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
                   </div>
                   <div className="flex flex-col gap-2">
                     <TrackedCta
-                      href={CALENDLY_URL}
+                      href={BOOKING_URL}
                       eventName="book_demo"
                       eventParams={{ cta_location: "final_cta", page: pageParam }}
                       target="_blank"
