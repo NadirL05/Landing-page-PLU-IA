@@ -32,8 +32,8 @@ Problème propre à la landing : un prospect qui arrive sur fonciable.fr doit co
 
 ### Indispensable (5) — toutes déjà en production
 1. **Accueil explicatif** : hero, sources publiques croisées, 6 volets d'analyse, périmètre et limites, FAQ. [Lu : `app/page.tsx`]
-2. **Bloc tarifs** affichant Starter / Pro / Entreprise depuis `config/plans.ts` avec CTA « Souscrire » (vers `app.fonciable.fr/checkout/{plan}`) et « Nous contacter » (Calendly). [Lu : `app/page.tsx` l. 400-480]
-3. **Prise de rendez-vous Calendly** (CTA `book_demo` dans hero, milieu de page, tarifs, pages métier, pied de page) et **lien d'ouverture de l'application** (`app.fonciable.fr/dashboard`). [Lu : `components/analytics/tracked-cta.tsx`, `SiteHeader.tsx`, `config/site-content.ts`]
+2. **Bloc tarifs** affichant Starter / Pro / Entreprise depuis `config/plans.ts` avec CTA « Souscrire » (vers `app.fonciable.fr/checkout/{plan}`) et « Nous contacter » (Cal.com). [Lu : `app/page.tsx` l. 400-480]
+3. **Prise de rendez-vous Cal.com** (CTA `book_demo` dans hero, milieu de page, tarifs, pages métier, pied de page) et **lien d'ouverture de l'application** (`app.fonciable.fr/dashboard`). [Lu : `components/analytics/tracked-cta.tsx`, `SiteHeader.tsx`, `config/site-content.ts`]
 4. **Pages métier SEO** : `/bilan-promoteur`, `/faisabilite-fonciere`, `/prospection-fonciere` via un gabarit unique. [Lu : `config/solutions.ts`, `components/metier/MetierPage.tsx`, `content/*.ts`]
 5. **Conformité et consentement** : mentions légales, politique de confidentialité, CMP consentmanager, analytics chargés seulement après consentement. [Lu : `app/mentions-legales`, `app/confidentialite`, `components/analytics/consent-gate.tsx`]
 
@@ -99,18 +99,18 @@ Copie d'affichage de `config/plans.ts` (source de vérité : `sas-plu-3d/src/con
 | Découverte (FREE) | Gratuit | 2 analyses offertes au total (non renouvelées) | non incluse (réservée aux abonnés, démonstration) | 1 territoire | non | Oui (CTA « Essayer gratuitement » → `APP_SIGNUP_URL`) |
 | Starter | 79 € / mois | 30 analyses / 30 j | 3 scans / mois | 3 territoires | oui | Oui |
 | Pro | 199 € / mois | 100 analyses / 30 j | 10 scans / mois | 5 territoires | oui | Oui |
-| Entreprise | Sur mesure | sur mesure | sur demande | sur demande | oui | Oui (CTA Calendly) |
+| Entreprise | Sur mesure | sur mesure | sur demande | sur demande | oui | Oui (CTA Cal.com) |
 
 Modèle : abonnement mensuel SaaS vendu sur `app.fonciable.fr` (checkout Stripe côté app). Quatre offres : Découverte (essai gratuit : 2 analyses offertes au total, sans carte bancaire, jamais renouvelées), Starter 79 €/mois, Pro 199 €/mois, Entreprise sur devis. Historique : l'offre gratuite avait été retirée le 21/10/2026 ; l'application a rouvert l'essai le 04/12/2026 (`sas-plu-3d/docs/essai-gratuit.md`) et Nadir a validé son retour sur la landing le 10/12/2026 (AGE-169). Affichage : carte Découverte en tête de la grille tarifaire, boutons « Essayer gratuitement » (tarifs), « Essai gratuit » (haut de l'accueil) et, depuis le 23/12/2026, un bouton propre au sujet sur chaque page métier vers `APP_SIGNUP_URL`, FAQ, JSON-LD (offre à 0 EUR) et `llms.txt` alignés. Les quotas payants restent comptés sur une fenêtre glissante de 30 jours ; l'essai est un total. L'inscription dépend du réglage Clerk « Access mode » de l'app (Open), hors de ce dépôt : **[À CONFIRMER]** avant mise en production de la landing.
 
 ## 7. Indicateurs de succès (mesurables)
 
-Aucune donnée GA4/GSC/Calendly n'est accessible depuis ce dépôt → toutes les valeurs cibles sont **[À CONFIRMER]**.
+Aucune donnée GA4/GSC/Cal.com n'est accessible depuis ce dépôt → toutes les valeurs cibles sont **[À CONFIRMER]**.
 
 | Indicateur | Source de mesure | Cible | Échéance |
 |---|---|---|---|
 | Pages commerciales indexées dans Google | GSC « Pages indexées » | 4/4 aujourd'hui, 5/5 avec la page PLU | [À CONFIRMER] (diagnostic : « aucun délai garanti ») |
-| Rendez-vous Calendly pris depuis la landing | événement GA4 `book_demo` + Calendly | [À CONFIRMER] / mois | [À CONFIRMER] |
+| Rendez-vous Cal.com pris depuis la landing | événement GA4 `book_demo` + Cal.com | [À CONFIRMER] / mois | [À CONFIRMER] |
 | Clics « Souscrire » | événement GA4 `start_paid_checkout` | [À CONFIRMER] / mois | [À CONFIRMER] |
 | Abonnements payants issus de la landing | Stripe côté `sas-plu-3d` | [À CONFIRMER] | [À CONFIRMER] |
 | Position Google France des 5 requêtes cœur (§4 « contenus SEO cœur ») | GSC « Performances » (position moyenne, filtre pays France) + relevé top 10 (Treg / DataForSEO) | ≤ 10 sur chacune des 5 requêtes principales | 20/01/2027 (aucune position n'est garantie : 0 domaine référent au 20/10/2026) |

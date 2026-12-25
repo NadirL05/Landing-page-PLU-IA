@@ -11,7 +11,7 @@ import { withSentryConfig } from "@sentry/nextjs";
 //   précaution pour R3F/three.js (inerte si inutilisé).
 // - style-src 'unsafe-inline': next/font injecte du CSS inline, + <style> inline
 //   dans app/layout.tsx (fallback noscript).
-// - connect-src/img-src 'self' + analytics uniquement : Stripe/Calendly sont de
+// - connect-src/img-src 'self' + analytics uniquement : Stripe/Cal.com sont de
 //   simples liens <a> (navigation, pas de requête interceptée par CSP), donc
 //   pas besoin de les allowlister. GoogleTag et MetaPixel chargent un script
 //   externe (gtag.js / fbevents.js) — sans ces domaines en script-src, la CSP

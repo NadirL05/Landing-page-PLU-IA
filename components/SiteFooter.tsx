@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { BRAND_NAME, APP_URL, COMPANY_NAME, COMPANY_URL } from "@/config/brand";
 import { GUIDE_PAGES, SOLUTION_PAGES } from "@/config/solutions";
-import { CALENDLY_URL, DATA_ATTRIBUTION, DISCLAIMER_SHORT } from "@/config/site-content";
+import { BOOKING_URL, DATA_ATTRIBUTION, DISCLAIMER_SHORT } from "@/config/site-content";
 import { LaFabriqueDuNetBadgeSlot } from "@/components/LaFabriqueDuNetBadge";
 
 /**
@@ -22,7 +22,7 @@ const FOOTER_COLUMNS = [
       { label: "Fonctionnalités", href: "/#fonctionnalites" },
       { label: "Périmètre & limites", href: "/#perimetre" },
       { label: "Tarifs", href: "/#tarifs" },
-      { label: "Démo", href: CALENDLY_URL },
+      { label: "Démo", href: BOOKING_URL },
     ],
   },
   {
@@ -38,7 +38,7 @@ const FOOTER_COLUMNS = [
       { label: "Mentions légales", href: "/mentions-legales" },
       { label: "CGV / CGU", href: `${APP_URL}/cgv` },
       { label: "Confidentialité (RGPD)", href: "/confidentialite" },
-      { label: "Contact", href: CALENDLY_URL },
+      { label: "Contact", href: BOOKING_URL },
     ],
   },
 ];
@@ -112,7 +112,7 @@ export function SiteFooter() {
         <p className="mb-6 border-t pt-6 text-[11px] leading-relaxed" style={{ borderColor: "var(--line)", color: "var(--ink-soft)" }}>{DISCLAIMER_SHORT}</p>
         <div className="flex items-center justify-between border-t pt-6 text-[11px]" style={{ borderColor: "var(--line)", color: "var(--ink-soft)" }}>
           <span>© {new Date().getFullYear()} {BRAND_NAME} · {COMPANY_NAME}</span>
-          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="transition hover:opacity-70">Nous contacter</a>
+          <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="transition hover:opacity-70">Nous contacter</a>
         </div>
       </div>
     </footer>

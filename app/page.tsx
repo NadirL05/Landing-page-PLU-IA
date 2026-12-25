@@ -9,7 +9,7 @@ import { IconArrow, IconCheck, IconX } from "@/components/icons";
 import { TrackedCta } from "@/components/analytics/tracked-cta";
 import { BRAND_NAME, BRAND_URL, APP_URL, APP_SIGNUP_URL } from "@/config/brand";
 import { PUBLIC_PLAN_LIST, PRICE_TAX_NOTICE } from "@/config/plans";
-import { CALENDLY_URL, DATA_ATTRIBUTION, DISCLAIMER_SHORT } from "@/config/site-content";
+import { BOOKING_URL, DATA_ATTRIBUTION, DISCLAIMER_SHORT } from "@/config/site-content";
 import { GUIDE_PAGES, SOLUTION_PAGES } from "@/config/solutions";
 import { PUBLISHER_ORGANIZATION } from "@/lib/page-schema";
 import organizationSchema from "@/public/schema/organization.json";
@@ -30,7 +30,7 @@ import websiteSchema from "@/public/schema/website.json";
 // test. La palette navy/terre-cuite est conservée, en cohérence avec
 // l'app (app.fonciable.fr) qui bascule sur la même.
 
-// CALENDLY_URL / DISCLAIMER_SHORT / DATA_ATTRIBUTION vivent désormais dans
+// BOOKING_URL / DISCLAIMER_SHORT / DATA_ATTRIBUTION vivent désormais dans
 // config/site-content.ts : les pages métier portent les mêmes mentions, et
 // une clause à portée juridique ne doit pas exister en trois copies.
 
@@ -164,7 +164,7 @@ export default function Home() {
 
               <div className="mt-9 flex flex-wrap items-center gap-3">
                 <TrackedCta
-                  href={CALENDLY_URL}
+                  href={BOOKING_URL}
                   eventName="book_demo"
                   eventParams={{ cta_location: "hero" }}
                   target="_blank"
@@ -361,7 +361,7 @@ export default function Home() {
         source="Enveloppe théorique, à confirmer en mairie"
       >
         <TrackedCta
-          href={CALENDLY_URL}
+          href={BOOKING_URL}
           eventName="book_demo"
           eventParams={{ cta_location: "scene_beat" }}
           target="_blank"
@@ -438,7 +438,7 @@ export default function Home() {
                     </TrackedCta>
                   ) : plan.id === "ENTERPRISE" ? (
                     <TrackedCta
-                      href={CALENDLY_URL}
+                      href={BOOKING_URL}
                       eventName="book_demo"
                       eventParams={{ cta_location: "pricing", plan: plan.id }}
                       target="_blank"
@@ -493,7 +493,7 @@ export default function Home() {
               </div>
               <div className="flex flex-col gap-2">
                 <TrackedCta
-                  href={CALENDLY_URL}
+                  href={BOOKING_URL}
                   eventName="book_demo"
                   eventParams={{ cta_location: "final_cta" }}
                   target="_blank"

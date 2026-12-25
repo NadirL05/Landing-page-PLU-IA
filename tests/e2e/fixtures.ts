@@ -3,7 +3,7 @@ import { test as base, expect } from "@playwright/test";
 /**
  * Isolation réseau : seul le serveur local est joignable.
  *
- * - Calendly et app.fonciable.fr : réponse simulée (page vide 200) afin de
+ * - Cal.com et app.fonciable.fr : réponse simulée (page vide 200) afin de
  *   vérifier la navigation sans prendre de vrai rendez-vous ni ouvrir de
  *   checkout réel. Chaque URL simulée est consignée dans `stubbed`.
  * - Badge La Fabrique du Net : script simulé (`LFDN_BADGE_STUB`) qui respecte
@@ -14,7 +14,7 @@ import { test as base, expect } from "@playwright/test";
  * - `/monitoring` (tunnel Sentry, même origine) : annulé aussi, sinon le
  *   serveur relaierait l'événement vers Sentry.
  */
-const STUBBED_HOSTS = new Set(["calendly.com", "app.fonciable.fr"]);
+const STUBBED_HOSTS = new Set(["cal.com", "app.fonciable.fr"]);
 const LOCAL_HOSTS = new Set(["127.0.0.1", "localhost"]);
 const LFDN_HOST = "www.lafabriquedunet.fr";
 export const LFDN_BADGE_HREF = "https://www.lafabriquedunet.fr/logiciel/fonciable";
@@ -87,7 +87,7 @@ export const test = base.extend<Fixtures>({
 
 export { expect };
 
-export const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min";
+export const BOOKING_URL = "https://cal.com/nadir-lahyani-agentimpact/diagnostic-plu-ia";
 export const APP_URL = "https://app.fonciable.fr";
 export const BRAND_URL = "https://fonciable.fr";
 

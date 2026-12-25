@@ -1,10 +1,10 @@
 import { APP_SIGNUP_URL } from "../../config/brand";
 import { SOLUTION_PAGES } from "../../config/solutions";
-import { APP_URL, CALENDLY_URL, expect, readJsonLd, schemaTypes, test } from "./fixtures";
+import { APP_URL, BOOKING_URL, expect, readJsonLd, schemaTypes, test } from "./fixtures";
 
 /**
  * Parcours principal (APP_FLOW §2, TESTING §3) :
- * arrivée sur « / » → compréhension (tarifs) → action (RDV Calendly,
+ * arrivée sur « / » → compréhension (tarifs) → action (RDV Cal.com,
  * souscription, ouverture de l'app). Les sorties externes sont simulées.
  */
 
@@ -77,19 +77,19 @@ test.describe("Parcours principal — accueil", () => {
     await expect(subscribe).toHaveCount(2);
     await expect(subscribe.nth(0)).toHaveAttribute("href", `${APP_URL}/checkout/starter`);
     await expect(subscribe.nth(1)).toHaveAttribute("href", `${APP_URL}/checkout/pro`);
-    await expect(tarifs.getByRole("link", { name: "Nous contacter" })).toHaveAttribute("href", CALENDLY_URL);
+    await expect(tarifs.getByRole("link", { name: "Nous contacter" })).toHaveAttribute("href", BOOKING_URL);
   });
 
-  test("§3.6 CTA hero « Prendre rendez-vous » ouvre Calendly dans un nouvel onglet", async ({ page, context, stubbed }) => {
+  test("§3.6 CTA hero « Prendre rendez-vous » ouvre Cal.com dans un nouvel onglet", async ({ page, context, stubbed }) => {
     await page.goto("/");
     const cta = page.getByRole("main").getByRole("link", { name: /Prendre rendez-vous/ }).first();
-    await expect(cta).toHaveAttribute("href", CALENDLY_URL);
+    await expect(cta).toHaveAttribute("href", BOOKING_URL);
     await expect(cta).toHaveAttribute("target", "_blank");
     await expect(cta).toHaveAttribute("rel", /noopener/);
     const [popup] = await Promise.all([context.waitForEvent("page"), cta.click()]);
     await popup.waitForLoadState();
-    expect(popup.url()).toBe(CALENDLY_URL);
-    expect(stubbed).toContain(CALENDLY_URL);
+    expect(popup.url()).toBe(BOOKING_URL);
+    expect(stubbed).toContain(BOOKING_URL);
     // L'onglet d'origine reste sur la landing.
     expect(new URL(page.url()).pathname).toBe("/");
   });

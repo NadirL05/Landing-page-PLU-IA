@@ -25,14 +25,14 @@ Couverture visée : 100 % des fonctions de `lib/` et de `components/JsonLd.tsx` 
 
 ## 3. Scénario E2E du parcours principal (Playwright)
 
-Pré-requis (automatisés par `playwright.config.ts`) : `npm run build` puis `next start` sur **127.0.0.1:3107** (port dédié, jamais un serveur déjà lancé), variables analytics **vidées** (aucun appel réel à Google/Meta). Isolation réseau dans `tests/e2e/fixtures.ts` : Calendly et `app.fonciable.fr` reçoivent une réponse simulée (on vérifie l'URL atteinte, aucun vrai rendez-vous ni checkout) ; tout autre hôte externe (GA, Meta, CMP consentmanager, Sentry) et le tunnel `/monitoring` sont bloqués.
+Pré-requis (automatisés par `playwright.config.ts`) : `npm run build` puis `next start` sur **127.0.0.1:3107** (port dédié, jamais un serveur déjà lancé), variables analytics **vidées** (aucun appel réel à Google/Meta). Isolation réseau dans `tests/e2e/fixtures.ts` : Cal.com et `app.fonciable.fr` reçoivent une réponse simulée (on vérifie l'URL atteinte, aucun vrai rendez-vous ni checkout) ; tout autre hôte externe (GA, Meta, CMP consentmanager, Sentry) et le tunnel `/monitoring` sont bloqués.
 
 1. `GET /` → statut 200 ; `<h1>` visible ; `<title>` contient « Fonciable ».
 2. Les en-têtes de réponse contiennent `content-security-policy`, `strict-transport-security`, `x-frame-options: DENY`.
 3. Le JSON-LD de la page se parse (`JSON.parse` de chaque `script[type="application/ld+json"]`) et contient `SoftwareApplication` avec exactement 4 offers (Découverte 0, Starter 79, Pro 199, Entreprise) ; Découverte est la seule offre à 0.
 4. Sans consentement : aucun `script[src*="googletagmanager"]` ni `connect.facebook.net` dans le DOM.
 5. Clic sur l'ancre « Tarifs » → la section `#tarifs` est dans la fenêtre ; 4 cartes (Découverte, Starter, Pro, Entreprise) ; quota « 2 analyses offertes (essai gratuit) » ; phrase des quotas précisant que l'essai est un total ; un seul lien « Essayer gratuitement » vers `APP_SIGNUP_URL` (défini dans `config/brand.ts`) (offre gratuite de retour le 10/12/2026) ; mention « Prix nets, TVA non applicable, article 293 B du code général des impôts. » visible sous les 3 prix payants (absente de la carte Découverte gratuite depuis le 10/12/2026), aucune mention « hors taxes » / « TVA 20 % » sur la page (franchise en base confirmée le 24/10/2026).
-6. Clic sur le CTA hero « Prendre rendez-vous » → une nouvelle page s'ouvre sur `https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min` (requête interceptée).
+6. Clic sur le CTA hero « Prendre rendez-vous » → une nouvelle page s'ouvre sur `https://cal.com/nadir-lahyani-agentimpact/diagnostic-plu-ia` (requête interceptée).
 6 bis. Clic sur le CTA hero « Essai gratuit » → navigation vers `APP_SIGNUP_URL` (défini dans `config/brand.ts`) (interceptée).
 7. Retour, clic « Souscrire » (Pro) → navigation vers `https://app.fonciable.fr/checkout/pro` (interceptée).
 8. Clic « Ouvrir l'application » (en-tête) → `https://app.fonciable.fr/dashboard` (intercepté).
@@ -80,7 +80,7 @@ Scénarios complémentaires : `GET /page-inexistante` → 404 + meta `noindex` ;
 
 - Aucun compte nécessaire (landing sans authentification).
 - Aucune vraie donnée client ; les exemples de parcelle sur les pages métier sont étiquetés fictifs.
-- IDs analytics laissés vides en test ; Calendly et `app.fonciable.fr` interceptés par Playwright.
+- IDs analytics laissés vides en test ; Cal.com et `app.fonciable.fr` interceptés par Playwright.
 
 ## 6. Commande unique
 
@@ -101,7 +101,7 @@ npm test   # = lint + next typegen/tsc + next build --webpack + Playwright
 
 | Fichier | Test | Couvre |
 |---|---|---|
-| `tests/e2e/parcours-principal.spec.ts` | §3.1 à §3.10 (+ §3.6b) | accueil 200 + H1 + titre ; en-têtes CSP/HSTS/XFO/nosniff ; JSON-LD `SoftwareApplication` Découverte 0 / Starter 79 / Pro 199 ; aucun traceur sans consentement ; ancre Tarifs (4 offres dont Découverte, href des CTA) ; CTA hero → Calendly nouvel onglet ; CTA hero « Essai gratuit » → `/sign-up` ; Souscrire Pro → `/checkout/pro` ; Ouvrir l'application → `/dashboard` ; menu mobile 390×844 ; `prefers-reduced-motion` sans erreur JS ni console |
+| `tests/e2e/parcours-principal.spec.ts` | §3.1 à §3.10 (+ §3.6b) | accueil 200 + H1 + titre ; en-têtes CSP/HSTS/XFO/nosniff ; JSON-LD `SoftwareApplication` Découverte 0 / Starter 79 / Pro 199 ; aucun traceur sans consentement ; ancre Tarifs (4 offres dont Découverte, href des CTA) ; CTA hero → Cal.com nouvel onglet ; CTA hero « Essai gratuit » → `/sign-up` ; Souscrire Pro → `/checkout/pro` ; Ouvrir l'application → `/dashboard` ; menu mobile 390×844 ; `prefers-reduced-motion` sans erreur JS ni console |
 | `tests/e2e/seo.spec.ts` | Sitemap | 7 URLs (accueil, chaque `SOLUTION_PAGES`, 2 pages légales), sans doublon |
 | | Chaque URL du sitemap | 200, H1 unique non vide, un seul `<main>`, canonical auto-référent, pas de `noindex`, chaque JSON-LD se parse (`@context` schema.org), title ≤ 60 caractères (suffixe « | Fonciable » compris), meta description non vide et ≤ 155 (depuis le 21/10/2026) |
 | | Chaque page métier | `WebPage` (url exacte), `BreadcrumbList` (accueil → page, positions continues), `FAQPage` non vide ; liens vers les autres pages métier et l'accueil |

@@ -27,18 +27,18 @@
 | E17-E20 | `/zonage-plu/zone-u`, `zone-au`, `zone-a`, `zone-n` | `app/zonage-plu/<zone>/page.tsx` + `content/zonage-plu-zone-<x>.ts` | Définitions R151-18 à R151-25, fil d'Ariane à 3 niveaux | oui |
 | E21-E23 | `/zonage-plu/zone-ua`, `zone-ub`, `zone-uc` | idem | Secteurs locaux de la zone U (pas des catégories du code), exemples réels relevés au Géoportail de l'Urbanisme, fil d'Ariane à 3 niveaux ; reliés depuis `/zonage-plu` et `/zonage-plu/zone-u` | oui |
 
-Sorties externes : Calendly (nouvel onglet), `app.fonciable.fr/dashboard`, `/checkout/starter`, `/checkout/pro`, `/cgv`, `/sources`, `/confidentialite`. [Lu]
+Sorties externes : Cal.com (nouvel onglet), `app.fonciable.fr/dashboard`, `/checkout/starter`, `/checkout/pro`, `/cgv`, `/sources`, `/confidentialite`. [Lu]
 
 ## 2. Parcours principal — arrivée → compréhension → RDV ou ouverture de l'app
 
 1. **Arrivée** sur `/` (recherche, réseau social, lien direct) ou sur une page métier (recherche longue traîne). La bannière CMP s'affiche ; GA4 et Meta Pixel restent inactifs tant qu'aucun consentement n'est donné. [Lu]
 2. **Compréhension** : hero « Le potentiel d'une parcelle, sources à l'appui » + 3 chiffres dérivés du code (nombre de sources, nombre de volets, rayon DVF 500 m) → sources → 6 fonctionnalités → périmètre et limites (disclaimer) → tarifs → FAQ. [Lu]
 3. **Action**, au choix :
-   - a. **Prendre rendez-vous** : clic sur un CTA Calendly (hero, milieu, tarif Entreprise, CTA final, pied de page) → événement `book_demo` (avec `cta_location`) → nouvel onglet Calendly. [Lu]
+   - a. **Prendre rendez-vous** : clic sur un CTA Cal.com (hero, milieu, tarif Entreprise, CTA final, pied de page) → événement `book_demo` (avec `cta_location`) → nouvel onglet Cal.com. [Lu]
    - b. **Souscrire** Starter/Pro : clic « Souscrire » → `start_paid_checkout` (avec `plan`) → `app.fonciable.fr/checkout/{plan}` (checkout invité Stripe côté app). [Lu]
    - b bis. **Essayer gratuitement** : bouton du haut de l'accueil, de la carte Découverte et, depuis le 23/12/2026, du haut et du bas de chaque page métier (plus le renvoi sous le modèle Excel) → `start_free_trial` (avec `cta_location` et `page`) → `app.fonciable.fr/sign-up`.
    - c. **Ouvrir l'application** : bouton d'en-tête / menu mobile / 404 → `app.fonciable.fr/dashboard` (non instrumenté). [Lu]
-4. **Fin du parcours landing** : la suite (créneau Calendly, compte Clerk, paiement Stripe) est hors dépôt.
+4. **Fin du parcours landing** : la suite (créneau Cal.com, compte Clerk, paiement Stripe) est hors dépôt.
 
 ```mermaid
 flowchart TD
@@ -55,7 +55,7 @@ flowchart TD
   C2 -->|accueil| H
   C --> D{Action}
   C2 --> D
-  D -->|Prendre RDV : book_demo| CAL[Calendly - nouvel onglet]
+  D -->|Prendre RDV : book_demo| CAL[Cal.com - nouvel onglet]
   D -->|Souscrire Starter/Pro : start_paid_checkout| CHK[app.fonciable.fr/checkout/plan]
   D -->|Ouvrir l'application| APP[app.fonciable.fr/dashboard]
 ```
@@ -67,7 +67,7 @@ flowchart TD
 - **Anciennes URL** : `plu-ia.agentimpact.fr/*` → 308 → `fonciable.fr/*` ; `/tarif`, `/tarifs` → 308 → `/#tarifs` ; `www.fonciable.fr` → 308 → apex [Lu : `next.config.ts` ; `curl -sI` 2026-10-20].
 - **Légal** : pied de page → mentions légales, confidentialité, CGV (app). [Lu]
 - **Gestion du consentement** : réouverture via l'icône du CMP. [Lu : texte de `/confidentialite`]
-- **Contact** : pied de page « Nous contacter » / « Contact » → Calendly ; e-mail affiché sur les pages légales. [Lu]
+- **Contact** : pied de page « Nous contacter » / « Contact » → Cal.com ; e-mail affiché sur les pages légales. [Lu]
 - **Badge La Fabrique du Net** : colonne de marque du pied de page (toutes les pages), sous « Édité par AgentImpact » → fiche `https://www.lafabriquedunet.fr/logiciel/fonciable` dans un nouvel onglet. Sans consentement marketing (et dans le HTML pré-rendu) : lien texte « Fonciable sur La Fabrique du Net », sans script. Après consentement : badge chargé dans un emplacement de 54 px ; erreur ou script bloqué = emplacement vide, le reste du pied de page est inchangé. Une seule occurrence, y compris après navigation client.
 - **Agents IA / crawlers** : `robots.txt` → `sitemap.xml`, `llms.txt`, en-tête `Link` → server-card MCP. [Lu]
 - **Démo** : `/demonstration.html` sert la nouvelle vidéo Fonciable et ses médias en accès direct, puis propose un lien vers `https://app.fonciable.fr/dashboard`. Affiche pendant le chargement ; contrôles HTML natifs et lien direct MP4 en repli ; pas de lecture automatique ni de traceur. Remplace la vidéo historique retirée plus tôt le 21 octobre.
@@ -99,6 +99,6 @@ Un seul rôle : **visiteur anonyme**, accès en lecture à toutes les routes. Pa
 |---|---|
 | 1. Accueil explicatif | Parcours principal étapes 1-2 |
 | 2. Bloc tarifs | Étape 2 (ancre `#tarifs`) et 3b |
-| 3. RDV Calendly / ouverture app | Étapes 3a et 3c |
+| 3. RDV Cal.com / ouverture app | Étapes 3a et 3c |
 | 4. Pages métier | Entrée directe et parcours secondaire de maillage |
 | 5. Conformité / consentement | Étape 1 (CMP) et parcours « Légal » |
