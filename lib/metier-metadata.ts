@@ -19,7 +19,7 @@ const OG_IMAGE = {
   url: "/opengraph-image",
   width: 1200,
   height: 630,
-  alt: "Fonciable : analyse foncière, urbanisme et bilan promoteur",
+  alt: "Analyse parcellaire par AgentImpact : urbanisme et bilan promoteur",
 };
 
 export function buildMetierMetadata(content: MetierPageContent): Metadata {

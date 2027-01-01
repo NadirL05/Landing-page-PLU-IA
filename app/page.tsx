@@ -28,7 +28,7 @@ import websiteSchema from "@/public/schema/website.json";
 // grand rayon et ombres douces), sans quadrillage ni annotation
 // technique — la version planche cadastrale avait été rejetée en
 // test. La palette navy/terre-cuite est conservée, en cohérence avec
-// l'app (app.fonciable.fr) qui bascule sur la même.
+// l'application qui bascule sur la même.
 
 // BOOKING_URL / DISCLAIMER_SHORT / DATA_ATTRIBUTION vivent désormais dans
 // config/site-content.ts : les pages métier portent les mêmes mentions, et
@@ -156,7 +156,7 @@ export default function Home() {
               </h1>
 
               <p className="mt-8 max-w-xl text-[17px] leading-relaxed md:text-[19px]" style={{ color: "var(--ink-soft)" }}>
-                {BRAND_NAME} croise le cadastre IGN, le Géoportail de l&apos;Urbanisme, les transactions DVF et les risques Géorisques, puis en tire une enveloppe constructible maximale théorique et un bilan promoteur.
+                Notre outil croise le cadastre IGN, le Géoportail de l&apos;Urbanisme, les transactions DVF et les risques Géorisques, puis en tire une enveloppe constructible maximale théorique et un bilan promoteur.
               </p>
               <p className="mt-4 max-w-xl text-[15px] leading-relaxed max-md:order-last max-md:mt-6 md:text-[16px]" style={{ color: "var(--ink)" }}>
                 Chaque résultat indique la source dont il provient. Pour une règle lue dans le PLU, la page et l&apos;extrait du règlement sont cités quand ils sont disponibles. Une donnée manquante est signalée, jamais présentée comme une absence de contrainte.
@@ -224,7 +224,7 @@ export default function Home() {
       <section id="sources" className="scene-veil border-y py-10" style={{ borderColor: "var(--line-strong)" }}>
         <div className="mx-auto max-w-[1180px] px-6">
           <h2 className="font-display text-2xl font-normal tracking-tight" style={{ color: "var(--ink)" }}>
-            Les sources publiques interrogées par {BRAND_NAME}
+            Les sources publiques interrogées par notre outil
           </h2>
           <ul className="m-0 mt-6 grid list-none grid-cols-1 gap-x-8 gap-y-2 p-0 text-[14px] sm:grid-cols-2 lg:grid-cols-3" style={{ color: "var(--ink)" }}>
             {dataSources.map((source) => (
@@ -488,7 +488,7 @@ export default function Home() {
                   Parlons d&apos;une parcelle<br />que vous connaissez déjà.
                 </h2>
                 <p className="mt-4 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
-                  Présentez-nous un terrain ou une opération : nous pourrons vous montrer comment Fonciable aide à en qualifier le potentiel.
+                  Présentez-nous un terrain ou une opération : nous pourrons vous montrer comment notre outil aide à en qualifier le potentiel.
                 </p>
               </div>
               <div className="flex flex-col gap-2">

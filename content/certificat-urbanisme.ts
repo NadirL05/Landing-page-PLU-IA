@@ -23,7 +23,7 @@ import type { MetierPageContent } from "@/components/metier/types";
  *    gratuité, validité de 18 mois, nombre d'exemplaires, CU tacite.
  *
  * Affirmations sur l'outil :
- *  - Fonciable ne délivre ni CU ni autorisation (déjà publié :
+ *  - l'outil ne délivre ni CU ni autorisation (déjà publié :
  *    content/analyse-plu-parcelle.ts, faisabilite-fonciere.ts, charge-fonciere.ts) ;
  *  - module division : le CU opérationnel est la première étape listée :
  *    sas-plu-3d src/lib/division-text.ts:53-62 (commit d4f460d) ;
@@ -31,7 +31,7 @@ import type { MetierPageContent } from "@/components/metier/types";
  *    (src/lib/plu-engine.ts:769), risques Géorisques (:763) ;
  *  - les CU sont écartés des données de dossiers publiées (Montpellier
  *    Méditerranée Métropole) : src/lib/metropole-permits.ts:7. La page ne
- *    laisse pas croire que Fonciable affiche des CU délivrés.
+ *    laisse pas croire que l'outil affiche des CU délivrés.
  */
 export const CERTIFICAT_URBANISME: MetierPageContent = {
   slug: "/certificat-urbanisme",
@@ -146,9 +146,9 @@ export const CERTIFICAT_URBANISME: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable fait, et ne fait pas",
+    title: "Ce que notre outil fait, et ne fait pas",
     intro:
-      "Fonciable ne délivre pas de certificat d'urbanisme et n'en remplace pas un : c'est un outil d'aide à la décision, pas un acte de l'administration. Il aide à préparer la demande en réunissant les vérifications amont.",
+      "Notre outil ne délivre pas de certificat d'urbanisme et n'en remplace pas un : c'est un outil d'aide à la décision, pas un acte de l'administration. Il aide à préparer la demande en réunissant les vérifications amont.",
     items: [
       {
         title: "Aucun acte opposable",
@@ -206,7 +206,7 @@ export const CERTIFICAT_URBANISME: MetierPageContent = {
 
   sources: {
     title: "Les sources interrogées en amont",
-    intro: "Les données publiques que Fonciable réunit pour préparer une demande de certificat.",
+    intro: "Les données publiques que notre outil réunit pour préparer une demande de certificat.",
     items: [
       "Cadastre, API Carto de l'IGN : contour et surface de la parcelle.",
       "Géoportail de l'Urbanisme (GPU) : zonage et règlement de zone.",
@@ -221,8 +221,8 @@ export const CERTIFICAT_URBANISME: MetierPageContent = {
     title: "Ce qu'une analyse automatisée ne remplace pas",
     intro: "Seule l'administration délivre un certificat d'urbanisme.",
     items: [
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation, et ses résultats ne figent aucune règle.",
-      "Fonciable n'affiche pas les certificats d'urbanisme délivrés sur une parcelle.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation, et ses résultats ne figent aucune règle.",
+      "Notre outil n'affiche pas les certificats d'urbanisme délivrés sur une parcelle.",
       "Une révision de PLU en cours, un sursis à statuer possible ou un avis de service de l'État ne ressortent qu'à l'instruction du certificat.",
       "Les délais et conditions décrits ici sont ceux des textes consultés le 26 octobre 2026 : vérifiez la version en vigueur à la date de votre demande.",
     ],
@@ -246,14 +246,14 @@ export const CERTIFICAT_URBANISME: MetierPageContent = {
       a: "Non. Il renseigne et fige des règles ; il n'autorise aucune construction. Un permis de construire ou une déclaration préalable reste nécessaire selon le projet.",
     },
     {
-      q: "Fonciable remplace-t-il un certificat d'urbanisme ?",
-      a: "Non. Fonciable ne délivre aucun acte et ne fige aucune règle. Il réunit les informations publiques utiles avant la demande (zone, règlement, servitudes publiées, risques) pour trier les terrains et formuler un CU opérationnel réaliste.",
+      q: "L'outil d'analyse parcellaire remplace-t-il un certificat d'urbanisme ?",
+      a: "Non. Notre outil ne délivre aucun acte et ne fige aucune règle. Il réunit les informations publiques utiles avant la demande (zone, règlement, servitudes publiées, risques) pour trier les terrains et formuler un CU opérationnel réaliste.",
     },
   ],
 
   finalCta: {
     title: "Parlons d'un terrain avant votre demande",
-    body: "Apportez une parcelle : nous vous montrerons ce que Fonciable relève en amont et ce que seul le certificat pourra confirmer.",
+    body: "Apportez une parcelle : nous vous montrerons ce que notre outil relève en amont et ce que seul le certificat pourra confirmer.",
     label: "Prendre rendez-vous",
   },
 };

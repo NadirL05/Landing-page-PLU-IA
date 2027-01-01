@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
+const appOrigin = (process.env.NEXT_PUBLIC_APP_URL?.trim() || "https://app.fonciable.fr").replace(/\/+$/, "");
 const origin = new URL(process.argv[2] || "http://127.0.0.1:8787");
 const build = JSON.parse(await readFile(new URL("./generated.json", import.meta.url), "utf8"));
 
@@ -18,10 +19,11 @@ for (const path of Object.keys(build.pages)) {
   assert.equal(response.status, 200, path);
   assertHeaders(response);
   const html = await response.text();
+  assert.doesNotMatch(html.replaceAll(appOrigin, ""), /fonciable/i, path);
   assert.match(html, /<h1\b/, path);
-  assert.match(html, /href="https:\/\/fonciable\.fr/, path);
+  assert.match(html, /rel="canonical" href="https:\/\/plu-ia\.agentimpact\.fr/, path);
   if (path === "/") {
-    assert.match(html, /https:\/\/app\.fonciable\.fr/);
+    assert(html.includes(`href="${appOrigin}/`), "application link");
     const statics = [...new Set([...html.matchAll(/(?:href|src)="(\/_next\/static\/[^"]+)"/g)].map(m => m[1]))];
     assert(statics.length > 0);
     for (const asset of statics) {
@@ -47,9 +49,12 @@ for (const path of ["/tarif", "/tarifs"]) {
   assert.equal(response.status, 308);
   assert.equal(response.headers.get("location"), "/?utm_source=recette#tarifs");
 }
-const range = await get("/demonstration/video.mp4", { headers: { Range: "bytes=0-31" } });
+const range = await get("/house/construction.mp4", { headers: { Range: "bytes=0-31" } });
 assert.equal(range.status, 206);
 assert.equal((await range.arrayBuffer()).byteLength, 32);
+for (const path of ["/demonstration/video.mp4", "/demonstration/captions.vtt", "/demonstration/vignette.jpg", "/brand/fonciable-logo.png"]) {
+  assert.equal((await get(path)).status, 404, path);
+}
 const missing = await get("/page-inconnue-nadir76");
 assert.equal(missing.status, 404);
 assertHeaders(missing);

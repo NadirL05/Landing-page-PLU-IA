@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "@id": "https://fonciable.fr/#software",
-  "name": "Fonciable",
+  "@id": "https://plu-ia.agentimpact.fr/#software",
+  "name": "Analyse parcellaire par AgentImpact",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
-  "url": "https://fonciable.fr",
+  "url": "https://plu-ia.agentimpact.fr",
   "description": "Analyse foncière et urbanisme assistées par IA : zonage, enveloppe constructible, comparables DVF et bilan promoteur.",
   "publisher": {
     "@type": "Organization",

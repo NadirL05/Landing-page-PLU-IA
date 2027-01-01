@@ -1,6 +1,6 @@
-# Fonciable — landing marketing
+# Analyse parcellaire par AgentImpact : landing marketing
 
-Landing publique de [Fonciable](https://fonciable.fr), service AgentImpact d'analyse foncière et d'urbanisme. L'application est séparée et accessible sur [app.fonciable.fr](https://app.fonciable.fr).
+Landing publique du service AgentImpact d'analyse foncière et d'urbanisme ([plu-ia.agentimpact.fr](https://plu-ia.agentimpact.fr)). L'application est séparée et son adresse se règle au build par `NEXT_PUBLIC_APP_URL` (voir `config/brand.ts`).
 
 ## Développement local
 

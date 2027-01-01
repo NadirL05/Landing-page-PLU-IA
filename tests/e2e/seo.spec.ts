@@ -8,7 +8,7 @@ import { BRAND_URL, expect, readJsonLd, schemaTypes, test } from "./fixtures";
 
 /** Chemin local d'une URL absolue du sitemap. */
 const toPath = (loc: string) => new URL(loc).pathname;
-/** « https://fonciable.fr » et « https://fonciable.fr/ » désignent la même ressource. */
+/** « https://hôte » et « https://hôte/ » désignent la même ressource. */
 const normalize = (url: string) => (new URL(url).pathname === "/" ? `${new URL(url).origin}/` : url);
 
 /** Contenu du sitemap, lu une fois par worker. */
@@ -47,7 +47,7 @@ test.describe("Sitemap", () => {
         const robots = await page.locator('meta[name="robots"]').getAttribute("content");
         expect(robots ?? "", loc).not.toContain("noindex");
         // Longueurs SEO (rapport du 21/10/2026, §9.8) : title ≤ 60 caractères,
-        // suffixe « | Fonciable » compris ; meta description ≤ 155.
+        // suffixe « | AgentImpact » compris ; meta description ≤ 155.
         expect((await page.title()).length, `${loc} title`).toBeLessThanOrEqual(60);
         const description = await page.locator('meta[name="description"]').getAttribute("content");
         expect(description?.length ?? 0, `${loc} description`).toBeGreaterThan(0);
@@ -141,29 +141,13 @@ test.describe("404 et redirections", () => {
     }
   });
 
-  test("démo Fonciable : page et médias accessibles, lecteur et sous-titres chargés", async ({ page, request }) => {
+  test("page de démonstration : en attente de la nouvelle vidéo, sans lecteur", async ({ page }) => {
     const response = await page.goto("/demonstration.html");
     expect(response?.status()).toBe(200);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("De la parcelle au dossier, avec Fonciable");
-    await expect(page.locator("body")).not.toContainText(/PLU[- ]IA/i);
-    const video = page.locator("video");
-    await expect(video).toHaveAttribute("src", "/demonstration/video.mp4");
-    await expect(page.locator("video track")).toHaveAttribute("src", "/demonstration/captions.vtt");
-    await expect.poll(() => video.evaluate((el: HTMLVideoElement) => el.readyState)).toBeGreaterThanOrEqual(1);
-    const duration = await video.evaluate((el: HTMLVideoElement) => el.duration);
-    expect(duration).toBeGreaterThan(41);
-    expect(duration).toBeLessThan(43);
-    const partial = await request.get("/demonstration/video.mp4", { headers: { Range: "bytes=0-31" }, maxRedirects: 0 });
-    expect(partial.status()).toBe(206);
-    expect(partial.headers()["content-type"]).toContain("video/mp4");
-    expect((await partial.body()).subarray(4, 8).toString()).toBe("ftyp");
-    const captions = await request.get("/demonstration/captions.vtt", { maxRedirects: 0 });
-    expect(captions.status()).toBe(200);
-    expect(await captions.text()).toContain("WEBVTT");
-    expect(await captions.text()).not.toMatch(/PLU[- ]IA/i);
-    for (const path of ["vignette.jpg", "icone.png", "fonts/syne.woff2", "fonts/outfit.ttf"]) {
-      const asset = await request.get(`/demonstration/${path}`, { maxRedirects: 0 });
-      expect(asset.status(), path).toBe(200);
-    }
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("La démonstration vidéo est en cours de mise à jour");
+    await expect(page.locator("video")).toHaveCount(0);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex");
+    const logo = page.locator(".marque img");
+    await expect.poll(() => logo.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
   });
 });

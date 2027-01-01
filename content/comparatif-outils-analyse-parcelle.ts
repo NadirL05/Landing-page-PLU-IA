@@ -10,7 +10,7 @@ import type { MetierPageContent } from "@/components/metier/types";
  * résultats Google (terranota.fr, france-cadastre.fr, landup.fr) ont servi
  * à choisir les outils comparés. Plan : IMPLEMENTATION_PLAN § K1.
  *
- * Page publiée par l'éditeur de Fonciable : cela est dit dans le chapeau, en
+ * Page publiée par l'éditeur de l'outil Analyse parcellaire : cela est dit dans le chapeau, en
  * tête du comparatif et dans les limites. Outils classés par ordre
  * alphabétique. Aucun dénigrement ; une information absente du site officiel
  * de l'outil est écrite « non indiqué sur son site ».
@@ -39,8 +39,8 @@ import type { MetierPageContent } from "@/components/metier/types";
  *    / 66 TTC dans le département, étude préalable 500 HT / 600 TTC).
  *  Écartés : cityscan.fr (HTTP 500 le 27/10/2026, rien de vérifiable).
  *
- * Affirmations sur Fonciable : uniquement ce qui est déjà publié sur
- * fonciable.fr (content/analyse-plu-parcelle.ts et ses preuves
+ * Affirmations sur l'outil Analyse parcellaire : uniquement ce qui est déjà publié sur
+ * plu-ia.agentimpact.fr (content/analyse-plu-parcelle.ts et ses preuves
  * docs/PREUVES-page-analyse-plu.md, public/llms.txt) et config/plans.ts
  * (Découverte gratuite : 2 analyses ; Starter 79 €/mois, Pro 199 €/mois, Entreprise sur mesure, PRICE_TAX_NOTICE).
  */
@@ -51,28 +51,28 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
 
   metaTitle: "Outils d'analyse PLU et parcelle : comparatif",
   metaDescription:
-    "Géoportail de l'Urbanisme, France Cadastre, Kel Foncier, LandUp, Terranota, Fonciable : public, fonctions, données et prix, sites lus le 27/10/2026.",
+    "Géoportail de l'Urbanisme, France Cadastre, Kel Foncier, LandUp, Terranota, AgentImpact : public, fonctions, données et prix, sites lus le 27/10/2026.",
   dateModified: "2026-10-27",
   article: { datePublished: "2026-10-27" },
 
   eyebrow: "Comparatif · analyse PLU · parcelle",
   h1: "Outils d'analyse de parcelle et de PLU : comparatif",
   lede:
-    "Pour connaître les règles d'une parcelle, on peut passer par un service public gratuit, un site du cadastre, un logiciel de prospection foncière, un cabinet d'urbanisme ou un outil d'aide à la décision. Ce comparatif présente six outils : public, fonctions, données et prix public. Il est publié par l'éditeur de Fonciable, qui figure dans la liste : chaque information sur les autres outils vient de leur site officiel, lu le 27 octobre 2026.",
+    "Pour connaître les règles d'une parcelle, on peut passer par un service public gratuit, un site du cadastre, un logiciel de prospection foncière, un cabinet d'urbanisme ou un outil d'aide à la décision. Ce comparatif présente six outils : public, fonctions, données et prix public. Il est publié par l'éditeur de l'outil Analyse parcellaire, qui figure dans la liste : chaque information sur les autres outils vient de leur site officiel, lu le 27 octobre 2026.",
   ctaPrimaryLabel: "Prendre rendez-vous",
-  trialCtaLabel: "Essayer Fonciable sur une parcelle",
+  trialCtaLabel: "Essayer l'outil Analyse parcellaire sur une parcelle",
   ctaNote: "Parlons de votre besoin d'analyse de parcelle.",
 
   comparison: {
     kicker: "Tableau comparatif",
     title: "Six outils côte à côte",
     intro:
-      "Ordre alphabétique. Chaque cellule reprend le site officiel de l'outil ; une information absente est notée comme telle. Fonciable est édité par AgentImpact, qui publie cette page.",
+      "Ordre alphabétique. Chaque cellule reprend le site officiel de l'outil ; une information absente est notée comme telle. L'outil Analyse parcellaire est édité par AgentImpact, qui publie cette page.",
     columns: ["Pour qui", "Ce qu'il fait", "Données citées", "Prix public"],
     rows: [
       {
-        tool: "Fonciable",
-        href: "https://fonciable.fr/",
+        tool: "Analyse parcellaire par AgentImpact",
+        href: "https://plu-ia.agentimpact.fr/",
         cells: [
           "Promoteurs, marchands de biens, architectes et professionnels de l'immobilier",
           "Zone et règles du PLU avec leur source, enveloppe constructible théorique en 3D, servitudes publiées, risques, comparables DVF, bilan promoteur, export PDF",
@@ -142,9 +142,9 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
       "Chaque fiche résume le site officiel de l'outil, lu le 27 octobre 2026 ; public, données et prix figurent dans le tableau ci-dessus. Les fiches décrivent, sans noter.",
     blocks: [
       {
-        title: "Fonciable",
+        title: "Analyse parcellaire par AgentImpact",
         paragraphs: [
-          "Fonciable est un outil d'aide à la décision foncière, édité par AgentImpact, qui publie cette page. À partir d'une adresse, d'une référence cadastrale ou d'un clic sur la carte, il relève la zone du document d'urbanisme en vigueur, lit le règlement de la zone et indique la provenance de chaque règle (emprise au sol, hauteur, retraits, espaces verts). Quand les règles le permettent, il calcule une enveloppe constructible théorique visualisée en 3D, puis un bilan promoteur paramétrable.",
+          "Analyse parcellaire est un outil d'aide à la décision foncière, édité par AgentImpact, qui publie cette page. À partir d'une adresse, d'une référence cadastrale ou d'un clic sur la carte, il relève la zone du document d'urbanisme en vigueur, lit le règlement de la zone et indique la provenance de chaque règle (emprise au sol, hauteur, retraits, espaces verts). Quand les règles le permettent, il calcule une enveloppe constructible théorique visualisée en 3D, puis un bilan promoteur paramétrable.",
           "Ses résultats sont des estimations : ni certificat d'urbanisme, ni conseil juridique.",
         ],
         link: {
@@ -206,7 +206,7 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
           "Obtenir un document de renseignements d'urbanisme pour une vente, ou une étude réglementaire avant un permis, avec un cabinet : Terranota.",
           "Savoir, en tant que propriétaire, ce qu'un promoteur pourrait payer pour son terrain : LandUp.",
           "Prospecter un territoire sur de nombreux critères et suivre ses dossiers dans un CRM : Kel Foncier.",
-          "Lire le PLU d'une parcelle avec la source de chaque règle, en déduire une enveloppe théorique et un bilan promoteur : Fonciable.",
+          "Lire le PLU d'une parcelle avec la source de chaque règle, en déduire une enveloppe théorique et un bilan promoteur : l'outil Analyse parcellaire.",
         ],
         link: {
           text: "Quel que soit l'outil, la méthode de vérification reste la même : voir",
@@ -239,9 +239,9 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable fait, et ne fait pas",
+    title: "Ce que l'outil Analyse parcellaire fait, et ne fait pas",
     intro:
-      "Puisque cette page est publiée par l'éditeur de Fonciable, voici son périmètre exact, tel que décrit sur fonciable.fr.",
+      "Puisque cette page est publiée par l'éditeur de l'outil Analyse parcellaire, voici son périmètre exact, tel que décrit sur ce site.",
     items: [
       {
         title: "Règles sourcées",
@@ -257,7 +257,7 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
       },
       {
         title: "Pas d'acte",
-        body: "Fonciable ne délivre aucun document de renseignements d'urbanisme, aucun certificat, aucun acte opposable.",
+        body: "L'outil Analyse parcellaire ne délivre aucun document de renseignements d'urbanisme, aucun certificat, aucun acte opposable.",
       },
     ],
     contextLink: {
@@ -278,8 +278,8 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
   },
 
   sources: {
-    title: "Les données que Fonciable interroge",
-    intro: "Les sources publiques que Fonciable cite sur son site.",
+    title: "Les données que l'outil Analyse parcellaire interroge",
+    intro: "Les sources publiques que l'outil Analyse parcellaire cite sur son site.",
     items: [
       "Cadastre, API Carto de l'IGN.",
       "Géoportail de l'Urbanisme : zonage et règlement.",
@@ -293,7 +293,7 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
 
   limits: {
     title: "Les limites de ce comparatif",
-    intro: "Ce comparatif est publié par AgentImpact, éditeur de Fonciable. Gardez-le en tête en le lisant.",
+    intro: "Ce comparatif est publié par AgentImpact, éditeur de l'outil Analyse parcellaire. Gardez-le en tête en le lisant.",
     items: [
       "Les autres outils sont décrits d'après leur site officiel, lu le 27 octobre 2026, pas d'après un test de leurs logiciels.",
       "Les prix et fonctions évoluent : vérifiez sur le site de chaque éditeur avant de choisir.",
@@ -309,11 +309,11 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
     },
     {
       q: "Quel est le prix d'un outil d'analyse de parcelle ?",
-      a: "Selon leurs sites au 27 octobre 2026 : le Géoportail de l'Urbanisme et France Cadastre sont gratuits, LandUp est gratuit pour le propriétaire, Terranota affiche une grille à l'acte, Kel Foncier n'indique pas de prix, Fonciable offre 2 analyses d'essai gratuites, puis coûte 79 € ou 199 € par mois (prix nets, TVA non applicable).",
+      a: "Selon leurs sites au 27 octobre 2026 : le Géoportail de l'Urbanisme et France Cadastre sont gratuits, LandUp est gratuit pour le propriétaire, Terranota affiche une grille à l'acte, Kel Foncier n'indique pas de prix, l'outil Analyse parcellaire offre 2 analyses d'essai gratuites, puis coûte 79 € ou 199 € par mois (prix nets, TVA non applicable).",
     },
     {
       q: "Qui publie ce comparatif ?",
-      a: "AgentImpact, éditeur de Fonciable, qui figure dans la liste. Les autres outils sont décrits à partir de leur site officiel uniquement, avec la date de consultation.",
+      a: "AgentImpact, éditeur de l'outil Analyse parcellaire, qui figure dans la liste. Les autres outils sont décrits à partir de leur site officiel uniquement, avec la date de consultation.",
     },
     {
       q: "Un outil en ligne remplace-t-il un certificat d'urbanisme ?",
@@ -322,8 +322,8 @@ export const COMPARATIF_OUTILS_ANALYSE_PARCELLE: MetierPageContent = {
   ],
 
   finalCta: {
-    title: "Voir Fonciable sur une de vos parcelles",
-    body: "Apportez un terrain : nous vous montrerons ce que Fonciable en lit et d'où vient chaque règle.",
+    title: "Voir l'outil Analyse parcellaire sur une de vos parcelles",
+    body: "Apportez un terrain : nous vous montrerons ce que l'outil Analyse parcellaire en lit et d'où vient chaque règle.",
     label: "Prendre rendez-vous",
   },
 };

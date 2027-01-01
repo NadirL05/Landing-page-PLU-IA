@@ -1,9 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BRAND_NAME, APP_URL, COMPANY_NAME, COMPANY_URL } from "@/config/brand";
+import { BRAND_SHORT_NAME, APP_URL, COMPANY_NAME, COMPANY_URL } from "@/config/brand";
 import { GUIDE_PAGES, SOLUTION_PAGES } from "@/config/solutions";
 import { BOOKING_URL, DATA_ATTRIBUTION, DISCLAIMER_SHORT } from "@/config/site-content";
-import { LaFabriqueDuNetBadgeSlot } from "@/components/LaFabriqueDuNetBadge";
 
 /**
  * Pied de page commun à l'accueil et aux pages métier. Extrait de
@@ -55,8 +54,11 @@ export function SiteFooter() {
         <div className="mb-10 grid grid-cols-2 gap-8 md:grid-cols-12">
           <div className="col-span-2 md:col-span-3">
             <div className="mb-4 flex items-center gap-2.5">
-              <Image src="/brand/fonciable-logo.png" alt="" width={32} height={32} unoptimized className="h-8 w-8 rounded-md" />
-              <span className="font-display text-[15px] font-normal" style={{ color: "var(--ink)" }}>{BRAND_NAME}</span>
+              <Image src="/brand/parcelle.svg" alt="" width={32} height={32} unoptimized className="h-8 w-8 rounded-md" />
+              <span className="flex flex-col leading-tight">
+                <span className="font-display whitespace-nowrap text-[15px] font-normal tracking-tight" style={{ color: "var(--ink)" }}>{BRAND_SHORT_NAME}</span>
+                <span className="whitespace-nowrap text-[11px]" style={{ color: "var(--ink-soft)" }}>par {COMPANY_NAME}</span>
+              </span>
             </div>
             <p className="max-w-xs text-[13px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
               L&apos;analyse d&apos;urbanisme et de faisabilité foncière à partir des données publiques françaises.
@@ -65,7 +67,6 @@ export function SiteFooter() {
             <p className="mt-3 text-[11px]" style={{ color: "var(--ink-soft)" }}>
               Édité par <a href={COMPANY_URL} className="underline transition hover:opacity-70">{COMPANY_NAME}</a>.
             </p>
-            <LaFabriqueDuNetBadgeSlot />
           </div>
 
           <div className="col-span-2 md:col-span-3">
@@ -111,7 +112,7 @@ export function SiteFooter() {
         </div>
         <p className="mb-6 border-t pt-6 text-[11px] leading-relaxed" style={{ borderColor: "var(--line)", color: "var(--ink-soft)" }}>{DISCLAIMER_SHORT}</p>
         <div className="flex items-center justify-between border-t pt-6 text-[11px]" style={{ borderColor: "var(--line)", color: "var(--ink-soft)" }}>
-          <span>© {new Date().getFullYear()} {BRAND_NAME} · {COMPANY_NAME}</span>
+          <span>© {new Date().getFullYear()} {BRAND_SHORT_NAME} · {COMPANY_NAME}</span>
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="transition hover:opacity-70">Nous contacter</a>
         </div>
       </div>

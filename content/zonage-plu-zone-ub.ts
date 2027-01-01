@@ -135,7 +135,7 @@ export const ZONE_UB: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable lit pour une parcelle en zone UB",
+    title: "Ce que notre outil lit pour une parcelle en zone UB",
     intro: "L'outil part du secteur réellement publié pour la parcelle, pas d'une moyenne des zones UB.",
     items: [
       { title: "Libellé complet et type de zone", body: "Le libellé exact (UB, UBa, UBabf1…) et le type normalisé (U) sont lus dans le Géoportail de l'Urbanisme ; le type fait foi en priorité pour ranger un libellé inhabituel." },
@@ -166,7 +166,7 @@ export const ZONE_UB: MetierPageContent = {
     items: [
       "Code de l'urbanisme, articles R151-17, R151-18, R151-19 et R151-39, sur Légifrance (consultés le 30 octobre 2026).",
       "Géoportail de l'Urbanisme, couche des zones d'urbanisme via l'API Carto de l'IGN : libellés et descriptions des secteurs cités en exemple (relevés le 30 octobre 2026).",
-      "Pour une parcelle, Fonciable interroge en plus l'API Carto du GPU (servitudes d'utilité publique) et Géorisques (risques recensés).",
+      "Pour une parcelle, notre outil interroge en plus l'API Carto du GPU (servitudes d'utilité publique) et Géorisques (risques recensés).",
     ],
     note: "Si la commune ne publie pas son document sur le Géoportail de l'Urbanisme, le secteur n'est pas garanti : la mairie fait foi.",
   },
@@ -196,7 +196,7 @@ export const ZONE_UB: MetierPageContent = {
       "Aucune règle d'une zone UB n'a de valeur générale : seul le règlement du document applicable à la parcelle fait foi.",
       "Une modification ou une révision en cours peut changer le secteur ou ses règles avant d'apparaître dans les données publiques.",
       "Une orientation d'aménagement ou une servitude peut rendre un projet impossible même si le règlement de zone le permet.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -229,7 +229,7 @@ export const ZONE_UB: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'une parcelle en zone UB",
-    body: "Apportez une adresse : nous vous montrerons le secteur exact, ses règles et leurs sources dans Fonciable.",
+    body: "Apportez une adresse : nous vous montrerons le secteur exact, ses règles et leurs sources dans notre outil.",
     label: "Prendre rendez-vous",
   },
 };

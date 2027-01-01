@@ -57,7 +57,7 @@ def build():
     info.title = "Lisez-moi"
     rows = [
         ("Modèle de bilan promoteur, exemple fictif", TITLE),
-        ("Proposé par Fonciable : https://fonciable.fr/bilan-promoteur", None),
+        ("Proposé par AgentImpact : https://plu-ia.agentimpact.fr/bilan-promoteur", None),
         ("", None),
         ("EXEMPLE FICTIF : aucune parcelle réelle, aucune opération réelle, aucun chiffre de client.", TOTAL),
         ("Les valeurs en bleu sont des hypothèses inventées pour illustrer le calcul. Remplacez-les par les vôtres.", None),
@@ -76,9 +76,9 @@ def build():
         ("juridique, fiscal ou financier. La surface de plancher réellement constructible se confirme", None),
         ("auprès du service urbanisme de la commune ; les coûts, par des devis.", None),
         ("", None),
-        ("Postes et formules : ceux de la page https://fonciable.fr/bilan-promoteur (méthode du compte à rebours).", None),
-        ("Dans l'application Fonciable, le bilan part des données publiques de la parcelle et d'hypothèses", None),
-        ("de départ que vous ajustez : https://app.fonciable.fr", None),
+        ("Postes et formules : ceux de la page https://plu-ia.agentimpact.fr/bilan-promoteur (méthode du compte à rebours).", None),
+        ("Dans l'application, le bilan part des données publiques de la parcelle et d'hypothèses", None),
+        ("de départ que vous ajustez : https://plu-ia.agentimpact.fr", None),
     ]
     for i, (text, font) in enumerate(rows, start=1):
         cell = info.cell(row=i, column=1, value=text)
@@ -189,7 +189,7 @@ def build():
                 cell.alignment = Alignment(horizontal="right")
 
     wb.properties.title = "Modèle de bilan promoteur (exemple fictif)"
-    wb.properties.creator = "Fonciable"
+    wb.properties.creator = "AgentImpact"
     wb.calculation = CalcProperties(fullCalcOnLoad=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     wb.save(OUT)

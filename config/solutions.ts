@@ -8,7 +8,7 @@
  *
  * Ces pages sont PUBLIQUES et purement éditoriales : aucun moteur de calcul,
  * aucune base de données, aucun formulaire. Tous les calculs restent dans
- * l'application privée (app.fonciable.fr).
+ * l'application privée (APP_URL).
  */
 
 export interface SolutionPage {
@@ -127,7 +127,7 @@ export const GUIDE_PAGES: readonly SolutionPage[] = [
     navLabel: "Comparatif des outils",
     linkLabel: "Outils d'analyse de parcelle et de PLU : comparatif",
     summary:
-      "Géoportail de l'Urbanisme, France Cadastre, Kel Foncier, LandUp, Terranota et Fonciable : public, fonctions, données et prix publics, sources datées.",
+      "Géoportail de l'Urbanisme, France Cadastre, Kel Foncier, LandUp, Terranota et AgentImpact : public, fonctions, données et prix publics, sources datées.",
   },
 ];
 

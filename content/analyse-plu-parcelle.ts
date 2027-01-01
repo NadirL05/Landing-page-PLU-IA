@@ -44,7 +44,7 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
   eyebrow: "Zonage · règlement · constructibilité",
   h1: "Analyse PLU d'une parcelle : zonage, règles et constructibilité, sources à l'appui",
   lede:
-    "Analyser le PLU d'une parcelle, c'est retrouver la zone qui la couvre, extraire du règlement les quelques règles qui fixent le volume constructible, et savoir d'où vient chacune. Cette page détaille la méthode, les données publiques réellement interrogées par Fonciable, et ce qu'elles ne permettent pas de conclure.",
+    "Analyser le PLU d'une parcelle, c'est retrouver la zone qui la couvre, extraire du règlement les quelques règles qui fixent le volume constructible, et savoir d'où vient chacune. Cette page détaille la méthode, les données publiques réellement interrogées par notre outil, et ce qu'elles ne permettent pas de conclure.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Lire le PLU d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de la lecture de son PLU.",
@@ -72,7 +72,7 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable lit pour vous dans le PLU",
+    title: "Ce que notre outil lit pour vous dans le PLU",
     intro:
       "Chaque élément ci-dessous est produit par l'application à partir des données publiques. Chaque règle indique sa provenance, et une donnée manquante est signalée comme telle, jamais présentée comme une absence de contrainte.",
     items: [
@@ -98,7 +98,7 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
       },
       {
         title: "Refus d'urbanisme publiés",
-        body: "Dans l'espace de prospection, Fonciable liste les refus de permis de construire et les décisions défavorables sur déclaration préalable publiés en données ouvertes par Paris, Nantes Métropole et Anglet, avec un lien vers la décision à la source et sans aucune donnée sur le demandeur.",
+        body: "Dans l'espace de prospection, notre outil liste les refus de permis de construire et les décisions défavorables sur déclaration préalable publiés en données ouvertes par Paris, Nantes Métropole et Anglet, avec un lien vers la décision à la source et sans aucune donnée sur le demandeur.",
       },
     ],
     contextLink: {
@@ -164,7 +164,7 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
       { label: "Décision publiée", value: "Refus d'un permis de construire, 8 octobre 2026" },
     ],
     caption:
-      "Valeurs relevées le 20 octobre 2026 : surface et référence à l'API Carto Cadastre de l'IGN, zone au Géoportail de l'Urbanisme, décision au jeu de données « Demandes d'autorisation et décisions d'urbanisme de Nantes Métropole » (data.nantesmetropole.fr, Licence Ouverte). Ce refus concerne un projet précis : il ne dit rien de ce qu'un autre projet pourrait obtenir sur ce terrain. Fonciable n'autorise rien ; seule la mairie instruit et décide.",
+      "Valeurs relevées le 20 octobre 2026 : surface et référence à l'API Carto Cadastre de l'IGN, zone au Géoportail de l'Urbanisme, décision au jeu de données « Demandes d'autorisation et décisions d'urbanisme de Nantes Métropole » (data.nantesmetropole.fr, Licence Ouverte). Ce refus concerne un projet précis : il ne dit rien de ce qu'un autre projet pourrait obtenir sur ce terrain. Notre outil n'autorise rien ; seule la mairie instruit et décide.",
   },
 
   limits: {
@@ -177,14 +177,14 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
       "Une modification, une révision en cours ou une orientation d'aménagement peuvent changer les règles applicables sans être encore reflétées dans les données publiques.",
       "L'enveloppe affichée est un maximum théorique : prospects, gabarit, règles d'aspect, avis de l'architecte des Bâtiments de France ou prescriptions particulières la réduisent souvent.",
       "L'absence de servitude ou de refus dans les bases consultées ne prouve pas leur absence : la vérification en mairie est indispensable.",
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation, ni aucun acte opposable : c'est une aide à la décision, à confronter aux services compétents.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation, ni aucun acte opposable : c'est une aide à la décision, à confronter aux services compétents.",
     ],
   },
 
   faq: [
     {
       q: "Comment connaître le zonage PLU d'une parcelle ?",
-      a: "Le zonage figure dans le PLU ou le PLUi de la commune. Quand la commune publie son document sur le Géoportail de l'Urbanisme, Fonciable le lit automatiquement à partir de la géométrie de la parcelle. Dans tous les cas, le service urbanisme de la mairie reste la source de référence.",
+      a: "Le zonage figure dans le PLU ou le PLUi de la commune. Quand la commune publie son document sur le Géoportail de l'Urbanisme, notre outil le lit automatiquement à partir de la géométrie de la parcelle. Dans tous les cas, le service urbanisme de la mairie reste la source de référence.",
     },
     {
       q: "Quelles règles du PLU déterminent la constructibilité d'un terrain ?",
@@ -195,18 +195,18 @@ export const ANALYSE_PLU_PARCELLE: MetierPageContent = {
       a: "Non. La zone urbaine indique que des constructions sont admises sous conditions, mais le secteur, les règles de la zone, les servitudes et le projet lui-même déterminent ce qui peut être accordé. L'exemple de Nantes présenté sur cette page, en zone U, a fait l'objet d'un refus publié.",
     },
     {
-      q: "D'où viennent les règles affichées par Fonciable ?",
+      q: "D'où viennent les règles affichées par l'outil d'analyse parcellaire ?",
       a: "Chaque règle indique sa provenance : base de zones, lecture du règlement publié, profil de repli par famille de zone, ou estimation. Quand la règle est lue dans le règlement, la page et l'extrait sont cités lorsqu'ils sont disponibles.",
     },
     {
       q: "L'analyse PLU remplace-t-elle un certificat d'urbanisme ?",
-      a: "Non. Le certificat d'urbanisme est délivré par l'administration et lui seul fige les règles applicables pour une durée donnée. L'analyse de Fonciable sert à trier et préparer un dossier, pas à le valider.",
+      a: "Non. Le certificat d'urbanisme est délivré par l'administration et lui seul fige les règles applicables pour une durée donnée. L'analyse de notre outil sert à trier et préparer un dossier, pas à le valider.",
     },
   ],
 
   finalCta: {
     title: "Échangeons sur la lecture du PLU d'une de vos parcelles",
-    body: "Apportez un terrain dont vous connaissez déjà le dossier : nous vous montrerons comment Fonciable en restitue le zonage, les règles et leurs sources.",
+    body: "Apportez un terrain dont vous connaissez déjà le dossier : nous vous montrerons comment notre outil en restitue le zonage, les règles et leurs sources.",
     label: "Prendre rendez-vous",
   },
 };

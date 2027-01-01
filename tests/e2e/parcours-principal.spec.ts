@@ -9,12 +9,12 @@ import { APP_URL, BOOKING_URL, expect, readJsonLd, schemaTypes, test } from "./f
  */
 
 test.describe("Parcours principal — accueil", () => {
-  test("§3.1 / répond 200, H1 visible, titre contenant Fonciable", async ({ page }) => {
+  test("§3.1 / répond 200, H1 visible, titre contenant le nom du service", async ({ page }) => {
     const response = await page.goto("/");
     expect(response?.status()).toBe(200);
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page).toHaveTitle(/Fonciable/);
+    await expect(page).toHaveTitle(/Analyse parcellaire/);
   });
 
   test("§3.2 en-têtes de sécurité présents", async ({ page }) => {
@@ -110,7 +110,7 @@ test.describe("Parcours principal — accueil", () => {
     await expect(hero).toContainText("jamais présentée comme une absence de contrainte");
   });
 
-  test("§3.7 « Souscrire » Pro mène à app.fonciable.fr/checkout/pro", async ({ page, stubbed }) => {
+  test("§3.7 « Souscrire » Pro mène à /checkout/pro de l'application", async ({ page, stubbed }) => {
     await page.goto("/#tarifs");
     const proCard = page
       .locator("#tarifs")

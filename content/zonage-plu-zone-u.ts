@@ -37,7 +37,7 @@ export const ZONE_U: MetierPageContent = {
   parent: { navLabel: "Zonage PLU", slug: "/zonage-plu" },
   related: ["/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/analyse-plu-parcelle", "/zonage-plu/zone-au", "/zonage-plu/zone-a", "/zonage-plu/zone-n", "/terrain-constructible", "/emprise-au-sol", "/charge-fonciere", "/dent-creuse"],
 
-  metaTitle: "Zone U du PLU : que veulent dire UA, UB et UC ?",
+  metaTitle: "Zone U du PLU : que veulent dire UA, UB, UC ?",
   metaDescription:
     "La zone U est la zone urbaine du PLU. Définition du code (art. R151-18), puis UA, UB et UC avec des exemples réels. Règles propres à chaque commune.",
   dateModified: "2026-11-03",
@@ -124,7 +124,7 @@ export const ZONE_U: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable lit pour une parcelle en zone U",
+    title: "Ce que notre outil lit pour une parcelle en zone U",
     intro: "L'outil relève le secteur exact et les règles qui en découlent, chacune avec sa source.",
     items: [
       { title: "Secteur exact et document en vigueur", body: "Le secteur (par exemple UMap) est lu dans le Géoportail de l'Urbanisme et rattaché au document en vigueur ; tous les secteurs qui touchent la parcelle sont relevés." },
@@ -172,7 +172,7 @@ export const ZONE_U: MetierPageContent = {
     items: [
       "Les règles d'un secteur UA ou UB n'ont pas de valeur générale : seul le règlement de la commune fait foi.",
       "Une modification ou une révision en cours peut changer le secteur ou ses règles.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -197,7 +197,7 @@ export const ZONE_U: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'une parcelle en zone urbaine",
-    body: "Apportez une adresse : nous vous montrerons le secteur exact, ses règles et leurs sources dans Fonciable.",
+    body: "Apportez une adresse : nous vous montrerons le secteur exact, ses règles et leurs sources dans notre outil.",
     label: "Prendre rendez-vous",
   },
 };

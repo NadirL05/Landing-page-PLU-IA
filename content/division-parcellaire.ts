@@ -37,7 +37,7 @@ import type { MetierPageContent } from "@/components/metier/types";
  *    existante estimée à partir du RNB, bâti inconnu signalé :
  *    src/lib/gisement-engine.ts:162-172, :381-424.
  *
- * Fonciable NE découpe PAS de lots, ne trace aucune limite et ne dépose
+ * l'outil NE découpe PAS de lots, ne trace aucune limite et ne dépose
  * aucune demande : la page le dit explicitement. L'exemple chiffré est un
  * calcul de principe fictif, pas une restitution de l'outil.
  */
@@ -54,7 +54,7 @@ export const DIVISION_PARCELLAIRE: MetierPageContent = {
   eyebrow: "Lotissement · déclaration préalable · unité foncière",
   h1: "Division parcellaire : règles, autorisations et étapes",
   lede:
-    "Diviser un terrain pour en détacher un ou plusieurs lots à bâtir est encadré par le code de l'urbanisme : selon le projet, il faut une déclaration préalable ou un permis d'aménager, et les règles du PLU doivent rester respectées. Cette page explique les textes, les étapes, l'effet du PLU sur les lots, et ce que Fonciable aide à vérifier avant de lancer une division.",
+    "Diviser un terrain pour en détacher un ou plusieurs lots à bâtir est encadré par le code de l'urbanisme : selon le projet, il faut une déclaration préalable ou un permis d'aménager, et les règles du PLU doivent rester respectées. Cette page explique les textes, les étapes, l'effet du PLU sur les lots, et ce que notre outil aide à vérifier avant de lancer une division.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Simuler la division d'un terrain",
   ctaNote: "Parlons d'un terrain que vous envisagez de diviser.",
@@ -134,9 +134,9 @@ export const DIVISION_PARCELLAIRE: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable aide à vérifier avant une division",
+    title: "Ce que notre outil aide à vérifier avant une division",
     intro:
-      "Fonciable ne dessine pas de lots et ne dépose aucune demande. Il rassemble les éléments à vérifier en amont, avec leur source.",
+      "Notre outil ne dessine pas de lots et ne dépose aucune demande. Il rassemble les éléments à vérifier en amont, avec leur source.",
     items: [
       {
         title: "Analyse à l'échelle de l'unité foncière",
@@ -163,7 +163,7 @@ export const DIVISION_PARCELLAIRE: MetierPageContent = {
   },
 
   steps: {
-    title: "Préparer une division avec Fonciable",
+    title: "Préparer une division avec notre outil",
     items: [
       {
         n: "01",
@@ -219,15 +219,15 @@ export const DIVISION_PARCELLAIRE: MetierPageContent = {
   },
 
   limits: {
-    title: "Ce que Fonciable ne fait pas pour une division",
+    title: "Ce que notre outil ne fait pas pour une division",
     intro: "Une division engage des droits de propriété : elle se prépare avec des professionnels habilités.",
     items: [
-      "Fonciable ne propose aucun découpage de lots, ne trace aucune limite et ne vérifie pas l'accès ni les réseaux d'un futur lot.",
+      "Notre outil ne propose aucun découpage de lots, ne trace aucune limite et ne vérifie pas l'accès ni les réseaux d'un futur lot.",
       "La façon dont le PLU s'applique aux lots (R151-21) se lit dans le règlement de la commune et se confirme auprès du service urbanisme.",
       "Le choix entre déclaration préalable et permis d'aménager dépend du projet et des textes en vigueur à la date de la demande.",
       "La surface et le contour cadastraux ne remplacent pas un bornage par un géomètre-expert.",
       "Le bâti existant issu du Référentiel national des bâtiments peut être incomplet ; il ne donne pas la hauteur des bâtiments.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -249,14 +249,14 @@ export const DIVISION_PARCELLAIRE: MetierPageContent = {
       a: "Il établit le plan de division et le bornage, puis le document modificatif du parcellaire cadastral qui met le cadastre à jour. En cas de vente d'un lot, le notaire publie ensuite la division au service de la publicité foncière.",
     },
     {
-      q: "Fonciable peut-il dire si mon terrain est divisible ?",
-      a: "Pas directement. Fonciable lit la zone et les règles qui s'appliquent au terrain, signale une unité foncière à cheval sur plusieurs zones et, en prospection, estime le potentiel résiduel par rapport au bâti existant. Le découpage, l'accès des lots et l'autorisation relèvent du géomètre-expert et de la mairie.",
+      q: "L'outil d'analyse parcellaire peut-il dire si mon terrain est divisible ?",
+      a: "Pas directement. Notre outil lit la zone et les règles qui s'appliquent au terrain, signale une unité foncière à cheval sur plusieurs zones et, en prospection, estime le potentiel résiduel par rapport au bâti existant. Le découpage, l'accès des lots et l'autorisation relèvent du géomètre-expert et de la mairie.",
     },
   ],
 
   finalCta: {
     title: "Parlons d'un terrain que vous voulez diviser",
-    body: "Apportez une adresse : nous vous montrerons comment Fonciable lit sa zone, ses règles et son bâti avant que vous engagiez un géomètre.",
+    body: "Apportez une adresse : nous vous montrerons comment notre outil lit sa zone, ses règles et son bâti avant que vous engagiez un géomètre.",
     label: "Prendre rendez-vous",
   },
 };

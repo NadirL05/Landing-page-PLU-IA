@@ -22,12 +22,12 @@ const pricingAnswer = `Les offres présentées sont : ${PUBLIC_PLAN_LIST.map((pl
 
 export const HOME_FAQS: readonly FaqItem[] = [
   {
-    q: `Qu'est-ce que ${BRAND_NAME} ?`,
-    a: `${BRAND_NAME} croise le cadastre IGN, le Géoportail de l'Urbanisme, les transactions DVF et les risques Géorisques pour produire, à la parcelle, une enveloppe constructible maximale théorique et un bilan promoteur ajustable. Chaque résultat indique la source dont il provient.`,
+    q: `Qu'est-ce que l'outil « ${BRAND_NAME} » ?`,
+    a: `L'outil croise le cadastre IGN, le Géoportail de l'Urbanisme, les transactions DVF et les risques Géorisques pour produire, à la parcelle, une enveloppe constructible maximale théorique et un bilan promoteur ajustable. Chaque résultat indique la source dont il provient.`,
   },
   {
     q: "Est-ce un acte d'instruction officiel ?",
-    a: `Non. ${BRAND_NAME} ne délivre ni certificat d'urbanisme ni autorisation administrative. C'est un outil d'aide à la décision : les vérifications en mairie restent indispensables. Les servitudes d'utilité publique publiées sur le Géoportail de l'Urbanisme sont interrogées via l'API Carto, mais toutes n'y sont pas publiées : l'absence de résultat ne prouve pas l'absence de servitude.`,
+    a: `Non. L'outil ne délivre ni certificat d'urbanisme ni autorisation administrative. C'est un outil d'aide à la décision : les vérifications en mairie restent indispensables. Les servitudes d'utilité publique publiées sur le Géoportail de l'Urbanisme sont interrogées via l'API Carto, mais toutes n'y sont pas publiées : l'absence de résultat ne prouve pas l'absence de servitude.`,
   },
   {
     q: "Combien ça coûte ?",

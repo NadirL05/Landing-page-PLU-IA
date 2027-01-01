@@ -45,7 +45,7 @@ export const TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
   navLabel: "Terrain constructible",
   related: ["/zonage-plu", "/faisabilite-fonciere", "/analyse-plu-parcelle", "/division-parcellaire", "/charge-fonciere", "/emprise-au-sol", "/certificat-urbanisme", "/prix-terrain-constructible", "/comparatif-outils-analyse-parcelle"],
 
-  metaTitle: "Savoir si un terrain est constructible : méthode",
+  metaTitle: "Savoir si un terrain est constructible",
   metaDescription:
     "Terrain constructible : document d'urbanisme, zone du PLU, règles, servitudes et risques, réseaux, certificat d'urbanisme. Méthode et limites.",
   dateModified: "2026-10-20",
@@ -53,7 +53,7 @@ export const TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
   eyebrow: "Constructibilité · zonage · certificat d'urbanisme",
   h1: "Comment savoir si un terrain est constructible ?",
   lede:
-    "Un terrain est constructible si le document d'urbanisme de la commune l'autorise, si aucune servitude ou aucun risque ne l'interdit, et s'il peut être desservi. Cette page donne la méthode en six vérifications, les textes qui la fondent, et ce que Fonciable vérifie automatiquement à partir des données publiques.",
+    "Un terrain est constructible si le document d'urbanisme de la commune l'autorise, si aucune servitude ou aucun risque ne l'interdit, et s'il peut être desservi. Cette page donne la méthode en six vérifications, les textes qui la fondent, et ce que notre outil vérifie automatiquement à partir des données publiques.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Lire les règles d'une parcelle",
   ctaNote: "Parlons d'un terrain dont vous voulez connaître la constructibilité.",
@@ -152,7 +152,7 @@ export const TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable vérifie sur la constructibilité d'une parcelle",
+    title: "Ce que notre outil vérifie sur la constructibilité d'une parcelle",
     intro:
       "L'outil rassemble les premières vérifications et dit, pour chacune, ce qu'il a trouvé et d'où cela vient. Rien n'est calculé sur cette page publique.",
     items: [
@@ -253,7 +253,7 @@ export const TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
       "L'absence de servitude ou de risque dans les bases consultées ne prouve pas leur absence sur le terrain.",
       "L'accès, la capacité des réseaux, la nature du sol et les servitudes de droit privé ne se lisent pas dans ces bases.",
       "La surface cadastrale ne remplace pas un bornage par un géomètre-expert.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation, ni un acte opposable.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation, ni un acte opposable.",
     ],
   },
 
@@ -275,14 +275,14 @@ export const TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
       a: "Non. Le règlement de zone, une servitude d'utilité publique, un risque, l'insuffisance des réseaux ou la configuration du terrain peuvent empêcher ou limiter un projet. Le classement en zone U indique seulement que la construction y est en principe admise.",
     },
     {
-      q: "Que vérifie Fonciable sur la constructibilité ?",
-      a: "Fonciable lit la zone de la parcelle dans le Géoportail de l'Urbanisme et la rattache au document en vigueur, signale comme bloquantes les zones A et N et les zones AU fermées, relève les servitudes disponibles et les risques recensés, et indique quand une source est indisponible. C'est une estimation : la mairie reste seule compétente pour confirmer la constructibilité.",
+      q: "Que vérifie l'outil d'analyse parcellaire sur la constructibilité ?",
+      a: "Notre outil lit la zone de la parcelle dans le Géoportail de l'Urbanisme et la rattache au document en vigueur, signale comme bloquantes les zones A et N et les zones AU fermées, relève les servitudes disponibles et les risques recensés, et indique quand une source est indisponible. C'est une estimation : la mairie reste seule compétente pour confirmer la constructibilité.",
     },
   ],
 
   finalCta: {
     title: "Vérifions ensemble un terrain que vous étudiez",
-    body: "Apportez une adresse : nous vous montrerons ce que Fonciable trouve sur sa constructibilité, et ce qui reste à confirmer en mairie.",
+    body: "Apportez une adresse : nous vous montrerons ce que notre outil trouve sur sa constructibilité, et ce qui reste à confirmer en mairie.",
     label: "Prendre rendez-vous",
   },
 };

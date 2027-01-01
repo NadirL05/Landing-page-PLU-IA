@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { MobileNav } from "@/components/MobileNav";
-import { APP_URL, BRAND_NAME } from "@/config/brand";
+import { APP_URL, BRAND_SHORT_NAME, COMPANY_NAME } from "@/config/brand";
 import { APP_ENTRY_PATH } from "@/config/site-content";
 
 /**
@@ -31,8 +31,11 @@ export function SiteHeader() {
       <div className="relative mx-auto flex h-16 max-w-[1180px] items-center justify-between px-5 sm:px-7">
         <div className="flex min-w-0 items-center gap-10">
           <Link href="/" className="flex shrink-0 items-center gap-2.5">
-            <Image src="/brand/fonciable-logo.png" alt="" width={32} height={32} unoptimized className="h-8 w-8 shrink-0 rounded-md" priority />
-            <span className="font-display whitespace-nowrap text-[15px] font-normal tracking-tight" style={{ color: "var(--ink)" }}>{BRAND_NAME}</span>
+            <Image src="/brand/parcelle.svg" alt="" width={32} height={32} unoptimized className="h-8 w-8 shrink-0 rounded-md" priority />
+            <span className="flex flex-col leading-tight">
+              <span className="font-display whitespace-nowrap text-[15px] font-normal tracking-tight" style={{ color: "var(--ink)" }}>{BRAND_SHORT_NAME}</span>
+              <span className="whitespace-nowrap text-[11px]" style={{ color: "var(--ink-soft)" }}>par {COMPANY_NAME}</span>
+            </span>
           </Link>
           <nav aria-label="Navigation principale" className="hidden items-center gap-7 text-[13px] font-medium md:flex" style={{ color: "var(--ink-soft)" }}>
             <Link href={SOLUTIONS_ANCHOR.href} className="transition hover:opacity-70">{SOLUTIONS_ANCHOR.label}</Link>

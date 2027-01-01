@@ -196,7 +196,7 @@ export const PROSPECTION_FONCIERE: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'un territoire que vous connaissez déjà",
-    body: "Présentez-nous une commune ou un secteur : nous pourrons vous montrer comment Fonciable qualifie les candidats et signale les limites des données.",
+    body: "Présentez-nous une commune ou un secteur : nous pourrons vous montrer comment notre outil qualifie les candidats et signale les limites des données.",
     label: "Prendre rendez-vous",
   },
 };

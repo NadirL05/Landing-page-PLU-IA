@@ -1,13 +1,14 @@
-# CLAUDE.md — Landing-page-PLU-IA (Fonciable)
+# CLAUDE.md — Landing-page-PLU-IA (Analyse parcellaire par AgentImpact)
 
-Landing marketing de Fonciable, un service AgentImpact. Next.js App Router, TypeScript, Tailwind v4.
+Landing marketing du service « Analyse parcellaire par AgentImpact » (nom descriptif provisoire, AGE-211).
+Ne plus utiliser l'ancien nom dans du contenu public : `tests/e2e/identite-neutre.spec.ts` le vérifie. Next.js App Router, TypeScript, Tailwind v4.
 
 ## Split landing/outil
 
-- Ce repo = landing seule, cible `fonciable.fr`.
-- Outil réel = `NadirL05/sas-plu-3d`, cible `app.fonciable.fr` (Stripe webhooks + Clerk redirect URLs à mettre à jour là-bas, pas ici).
+- Ce repo = landing seule, cible `plu-ia.agentimpact.fr`.
+- Outil réel = `NadirL05/sas-plu-3d`, adresse réglée par `NEXT_PUBLIC_APP_URL` (Stripe webhooks + Clerk redirect URLs à mettre à jour là-bas, pas ici).
 - **Source de vérité prix/quotas/Stripe** = `sas-plu-3d/src/config/plans.ts`. Ce repo n'a que des copies d'affichage (`config/plans.ts`, `config/brand.ts`) — toute modification de prix doit être répercutée dans les deux repos.
-- Pas de Clerk ici : l'en-tête et `MobileNav` sont statiques, tous les CTA applicatifs pointent vers `APP_URL` (`app.fonciable.fr`).
+- Pas de Clerk ici : l'en-tête et `MobileNav` sont statiques, tous les CTA applicatifs pointent vers `APP_URL`.
 
 ## Piège résolu : env var Vercel avec retour à la ligne = SyntaxError silencieux
 

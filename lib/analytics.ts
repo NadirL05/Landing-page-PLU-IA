@@ -50,7 +50,7 @@ const ALLOWED_QUERY_PARAMS = [
 /**
  * Appends allow-listed ad-click identifiers (gclid, utm_*, fbclid…) from the
  * current page's query string to an outbound URL so attribution survives the
- * hop from this landing domain to app.fonciable.fr — otherwise every
+ * hop from this landing domain to the application — otherwise every
  * campaign click loses its attribution the moment the visitor clicks "Lancer
  * une analyse".
  */

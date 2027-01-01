@@ -15,15 +15,16 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "
 const spaceMono = Space_Mono({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-space-mono" });
 
 const SITE_DESCRIPTION =
-  "Analyse de parcelle, règles d’urbanisme, potentiel constructible et bilan promoteur : Fonciable croise les données publiques pour éclairer vos décisions.";
-const SITE_TITLE = "Fonciable : analyse foncière, urbanisme et bilan promoteur";
+  "Analyse de parcelle, règles d’urbanisme, potentiel constructible et bilan promoteur : les données publiques croisées pour éclairer vos décisions.";
+const SITE_TITLE = "Analyse parcellaire, PLU et bilan promoteur | AgentImpact";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND_URL),
   applicationName: BRAND_NAME,
   title: {
     default: SITE_TITLE,
-    template: `%s | ${BRAND_NAME}`,
+    // Suffixe court : le nom complet ferait dépasser 60 caractères.
+    template: `%s | ${COMPANY_NAME}`,
   },
   description: SITE_DESCRIPTION,
   // Pas de `keywords` : balise ignorée par Google, retirée le 21/10/2026.

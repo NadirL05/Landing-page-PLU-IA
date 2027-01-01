@@ -138,7 +138,7 @@ export const ZONE_UC: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable lit pour une parcelle en zone UC",
+    title: "Ce que notre outil lit pour une parcelle en zone UC",
     intro: "L'outil lit le secteur publié pour la parcelle et le règlement de son document, sans plaquer de règles « typiques » d'une zone UC.",
     items: [
       { title: "Secteur exact et document en vigueur", body: "Le libellé (UC, UCa, UC4b…) et le type normalisé sont lus dans le Géoportail de l'Urbanisme et rattachés au document en vigueur de la commune." },
@@ -169,7 +169,7 @@ export const ZONE_UC: MetierPageContent = {
     items: [
       "Code de l'urbanisme, articles R151-17, R151-18, R151-21 et R151-39, sur Légifrance (consultés le 30 octobre 2026).",
       "Géoportail de l'Urbanisme, couche des zones d'urbanisme via l'API Carto de l'IGN : libellés et descriptions des secteurs cités en exemple (relevés le 30 octobre 2026).",
-      "Pour une parcelle, Fonciable interroge en plus l'API Carto du GPU (servitudes d'utilité publique) et Géorisques (risques recensés).",
+      "Pour une parcelle, notre outil interroge en plus l'API Carto du GPU (servitudes d'utilité publique) et Géorisques (risques recensés).",
     ],
     note: "Si la commune ne publie pas son document sur le Géoportail de l'Urbanisme, le secteur n'est pas garanti : la mairie fait foi.",
   },
@@ -199,8 +199,8 @@ export const ZONE_UC: MetierPageContent = {
     items: [
       "Aucune règle d'une zone UC n'a de valeur générale : seul le règlement du document applicable à la parcelle fait foi.",
       "Une modification ou une révision en cours peut changer le secteur ou ses règles avant d'apparaître dans les données publiques.",
-      "Fonciable ne découpe pas de lots : le dessin d'une division et la desserte des lots relèvent du géomètre-expert et du service urbanisme.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil ne découpe pas de lots : le dessin d'une division et la desserte des lots relèvent du géomètre-expert et du service urbanisme.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -233,7 +233,7 @@ export const ZONE_UC: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'une parcelle en zone UC",
-    body: "Apportez une adresse : nous vous montrerons le secteur exact, ses règles et leurs sources dans Fonciable.",
+    body: "Apportez une adresse : nous vous montrerons le secteur exact, ses règles et leurs sources dans notre outil.",
     label: "Prendre rendez-vous",
   },
 };

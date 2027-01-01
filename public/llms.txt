@@ -1,10 +1,10 @@
-# Fonciable
+# Analyse parcellaire par AgentImpact
 
 > Analyse foncière et urbanisme assistées par IA, à la parcelle : zonage, enveloppe constructible, comparables de marché et bilan promoteur, pour les professionnels de l'immobilier et de la promotion en France.
 
-Fonciable croise le cadastre IGN, les documents d'urbanisme (Géoportail de l'Urbanisme), les transactions immobilières (DVF) et les risques recensés (Géorisques) pour produire une estimation d'aide à la décision sur une parcelle donnée : zonage applicable, enveloppe constructible maximale théorique, comparables de prix au m² et bilan promoteur ajustable (chiffre d'affaires, coûts, marge). Chaque résultat indique sa source. Ce n'est ni un acte d'instruction officiel, ni un certificat d'urbanisme, ni un conseil juridique ou financier — les vérifications en mairie restent indispensables, notamment pour les servitudes d'utilité publique : celles publiées sur le Géoportail de l'Urbanisme sont interrogées, mais toutes n'y sont pas publiées.
+L'outil croise le cadastre IGN, les documents d'urbanisme (Géoportail de l'Urbanisme), les transactions immobilières (DVF) et les risques recensés (Géorisques) pour produire une estimation d'aide à la décision sur une parcelle donnée : zonage applicable, enveloppe constructible maximale théorique, comparables de prix au m² et bilan promoteur ajustable (chiffre d'affaires, coûts, marge). Chaque résultat indique sa source. Ce n'est ni un acte d'instruction officiel, ni un certificat d'urbanisme, ni un conseil juridique ou financier — les vérifications en mairie restent indispensables, notamment pour les servitudes d'utilité publique : celles publiées sur le Géoportail de l'Urbanisme sont interrogées, mais toutes n'y sont pas publiées.
 
-Fonciable est édité par AgentImpact (https://www.agentimpact.fr/). Ce site (fonciable.fr) présente le produit ; l'outil s'utilise sur app.fonciable.fr.
+Le service est édité par AgentImpact (https://www.agentimpact.fr/). Ce site (plu-ia.agentimpact.fr) le présente ; l'outil s'utilise dans l'application, accessible depuis le bouton « Ouvrir l'application ».
 
 ## Fonctionnalités
 
@@ -42,7 +42,7 @@ Fonciable est édité par AgentImpact (https://www.agentimpact.fr/). Ce site (fo
 
 Pour une présentation adaptée à votre projet : prise de rendez-vous sur https://cal.com/nadir-lahyani-agentimpact/diagnostic-plu-ia
 
-Prix nets, TVA non applicable, article 293 B du CGI. Les prix affichés ici sont une copie d'affichage ; la source de vérité tarifaire et les quotas réellement appliqués vivent dans l'outil sur app.fonciable.fr.
+Prix nets, TVA non applicable, article 293 B du CGI. Les prix affichés ici sont une copie d'affichage ; la source de vérité tarifaire et les quotas réellement appliqués vivent dans l'application.
 
 ## Périmètre géographique
 
@@ -50,30 +50,29 @@ France métropolitaine et DOM, dans la limite des communes qui publient leur doc
 
 ## Docs
 
-- [Site marketing](https://fonciable.fr): présentation produit, fonctionnalités, tarifs, FAQ
-- [Bilan promoteur](https://fonciable.fr/bilan-promoteur): postes du bilan promoteur, méthode du compte à rebours, modèle de bilan promoteur Excel gratuit et sans inscription (exemple fictif), ce que calcule Fonciable, limites
-- [Faisabilité foncière](https://fonciable.fr/faisabilite-fonciere): première étude d'une parcelle, zonage, règles applicables, enveloppe constructible théorique
-- [Prospection foncière](https://fonciable.fr/prospection-fonciere): repérage de parcelles à potentiel constructible résiduel, composantes du score, faux positifs connus
-- [Analyse PLU d'une parcelle](https://fonciable.fr/analyse-plu-parcelle): zonage du Géoportail de l'Urbanisme, règles de zone avec leur source, enveloppe constructible théorique, refus publiés, exemple réel à Nantes, limites
-- [Charge foncière](https://fonciable.fr/charge-fonciere): définition, calcul à rebours de la charge foncière admissible, incidence foncière, exemple fictif
-- [Savoir si un terrain est constructible](https://fonciable.fr/terrain-constructible): six vérifications (document d'urbanisme, zone, règlement, servitudes et risques, réseaux, certificat d'urbanisme), textes officiels, exemple réel à Nantes
-- [Division parcellaire](https://fonciable.fr/division-parcellaire): lotissement, déclaration préalable ou permis d'aménager, application du PLU aux lots (art. R151-21), rôle du géomètre-expert
-- [Zonage PLU](https://fonciable.fr/zonage-plu): zones U, AU, A et N selon le code de l'urbanisme, sous-secteurs propres à chaque PLU (UA, UB, AUa), trouver la zone d'une parcelle
-- [Calcul de la surface de plancher](https://fonciable.fr/surface-de-plancher): définition (art. L111-14 et R111-22 du code de l'urbanisme), les huit déductions, exemple fictif, différence entre surface de plancher d'un projet et enveloppe théorique ; Fonciable calcule l'enveloppe théorique, pas la surface de plancher au sens de R111-22
-- [Zone U](https://fonciable.fr/zonage-plu/zone-u): zone urbaine (art. R151-18), secteurs UA et UB
-- [Zone UA](https://fonciable.fr/zonage-plu/zone-ua): secteur de la zone U nommé par chaque PLU (pas une catégorie du code de l'urbanisme), souvent le centre ancien, sous-secteurs, protections patrimoniales, exemples réels relevés au Géoportail de l'Urbanisme le 30/10/2026
-- [Zone UB](https://fonciable.fr/zonage-plu/zone-ub): définition d'une zone UB (secteur local de la zone U, art. R151-18), ce qu'elle recouvre dans sept PLU réels, règles à lire dans le règlement de la commune
-- [Zone UC](https://fonciable.fr/zonage-plu/zone-uc): zone UC pavillonnaire, collective ou mixte selon le PLU, suffixes, densification et division (art. R151-21), exemples réels
-- [Zone AU](https://fonciable.fr/zonage-plu/zone-au): zone à urbaniser ouverte ou fermée (art. R151-20), 1AU, 2AU, AUa
-- [Zone A](https://fonciable.fr/zonage-plu/zone-a): zone agricole (art. R151-22 et R151-23)
-- [Zone N](https://fonciable.fr/zonage-plu/zone-n): zone naturelle et forestière (art. R151-24 et R151-25)
-- [Emprise au sol et CES](https://fonciable.fr/emprise-au-sol): définition (art. R*420-1 du code de l'urbanisme), éléments comptés ou exclus, coefficient d'emprise au sol du PLU (art. R151-39), conflit avec les espaces verts, exemple fictif ; Fonciable lit le CES du règlement et le plafonne par la part d'espaces verts
-- [Dent creuse](https://fonciable.fr/dent-creuse): définition (glossaire Géoconfluences), densification et sobriété foncière (art. L101-2-1 du code de l'urbanisme), repérage et faux positifs ; le moteur de gisement de Fonciable calcule un potentiel résiduel et ne qualifie pas une parcelle de dent creuse
-- [Certificat d'urbanisme](https://fonciable.fr/certificat-urbanisme): CU d'information et CU opérationnel (art. L410-1 du code de l'urbanisme), délais d'un et deux mois, validité de 18 mois, prorogation, CU tacite ; Fonciable ne délivre pas de certificat d'urbanisme et ne le remplace pas
-- [Prix d'un terrain constructible](https://fonciable.fr/prix-terrain-constructible): estimer le prix de marché d'un terrain à bâtir (base DVF, Patrim, notaires), facteurs de prix, prix du marché ou charge foncière admissible ; Fonciable n'estime pas de prix de marché de terrain, ses comparables DVF portent sur des logements
-- [Outils d'analyse de parcelle et de PLU : comparatif](https://fonciable.fr/comparatif-outils-analyse-parcelle): Géoportail de l'Urbanisme, France Cadastre, Kel Foncier, LandUp, Terranota et Fonciable, public, fonctions, données et prix publics lus sur leur site officiel le 27/10/2026 ; page publiée par AgentImpact, éditeur de Fonciable
-- [Modèle de bilan promoteur Excel (XLSX, exemple fictif)](https://fonciable.fr/modeles/bilan-promoteur-exemple-fictif.xlsx): onglets compte à rebours et bilan direct, formules simples, valeurs d'exemple fictives à remplacer
-- [Mentions légales](https://fonciable.fr/mentions-legales): éditeur, publication et hébergement
-- [Politique de confidentialité](https://fonciable.fr/confidentialite): données, cookies et droits RGPD
-- [Application](https://app.fonciable.fr): outil d'analyse de parcelle
-- [Sitemap](https://fonciable.fr/sitemap.xml)
+- [Site marketing](https://plu-ia.agentimpact.fr): présentation produit, fonctionnalités, tarifs, FAQ
+- [Bilan promoteur](https://plu-ia.agentimpact.fr/bilan-promoteur): postes du bilan promoteur, méthode du compte à rebours, modèle de bilan promoteur Excel gratuit et sans inscription (exemple fictif), ce que calcule l'outil, limites
+- [Faisabilité foncière](https://plu-ia.agentimpact.fr/faisabilite-fonciere): première étude d'une parcelle, zonage, règles applicables, enveloppe constructible théorique
+- [Prospection foncière](https://plu-ia.agentimpact.fr/prospection-fonciere): repérage de parcelles à potentiel constructible résiduel, composantes du score, faux positifs connus
+- [Analyse PLU d'une parcelle](https://plu-ia.agentimpact.fr/analyse-plu-parcelle): zonage du Géoportail de l'Urbanisme, règles de zone avec leur source, enveloppe constructible théorique, refus publiés, exemple réel à Nantes, limites
+- [Charge foncière](https://plu-ia.agentimpact.fr/charge-fonciere): définition, calcul à rebours de la charge foncière admissible, incidence foncière, exemple fictif
+- [Savoir si un terrain est constructible](https://plu-ia.agentimpact.fr/terrain-constructible): six vérifications (document d'urbanisme, zone, règlement, servitudes et risques, réseaux, certificat d'urbanisme), textes officiels, exemple réel à Nantes
+- [Division parcellaire](https://plu-ia.agentimpact.fr/division-parcellaire): lotissement, déclaration préalable ou permis d'aménager, application du PLU aux lots (art. R151-21), rôle du géomètre-expert
+- [Zonage PLU](https://plu-ia.agentimpact.fr/zonage-plu): zones U, AU, A et N selon le code de l'urbanisme, sous-secteurs propres à chaque PLU (UA, UB, AUa), trouver la zone d'une parcelle
+- [Calcul de la surface de plancher](https://plu-ia.agentimpact.fr/surface-de-plancher): définition (art. L111-14 et R111-22 du code de l'urbanisme), les huit déductions, exemple fictif, différence entre surface de plancher d'un projet et enveloppe théorique ; l'outil calcule l'enveloppe théorique, pas la surface de plancher au sens de R111-22
+- [Zone U](https://plu-ia.agentimpact.fr/zonage-plu/zone-u): zone urbaine (art. R151-18), secteurs UA et UB
+- [Zone UA](https://plu-ia.agentimpact.fr/zonage-plu/zone-ua): secteur de la zone U nommé par chaque PLU (pas une catégorie du code de l'urbanisme), souvent le centre ancien, sous-secteurs, protections patrimoniales, exemples réels relevés au Géoportail de l'Urbanisme le 30/10/2026
+- [Zone UB](https://plu-ia.agentimpact.fr/zonage-plu/zone-ub): définition d'une zone UB (secteur local de la zone U, art. R151-18), ce qu'elle recouvre dans sept PLU réels, règles à lire dans le règlement de la commune
+- [Zone UC](https://plu-ia.agentimpact.fr/zonage-plu/zone-uc): zone UC pavillonnaire, collective ou mixte selon le PLU, suffixes, densification et division (art. R151-21), exemples réels
+- [Zone AU](https://plu-ia.agentimpact.fr/zonage-plu/zone-au): zone à urbaniser ouverte ou fermée (art. R151-20), 1AU, 2AU, AUa
+- [Zone A](https://plu-ia.agentimpact.fr/zonage-plu/zone-a): zone agricole (art. R151-22 et R151-23)
+- [Zone N](https://plu-ia.agentimpact.fr/zonage-plu/zone-n): zone naturelle et forestière (art. R151-24 et R151-25)
+- [Emprise au sol et CES](https://plu-ia.agentimpact.fr/emprise-au-sol): définition (art. R*420-1 du code de l'urbanisme), éléments comptés ou exclus, coefficient d'emprise au sol du PLU (art. R151-39), conflit avec les espaces verts, exemple fictif ; l'outil lit le CES du règlement et le plafonne par la part d'espaces verts
+- [Dent creuse](https://plu-ia.agentimpact.fr/dent-creuse): définition (glossaire Géoconfluences), densification et sobriété foncière (art. L101-2-1 du code de l'urbanisme), repérage et faux positifs ; le moteur de gisement de l'outil calcule un potentiel résiduel et ne qualifie pas une parcelle de dent creuse
+- [Certificat d'urbanisme](https://plu-ia.agentimpact.fr/certificat-urbanisme): CU d'information et CU opérationnel (art. L410-1 du code de l'urbanisme), délais d'un et deux mois, validité de 18 mois, prorogation, CU tacite ; l'outil ne délivre pas de certificat d'urbanisme et ne le remplace pas
+- [Prix d'un terrain constructible](https://plu-ia.agentimpact.fr/prix-terrain-constructible): estimer le prix de marché d'un terrain à bâtir (base DVF, Patrim, notaires), facteurs de prix, prix du marché ou charge foncière admissible ; l'outil n'estime pas de prix de marché de terrain, ses comparables DVF portent sur des logements
+- [Outils d'analyse de parcelle et de PLU : comparatif](https://plu-ia.agentimpact.fr/comparatif-outils-analyse-parcelle): Géoportail de l'Urbanisme, France Cadastre, Kel Foncier, LandUp, Terranota et AgentImpact, public, fonctions, données et prix publics lus sur leur site officiel le 27/10/2026 ; page publiée par AgentImpact, éditeur de l'outil
+- [Modèle de bilan promoteur Excel (XLSX, exemple fictif)](https://plu-ia.agentimpact.fr/modeles/bilan-promoteur-exemple-fictif.xlsx): onglets compte à rebours et bilan direct, formules simples, valeurs d'exemple fictives à remplacer
+- [Mentions légales](https://plu-ia.agentimpact.fr/mentions-legales): éditeur, publication et hébergement
+- [Politique de confidentialité](https://plu-ia.agentimpact.fr/confidentialite): données, cookies et droits RGPD
+- [Sitemap](https://plu-ia.agentimpact.fr/sitemap.xml)

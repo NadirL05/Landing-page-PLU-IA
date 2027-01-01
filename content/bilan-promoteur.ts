@@ -62,7 +62,7 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
   eyebrow: "Recettes · dépenses · marge · charge foncière",
   h1: "Bilan promoteur en ligne : la méthode, les postes et un modèle Excel",
   lede:
-    "Le bilan promoteur dit si une opération immobilière tient debout : ce qu'elle rapportera, ce qu'elle coûtera, ce qu'il restera. Cette page détaille ses postes, la méthode du compte à rebours qui en tire le prix d'un terrain, propose un modèle Excel à télécharger, et explique ce que Fonciable calcule à partir des données publiques d'une parcelle.",
+    "Le bilan promoteur dit si une opération immobilière tient debout : ce qu'elle rapportera, ce qu'elle coûtera, ce qu'il restera. Cette page détaille ses postes, la méthode du compte à rebours qui en tire le prix d'un terrain, propose un modèle Excel à télécharger, et explique ce que notre outil calcule à partir des données publiques d'une parcelle.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Calculer le bilan d'une parcelle",
   ctaNote: "Échangeons sur vos hypothèses et votre opération.",
@@ -144,7 +144,7 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable calcule, et à partir de quoi",
+    title: "Ce que notre outil calcule, et à partir de quoi",
     intro:
       "L'outil relie trois choses : les données de la parcelle, le potentiel constructible déduit des règles applicables, et les hypothèses financières que vous ajustez. Le calcul lui-même se fait dans l'application, jamais sur cette page.",
     items: [
@@ -260,7 +260,7 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
     format: "Excel .xlsx, 3 onglets",
     note: "Gratuit, sans inscription, sans adresse e-mail. Formules simples (sommes, produits, divisions). Exemple fictif ; ni certificat d'urbanisme, ni avis financier.",
     appCta: {
-      text: "Envie de remplir ce bilan à partir des règles d'une vraie parcelle ? Fonciable le calcule depuis une adresse : surface de plancher potentielle déduite des règles lues, prix de sortie appuyé sur les mutations DVF voisines, hypothèses de départ que vous remplacez par les vôtres. Les résultats restent à confirmer par les professionnels de l'opération.",
+      text: "Envie de remplir ce bilan à partir des règles d'une vraie parcelle ? Notre outil le calcule depuis une adresse : surface de plancher potentielle déduite des règles lues, prix de sortie appuyé sur les mutations DVF voisines, hypothèses de départ que vous remplacez par les vôtres. Les résultats restent à confirmer par les professionnels de l'opération.",
       label: "Essayer gratuitement sur une parcelle",
     },
   },
@@ -305,8 +305,8 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
       a: "Remplacez les valeurs en bleu de l'onglet « Compte à rebours » par vos hypothèses : surface de plancher, prix de vente, coût de construction, taux d'honoraires, d'assurances, d'aléas, de commercialisation et de frais financiers, taxes, marge cible et frais d'acquisition. Les cellules en noir se recalculent. L'onglet « Bilan direct » reprend ces montants et calcule la marge pour le prix de terrain que vous saisissez. Toutes les valeurs fournies sont fictives.",
     },
     {
-      q: "Fonciable calcule-t-il un bilan à ma place ?",
-      a: "Fonciable produit un bilan à partir des données publiques de la parcelle et d'hypothèses de départ que vous ajustez ensuite. C'est une aide à la décision : les coûts, les prix de sortie, les taxes, les honoraires et les contraintes du terrain doivent être confirmés par les professionnels de l'opération avant tout engagement.",
+      q: "L'outil d'analyse parcellaire calcule-t-il un bilan à ma place ?",
+      a: "Notre outil produit un bilan à partir des données publiques de la parcelle et d'hypothèses de départ que vous ajustez ensuite. C'est une aide à la décision : les coûts, les prix de sortie, les taxes, les honoraires et les contraintes du terrain doivent être confirmés par les professionnels de l'opération avant tout engagement.",
     },
     {
       q: "Le bilan tient-il compte de la TVA ?",
@@ -316,7 +316,7 @@ export const BILAN_PROMOTEUR: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'une opération que vous connaissez",
-    body: "Apportez un terrain ou un bilan existant : nous vous montrerons comment Fonciable présente ses hypothèses et ses limites.",
+    body: "Apportez un terrain ou un bilan existant : nous vous montrerons comment notre outil présente ses hypothèses et ses limites.",
     label: "Prendre rendez-vous",
   },
 };

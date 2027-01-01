@@ -7,7 +7,7 @@ import { publicDsn, workerTunnel } from "./config/sentry-public.mjs";
 
 Sentry.init({
   dsn: publicDsn,
-  ...(process.env.NEXT_PUBLIC_FONCIABLE_WORKER === "1" ? { tunnel: workerTunnel } : {}),
+  ...(process.env.NEXT_PUBLIC_STATIC_WORKER === "1" ? { tunnel: workerTunnel } : {}),
   integrations: [Sentry.replayIntegration()],
   tracesSampleRate: 1,
   enableLogs: true,

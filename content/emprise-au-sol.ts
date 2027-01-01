@@ -46,7 +46,7 @@ export const EMPRISE_AU_SOL: MetierPageContent = {
   eyebrow: "Emprise au sol · CES · règlement de zone",
   h1: "Emprise au sol et coefficient d'emprise au sol (CES)",
   lede:
-    "L'emprise au sol est la projection verticale du volume d'une construction sur le terrain, débords et surplombs inclus. Le coefficient d'emprise au sol, quand le PLU en fixe un, limite la part de la parcelle que les constructions peuvent couvrir. Voici la définition légale, ce qui est compté, la lecture du CES, un exemple fictif et ce que Fonciable en calcule.",
+    "L'emprise au sol est la projection verticale du volume d'une construction sur le terrain, débords et surplombs inclus. Le coefficient d'emprise au sol, quand le PLU en fixe un, limite la part de la parcelle que les constructions peuvent couvrir. Voici la définition légale, ce qui est compté, la lecture du CES, un exemple fictif et ce que notre outil en calcule.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Lire l'emprise d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de l'emprise que son règlement autorise.",
@@ -141,9 +141,9 @@ export const EMPRISE_AU_SOL: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable lit et calcule",
+    title: "Ce que notre outil lit et calcule",
     intro:
-      "Fonciable lit le CES dans le règlement de zone quand il est disponible, le combine avec la part d'espaces verts et en déduit l'emprise retenue pour l'enveloppe constructible, avec la source de chaque valeur.",
+      "Notre outil lit le CES dans le règlement de zone quand il est disponible, le combine avec la part d'espaces verts et en déduit l'emprise retenue pour l'enveloppe constructible, avec la source de chaque valeur.",
     items: [
       {
         title: "CES extrait du règlement",
@@ -238,7 +238,7 @@ export const EMPRISE_AU_SOL: MetierPageContent = {
       "Retraits par rapport aux voies et aux limites, implantation entre bâtiments et règles graphiques peuvent réduire l'emprise réalisable.",
       "Les constructions déjà présentes consomment une partie de l'emprise autorisée.",
       "Le lexique du PLU peut compter dans l'emprise des éléments que la définition générale exclut, ou l'inverse.",
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation : la conformité d'un projet se confirme auprès du service urbanisme.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation : la conformité d'un projet se confirme auprès du service urbanisme.",
     ],
   },
 
@@ -260,14 +260,14 @@ export const EMPRISE_AU_SOL: MetierPageContent = {
       a: "Multipliez la surface du terrain par le CES de la zone, puis retirez l'emprise des constructions existantes. Si le règlement impose aussi une part d'espaces verts, l'emprise réalisable ne peut pas dépasser la part de terrain qu'il laisse libre.",
     },
     {
-      q: "Fonciable calcule-t-il l'emprise au sol d'une parcelle ?",
+      q: "L'outil d'analyse parcellaire calcule-t-il l'emprise au sol d'une parcelle ?",
       a: "Il calcule l'emprise maximale retenue pour l'enveloppe constructible (CES du règlement plafonné par les espaces verts, avec sa source). Il ne mesure pas l'emprise d'un projet.",
     },
   ],
 
   finalCta: {
     title: "Parlons d'une parcelle et de son règlement",
-    body: "Apportez une adresse : nous vous montrerons comment Fonciable lit le CES et les espaces verts, et ce qui reste à vérifier.",
+    body: "Apportez une adresse : nous vous montrerons comment notre outil lit le CES et les espaces verts, et ce qui reste à vérifier.",
     label: "Prendre rendez-vous",
   },
 };

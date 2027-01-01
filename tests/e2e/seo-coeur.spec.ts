@@ -14,7 +14,7 @@ test.describe("E1 — /bilan-promoteur", () => {
   test("H1, title et modèle XLSX réellement servi", async ({ page, request }) => {
     await page.goto("/bilan-promoteur");
     await expect(page.locator("h1")).toHaveText("Bilan promoteur en ligne : la méthode, les postes et un modèle Excel");
-    await expect(page).toHaveTitle("Bilan promoteur Excel gratuit à télécharger | Fonciable");
+    await expect(page).toHaveTitle("Bilan promoteur Excel gratuit à télécharger | AgentImpact");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `${BRAND_URL}/bilan-promoteur`);
     const link = page.locator('main a[href="/modeles/bilan-promoteur-exemple-fictif.xlsx"]');
     await expect(link).toHaveCount(1);
@@ -241,14 +241,14 @@ test.describe("E6 — maillage et découverte", () => {
     expect(text).toContain(`${BRAND_URL}/modeles/bilan-promoteur-exemple-fictif.xlsx`);
   });
 
-  test("agent-skills : identifiant fonciable-context, plus d'ancien nom", async ({ request }) => {
+  test("agent-skills : identifiant descriptif, plus d'ancien nom", async ({ request }) => {
     const response = await request.get("/.well-known/agent-skills/index.json");
     expect(response.status()).toBe(200);
     const body = await response.text();
     const index = JSON.parse(body) as { skills: { name: string; url: string }[] };
-    expect(index.skills.map((s) => s.name)).toEqual(["fonciable-context"]);
+    expect(index.skills.map((s) => s.name)).toEqual(["analyse-parcellaire-context"]);
     expect(index.skills[0].url).toBe(`${BRAND_URL}/llms.txt`);
-    expect(body).not.toMatch(/plu[- ]ia/i);
+    expect(body.replaceAll(BRAND_URL, "")).not.toMatch(/plu[- ]ia/i);
   });
 
   test("aucun contenu principal ne mentionne l'ancien nom ; pas de tiret cadratin sur les pages § E", async ({ page }) => {
@@ -378,7 +378,7 @@ test.describe("J4 — /certificat-urbanisme", () => {
       ],
       ["/terrain-constructible", "/division-parcellaire", "/analyse-plu-parcelle"],
     );
-    await expect(page.locator("main").getByText("Fonciable ne délivre ni certificat d'urbanisme, ni autorisation, et ses résultats ne figent aucune règle.")).toBeVisible();
+    await expect(page.locator("main").getByText("Notre outil ne délivre ni certificat d'urbanisme, ni autorisation, et ses résultats ne figent aucune règle.")).toBeVisible();
   });
 });
 
@@ -396,7 +396,7 @@ test.describe("J5 — /prix-terrain-constructible", () => {
       ],
       ["/charge-fonciere", "/bilan-promoteur", "/terrain-constructible"],
     );
-    await expect(page.locator("main").getByText(/Fonciable n'estime pas le prix de marché d'un terrain à bâtir/)).toBeVisible();
+    await expect(page.locator("main").getByText(/Notre outil n'estime pas le prix de marché d'un terrain à bâtir/)).toBeVisible();
     // Lien croisé dans le corps de /charge-fonciere, pas seulement dans « À lire aussi ».
     await page.goto("/charge-fonciere");
     expect(await page.locator('section[aria-labelledby="guide-heading"] a[href="/prix-terrain-constructible"]').count()).toBeGreaterThan(0);
@@ -411,7 +411,7 @@ test.describe("J5 — /prix-terrain-constructible", () => {
 test.describe("K1 — /comparatif-outils-analyse-parcelle", () => {
   test("H1, Article, tableau à 6 outils, liens officiels, éditeur déclaré", async ({ page }) => {
     const officialSites = [
-      "https://fonciable.fr/",
+      `${BRAND_URL}/`,
       "https://www.france-cadastre.fr/",
       "https://www.geoportail-urbanisme.gouv.fr/",
       "https://www.kelfoncier.com/",
@@ -432,8 +432,8 @@ test.describe("K1 — /comparatif-outils-analyse-parcelle", () => {
     for (const href of officialSites) {
       expect(await table.locator(`tbody th a[href="${href}"]`).count(), href).toBe(1);
     }
-    // Transparence : l'éditeur de Fonciable publie la page, et les dates de consultation sont dites.
-    await expect(page.locator("main").getByText(/publié par l'éditeur de Fonciable/).first()).toBeVisible();
+    // Transparence : l'éditeur de l'outil publie la page, et les dates de consultation sont dites.
+    await expect(page.locator("main").getByText(/publié par l'éditeur de l'outil Analyse parcellaire/).first()).toBeVisible();
     await expect(table.locator("caption")).toContainText("27 octobre 2026");
     await expect(page.locator("main").getByText("Non indiqué sur son site ; essai gratuit de 48 h proposé")).toBeVisible();
   });

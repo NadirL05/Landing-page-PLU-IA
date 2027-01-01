@@ -4,10 +4,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que Fonciable ?",
+      "name": "Qu'est-ce que l'outil « Analyse parcellaire par AgentImpact » ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fonciable croise le cadastre IGN, le Géoportail de l'Urbanisme, les transactions DVF et les risques Géorisques pour produire, à la parcelle, une enveloppe constructible maximale théorique et un bilan promoteur ajustable. Chaque résultat indique la source dont il provient."
+        "text": "L'outil croise le cadastre IGN, le Géoportail de l'Urbanisme, les transactions DVF et les risques Géorisques pour produire, à la parcelle, une enveloppe constructible maximale théorique et un bilan promoteur ajustable. Chaque résultat indique la source dont il provient."
       }
     },
     {
@@ -15,7 +15,7 @@
       "name": "Est-ce un acte d'instruction officiel ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. Fonciable ne délivre ni certificat d'urbanisme ni autorisation administrative. C'est un outil d'aide à la décision : les vérifications en mairie restent indispensables. Les servitudes d'utilité publique publiées sur le Géoportail de l'Urbanisme sont interrogées via l'API Carto, mais toutes n'y sont pas publiées : l'absence de résultat ne prouve pas l'absence de servitude."
+        "text": "Non. L'outil ne délivre ni certificat d'urbanisme ni autorisation administrative. C'est un outil d'aide à la décision : les vérifications en mairie restent indispensables. Les servitudes d'utilité publique publiées sur le Géoportail de l'Urbanisme sont interrogées via l'API Carto, mais toutes n'y sont pas publiées : l'absence de résultat ne prouve pas l'absence de servitude."
       }
     },
     {
