@@ -14,7 +14,7 @@ import type { MetierPageContent } from "@/components/metier/types";
  *  - zones A exclues des scans de prospection : src/lib/gisement-engine.ts
  *    (constructible false), cf. content/prospection-fonciere.ts.
  *
- * Réécriture du 26/10/2026 (bloc « Comment Fonciable traite » et étapes,
+ * Réécriture du 26/10/2026 (bloc « Comment l'outil traite » et étapes,
  * propres à la zone A ; vérifié sur sas-plu-3d commit 85370de) :
  *  - libellé de la contrainte « … la construction neuve y est interdite
  *    (zone agricole) » : src/lib/plu-engine.ts:2982-2990 ;
@@ -84,7 +84,7 @@ export const ZONE_A: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Comment Fonciable traite une parcelle en zone A",
+    title: "Comment notre outil traite une parcelle en zone A",
     intro: "L'outil refuse de produire un potentiel constructible là où le code ne le permet pas.",
     items: [
       { title: "Contrainte bloquante « zone agricole »", body: "L'analyse affiche une contrainte bloquante qui nomme la zone et précise que la construction neuve y est interdite, au titre de la zone agricole. L'emprise, la hauteur et la surface de plancher restent à zéro." },
@@ -115,7 +115,7 @@ export const ZONE_A: MetierPageContent = {
     items: [
       "Les possibilités liées au bâti existant (extension, annexe, changement de destination) ne sont pas évaluées par l'outil.",
       "Une révision du PLU peut reclasser un secteur ; elle n'apparaît dans les données publiques qu'après son approbation et sa publication.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -136,7 +136,7 @@ export const ZONE_A: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'un terrain à la limite d'une zone agricole",
-    body: "Apportez une adresse : nous vous montrerons comment Fonciable lit la zone et signale ce qui reste à vérifier.",
+    body: "Apportez une adresse : nous vous montrerons comment notre outil lit la zone et signale ce qui reste à vérifier.",
     label: "Prendre rendez-vous",
   },
 };

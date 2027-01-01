@@ -1,9 +1,11 @@
+import { APP_URL, BRAND_NAME, BRAND_URL } from "@/config/brand";
+
 /**
  * MCP Server Card — carte de découverte pour agents IA.
  *
- * Fonciable (cette landing) n'expose pas de serveur MCP en direct : c'est un
+ * Cette landing n'expose pas de serveur MCP en direct : c'est un
  * site marketing statique. L'outil réel (analyse de parcelle, zonage,
- * bilan promoteur) vit sur app.fonciable.fr, sans endpoint MCP
+ * bilan promoteur) vit dans l'application, sans endpoint MCP
  * live à ce jour. On documente donc honnêtement l'absence de transport
  * plutôt que d'inventer un endpoint qui n'existe pas — un agent qui lit
  * cette carte doit comprendre qu'il n'y a aujourd'hui aucune interaction
@@ -14,10 +16,10 @@ export const dynamic = "force-static";
 export async function GET() {
   const card = {
     serverInfo: {
-      name: "Fonciable",
+      name: BRAND_NAME,
       version: "0.1.0",
       description:
-        "Fonciable analyse une parcelle cadastrale française (zonage PLU, enveloppe constructible, comparables DVF, risques Géorisques, bilan promoteur) pour les professionnels de l'immobilier et de la promotion. Cette landing est un site marketing — l'outil s'utilise sur app.fonciable.fr.",
+        "Outil AgentImpact qui analyse une parcelle cadastrale française (zonage PLU, enveloppe constructible, comparables DVF, risques Géorisques, bilan promoteur) pour les professionnels de l'immobilier et de la promotion. Cette landing est un site marketing — l'outil s'utilise dans l'application.",
     },
     transport: {
       type: "none",
@@ -29,9 +31,9 @@ export async function GET() {
       prompts: false,
     },
     links: {
-      website: "https://fonciable.fr",
-      app: "https://app.fonciable.fr",
-      llmsTxt: "https://fonciable.fr/llms.txt",
+      website: BRAND_URL,
+      app: APP_URL,
+      llmsTxt: `${BRAND_URL}/llms.txt`,
     },
   };
 

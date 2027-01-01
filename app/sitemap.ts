@@ -25,7 +25,7 @@ import { COMPARATIF_OUTILS_ANALYSE_PARCELLE } from "@/content/comparatif-outils-
  *
  * Ne contiennent QUE des pages publiques réellement servies en 200 par ce
  * domaine : l'accueil, les pages métier, les guides et les pages de zone. Pas d'ancres (elles ne sont
- * pas des URLs distinctes), pas de route de app.fonciable.fr (autre
+ * pas des URLs distinctes), pas de route de l'application (autre
  * domaine applicatif, majoritairement authentifié et en noindex), pas de fichier
  * technique.
  *

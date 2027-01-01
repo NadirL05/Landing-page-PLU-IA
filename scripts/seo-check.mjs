@@ -3,7 +3,7 @@
  * Contrôle SEO du site construit (audit SEO/GEO du 26/10/2026).
  *
  * Usage : `next start` lancé, puis
- *   node scripts/seo-check.mjs [--base=http://127.0.0.1:3108] [--origin=https://fonciable.fr]
+ *   node scripts/seo-check.mjs [--base=http://127.0.0.1:3108] [--origin=https://plu-ia.agentimpact.fr]
  *
  * Lit /sitemap.xml sur --base, réécrit chaque <loc> de --origin vers --base,
  * puis échoue (code 1) si une règle est violée :
@@ -27,7 +27,7 @@ const args = Object.fromEntries(
   }),
 );
 const BASE = (args.base ?? "http://127.0.0.1:3108").replace(/\/$/, "");
-const ORIGIN = (args.origin ?? "https://fonciable.fr").replace(/\/$/, "");
+const ORIGIN = (args.origin ?? "https://plu-ia.agentimpact.fr").replace(/\/$/, "");
 const WAIT_MS = Number(args.wait ?? 60_000);
 
 const errors = [];
@@ -55,7 +55,7 @@ function attrs(tag) {
 const tags = (html, name) => [...html.matchAll(new RegExp(`<${name}\\b[^>]*>`, "gi"))].map((m) => attrs(m[0]));
 
 async function get(url) {
-  return fetch(url, { redirect: "manual", headers: { "user-agent": "fonciable-seo-check" } });
+  return fetch(url, { redirect: "manual", headers: { "user-agent": "agentimpact-seo-check" } });
 }
 
 async function waitForServer() {
@@ -130,7 +130,7 @@ async function main() {
       let target;
       if (href.startsWith("/") && !href.startsWith("//")) target = BASE + href;
       else if (href.startsWith(ORIGIN + "/") || href === ORIGIN) target = toBase(href);
-      else continue; // externe (dont app.fonciable.fr)
+      else continue; // externe (dont l'application)
       target = target.split("#")[0];
       if (!internalLinks.has(target)) internalLinks.set(target, loc);
     }

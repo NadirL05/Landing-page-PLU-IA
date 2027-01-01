@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { IconArrow, IconCheck } from "@/components/icons";
 import { TrackedCta } from "@/components/analytics/tracked-cta";
-import { APP_SIGNUP_URL, APP_URL, BRAND_NAME } from "@/config/brand";
+import { APP_SIGNUP_URL, APP_URL } from "@/config/brand";
 import { FREE_TRIAL_TAGLINE } from "@/config/plans";
 import { BOOKING_URL, DISCLAIMER_SHORT } from "@/config/site-content";
 import { relatedPages } from "@/config/solutions";
@@ -539,10 +539,10 @@ export function MetierPage({ content }: { content: MetierPageContent }) {
               <Link href="/" className="card-lift block h-full p-7">
                 <span className="text-[15px] font-semibold" style={{ color: "var(--ink)" }}>Accueil</span>
                 <p className="mt-3 text-[13.5px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
-                  Vue d&apos;ensemble de {BRAND_NAME} : fonctionnalités, sources interrogées, périmètre, limites et tarifs.
+                  Vue d&apos;ensemble de l&apos;outil : fonctionnalités, sources interrogées, périmètre, limites et tarifs.
                 </p>
                 <span className="mt-4 inline-flex items-center gap-2 text-[13px] font-medium" style={{ color: "var(--brand)" }}>
-                  Présentation complète de {BRAND_NAME}
+                  Présentation complète de l&apos;outil
                   <IconArrow />
                 </span>
               </Link>

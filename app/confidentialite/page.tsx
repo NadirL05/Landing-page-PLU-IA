@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage, LegalSection } from "@/components/LegalPage";
 import { APP_URL, BRAND_NAME, COMPANY_NAME, CONTACT_EMAIL } from "@/config/brand";
 
-const description = `Politique de confidentialité du site ${BRAND_NAME} : données traitées, cookies, mesure d’audience et droits RGPD.`;
+const description = `Politique de confidentialité du site « ${BRAND_NAME} » : données traitées, cookies, mesure d’audience et droits RGPD.`;
 
 export const metadata: Metadata = {
   title: "Politique de confidentialité",
@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     siteName: BRAND_NAME,
     url: "/confidentialite",
-    title: `Politique de confidentialité | ${BRAND_NAME}`,
+    title: `Politique de confidentialité | ${COMPANY_NAME}`,
     description,
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fonciable : analyse foncière" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: BRAND_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `Politique de confidentialité | ${BRAND_NAME}`,
+    title: `Politique de confidentialité | ${COMPANY_NAME}`,
     description,
     images: ["/opengraph-image"],
   },
@@ -29,12 +29,12 @@ export default function ConfidentialitePage() {
   return (
     <LegalPage
       title="Politique de confidentialité"
-      intro={`Cette politique décrit les traitements réalisés sur le site public ${BRAND_NAME}. L’application dispose de sa propre politique, accessible depuis app.fonciable.fr.`}
+      intro={`Cette politique décrit les traitements réalisés sur le site public « ${BRAND_NAME} ». L’application dispose de sa propre politique, accessible au paragraphe 4.`}
       updated="25 décembre 2026"
     >
       <LegalSection id="responsable" title="1. Responsable du traitement">
         <p>
-          Le responsable du traitement est Nadir Lahyani EI, exploitant {COMPANY_NAME} et le service {BRAND_NAME}. Pour toute
+          Le responsable du traitement est Nadir Lahyani EI, exploitant {COMPANY_NAME} et le service « {BRAND_NAME} ». Pour toute
           question relative aux données personnelles, écrivez à <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
         </p>
       </LegalSection>
@@ -69,14 +69,8 @@ export default function ConfidentialitePage() {
           européen selon les garanties prévues par leurs contrats et la réglementation applicable.
         </p>
         <p>
-          Le badge « Testé par La Fabrique du Net » du pied de page n’est chargé depuis www.lafabriquedunet.fr qu’après votre
-          consentement marketing. Il transmet alors votre adresse IP et le domaine du site à La Fabrique du Net, qui peut déposer
-          ses propres cookies, régis par sa propre politique de confidentialité. Sans ce consentement, seul un lien texte est
-          affiché et aucune donnée ne leur est transmise.
-        </p>
-        <p>
           Les données liées à un compte, une analyse ou un abonnement dans l’application sont décrites dans la politique de
-          confidentialité de l’application : <a href={`${APP_URL}/confidentialite`}>{APP_URL}/confidentialite</a>.
+          confidentialité de l’application : <a href={`${APP_URL}/confidentialite`}>politique de confidentialité de l’application</a>.
         </p>
       </LegalSection>
 

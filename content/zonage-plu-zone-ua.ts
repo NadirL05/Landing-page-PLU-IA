@@ -142,7 +142,7 @@ export const ZONE_UA: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable lit pour une parcelle en secteur UA",
+    title: "Ce que notre outil lit pour une parcelle en secteur UA",
     intro:
       "L'outil ne suppose rien à partir des lettres « UA » : il lit le secteur de la parcelle à la source, puis le règlement de ce document, et indique d'où vient chaque valeur.",
     items: [
@@ -174,7 +174,7 @@ export const ZONE_UA: MetierPageContent = {
     items: [
       "Code de l'urbanisme, articles R151-17, R151-18, R151-19 et R151-39, sur Légifrance (consultés le 30 octobre 2026).",
       "Géoportail de l'Urbanisme, couche des zones d'urbanisme via l'API Carto de l'IGN : libellés et descriptions des secteurs cités en exemple (relevés le 30 octobre 2026).",
-      "Pour une parcelle, Fonciable interroge en plus l'API Carto du GPU (servitudes d'utilité publique) et Géorisques (risques recensés).",
+      "Pour une parcelle, notre outil interroge en plus l'API Carto du GPU (servitudes d'utilité publique) et Géorisques (risques recensés).",
     ],
     note: "Si la commune ne publie pas son document sur le Géoportail de l'Urbanisme, le secteur n'est pas garanti : la mairie fait foi.",
   },
@@ -205,7 +205,7 @@ export const ZONE_UA: MetierPageContent = {
       "Aucune règle d'un secteur UA n'a de valeur générale : seul le règlement du document applicable à la parcelle fait foi.",
       "Une modification ou une révision en cours peut changer le secteur ou ses règles avant d'apparaître dans les données publiques.",
       "Les prescriptions patrimoniales et l'avis de l'architecte des bâtiments de France ne se déduisent pas du seul nom de secteur.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 

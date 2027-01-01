@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { LegalPage, LegalSection } from "@/components/LegalPage";
 import { APP_URL, BRAND_NAME, BRAND_URL, COMPANY_NAME, COMPANY_URL, CONTACT_EMAIL } from "@/config/brand";
 
-const description = `Informations légales relatives à l’éditeur, à la publication et à l’hébergement du site ${BRAND_NAME}.`;
+const description = `Informations légales relatives à l’éditeur, à la publication et à l’hébergement du site « ${BRAND_NAME} ».`;
 
 export const metadata: Metadata = {
   title: "Mentions légales",
@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     siteName: BRAND_NAME,
     url: "/mentions-legales",
-    title: `Mentions légales | ${BRAND_NAME}`,
+    title: `Mentions légales | ${COMPANY_NAME}`,
     description,
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fonciable : analyse foncière" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: BRAND_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `Mentions légales | ${BRAND_NAME}`,
+    title: `Mentions légales | ${COMPANY_NAME}`,
     description,
     images: ["/opengraph-image"],
   },
@@ -29,12 +29,12 @@ export default function MentionsLegalesPage() {
   return (
     <LegalPage
       title="Mentions légales"
-      intro={`Informations relatives à l’exploitant, au directeur de la publication et à l’hébergement de ${BRAND_NAME}, un service ${COMPANY_NAME}.`}
+      intro={`Informations relatives à l’exploitant, au directeur de la publication et à l’hébergement du service « ${BRAND_NAME} ».`}
       updated="12 octobre 2026"
     >
       <LegalSection id="editeur" title="1. Éditeur du site">
         <p>
-          {BRAND_NAME} est un service de <strong>{COMPANY_NAME}</strong>, édité juridiquement par <strong>Nadir Lahyani EI</strong>,
+          « {BRAND_NAME} » est un service de <strong>{COMPANY_NAME}</strong>, édité juridiquement par <strong>Nadir Lahyani EI</strong>,
           entrepreneur individuel immatriculé au Registre national des entreprises sous le numéro SIREN 942 311 333.
         </p>
         <ul>
@@ -67,22 +67,22 @@ export default function MentionsLegalesPage() {
 
       <LegalSection id="propriete" title="4. Propriété intellectuelle">
         <p>
-          Les textes, interfaces, éléments graphiques, marques et contenus propres à {BRAND_NAME} sont protégés par le droit
+          Les textes, interfaces, éléments graphiques, marques et contenus propres au service sont protégés par le droit
           de la propriété intellectuelle. Les données publiques réutilisées restent soumises à leurs licences respectives,
-          précisées dans l’application sur <a href={`${APP_URL}/sources`}>{APP_URL}/sources</a>.
+          précisées dans l’application sur <a href={`${APP_URL}/sources`}>la page des sources</a>.
         </p>
       </LegalSection>
 
       <LegalSection id="responsabilite" title="5. Données publiques et responsabilité">
         <p>
-          {BRAND_NAME} exploite notamment des données cadastrales, des documents d’urbanisme, des transactions immobilières
+          Le service exploite notamment des données cadastrales, des documents d’urbanisme, des transactions immobilières
           et des données de risques. Les résultats sont des estimations d’aide à la décision : ils ne constituent ni un
           certificat d’urbanisme, ni une autorisation, ni un conseil juridique ou financier. Les vérifications auprès des
           services et professionnels compétents restent indispensables.
         </p>
         <p>
           Les conditions contractuelles de l’application sont disponibles sur{" "}
-          <a href={`${APP_URL}/cgv`}>{APP_URL}/cgv</a>.
+          <a href={`${APP_URL}/cgv`}>conditions générales de l’application</a>.
         </p>
       </LegalSection>
 

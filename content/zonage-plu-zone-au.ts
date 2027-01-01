@@ -35,7 +35,7 @@ export const ZONE_AU: MetierPageContent = {
   eyebrow: "Zonage PLU · zone à urbaniser · 1AU · 2AU · AUa",
   h1: "Zone AU du PLU : zone à urbaniser, ouverte ou fermée",
   lede:
-    "La zone AU accueille l'urbanisation future de la commune. Le code de l'urbanisme distingue deux situations : la zone ouverte, où l'on peut construire selon des conditions d'aménagement, et la zone fermée, qui attend une évolution du PLU. Voici la définition exacte, la lecture des appellations 1AU, 2AU ou AUa, et ce que Fonciable signale.",
+    "La zone AU accueille l'urbanisation future de la commune. Le code de l'urbanisme distingue deux situations : la zone ouverte, où l'on peut construire selon des conditions d'aménagement, et la zone fermée, qui attend une évolution du PLU. Voici la définition exacte, la lecture des appellations 1AU, 2AU ou AUa, et ce que notre outil signale.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'un terrain en zone à urbaniser.",
@@ -87,7 +87,7 @@ export const ZONE_AU: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable signale pour une zone AU",
+    title: "Ce que notre outil signale pour une zone AU",
     intro: "L'outil distingue les zones à urbaniser ouvertes et fermées, et ne les confond jamais avec les zones agricoles.",
     items: [
       { title: "Zone AU fermée détectée", body: "Une zone AU fermée (type normalisé AUs, ou libellé 2AU) reçoit une contrainte bloquante : ouverture à l'urbanisation conditionnée à une modification du PLU. Aucune surface constructible n'y est calculée." },
@@ -121,7 +121,7 @@ export const ZONE_AU: MetierPageContent = {
     items: [
       "Une modification ou une révision en cours peut ouvrir ou fermer une zone avant d'apparaître dans les données publiques.",
       "Les conditions d'aménagement d'une zone ouverte (OAP, opération d'ensemble) ne sont pas évaluées automatiquement : elles se lisent dans le dossier du PLU.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -146,7 +146,7 @@ export const ZONE_AU: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'un terrain en zone à urbaniser",
-    body: "Apportez une adresse : nous vous montrerons comment Fonciable lit son secteur et signale une zone fermée.",
+    body: "Apportez une adresse : nous vous montrerons comment notre outil lit son secteur et signale une zone fermée.",
     label: "Prendre rendez-vous",
   },
 };

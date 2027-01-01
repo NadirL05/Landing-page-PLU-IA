@@ -45,7 +45,7 @@ export const CHARGE_FONCIERE: MetierPageContent = {
   navLabel: "Charge foncière",
   related: ["/bilan-promoteur", "/faisabilite-fonciere", "/analyse-plu-parcelle", "/terrain-constructible", "/prospection-fonciere", "/surface-de-plancher", "/prix-terrain-constructible"],
 
-  metaTitle: "Charge foncière : définition, calcul et exemple",
+  metaTitle: "Charge foncière : définition, calcul, exemple",
   metaDescription:
     "Le coût total du terrain d’une opération : formule du compte à rebours, exemple fictif chiffré, incidence au m² et modèle à télécharger.",
   dateModified: "2026-11-03",
@@ -53,7 +53,7 @@ export const CHARGE_FONCIERE: MetierPageContent = {
   eyebrow: "Foncier · compte à rebours · incidence foncière",
   h1: "Charge foncière : définition et calcul à rebours",
   lede:
-    "La charge foncière est le coût total du terrain pour une opération immobilière : le prix payé au vendeur, les frais d'acquisition et, le cas échéant, les dépenses pour libérer le terrain. Un promoteur la calcule à rebours : prix de vente − coûts hors foncier − marge = charge foncière admissible. Cette page détaille la formule, un exemple chiffré fictif complet, l'incidence foncière au m² de surface de plancher, les erreurs à éviter et ce que Fonciable en chiffre à partir des données publiques d'une parcelle.",
+    "La charge foncière est le coût total du terrain pour une opération immobilière : le prix payé au vendeur, les frais d'acquisition et, le cas échéant, les dépenses pour libérer le terrain. Un promoteur la calcule à rebours : prix de vente − coûts hors foncier − marge = charge foncière admissible. Cette page détaille la formule, un exemple chiffré fictif complet, l'incidence foncière au m² de surface de plancher, les erreurs à éviter et ce que notre outil en chiffre à partir des données publiques d'une parcelle.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Calculer une charge foncière",
   ctaNote: "Parlons d'un terrain et du prix que votre opération peut supporter.",
@@ -181,7 +181,7 @@ export const CHARGE_FONCIERE: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable chiffre pour la charge foncière",
+    title: "Ce que notre outil chiffre pour la charge foncière",
     intro:
       "Le calcul se fait dans l'application, à partir de la parcelle choisie et de vos hypothèses. Chaque valeur indique son origine ; rien n'est calculé sur cette page publique.",
     items: [
@@ -302,7 +302,7 @@ export const CHARGE_FONCIERE: MetierPageContent = {
       "Les coûts de travaux réels dépendent du sol, du programme et des entreprises consultées : seuls des devis les engagent.",
       "Les frais d'acquisition, la fiscalité de l'opération et le régime de TVA du terrain sont à confirmer avec votre notaire et votre conseil.",
       "Une évaluation de terrain opposable (expertise, succession, contentieux) relève d'un expert en évaluation immobilière, pas d'un outil d'aide à la décision.",
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation : c'est une estimation à confronter aux services compétents.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation : c'est une estimation à confronter aux services compétents.",
     ],
   },
 
@@ -332,14 +332,14 @@ export const CHARGE_FONCIERE: MetierPageContent = {
       a: "Parce qu'elle est un solde : toute variation du chiffre d'affaires ou des coûts s'y reporte entièrement. Une surface de plancher surestimée, un prix de sortie optimiste ou un coût de travaux sous-évalué gonflent mécaniquement le prix que l'on croit pouvoir payer.",
     },
     {
-      q: "Fonciable calcule-t-il la charge foncière d'un terrain ?",
+      q: "L'outil d'analyse parcellaire calcule-t-il la charge foncière d'un terrain ?",
       a: "Oui, à titre indicatif. En mode compte à rebours, l'application calcule le prix maximal du terrain compatible avec votre marge cible, à partir de la surface de plancher potentielle déduite des règles lues, d'un prix de sortie appuyé sur les mutations DVF et de vos hypothèses de coûts. Si les règles de la parcelle ne sont pas vérifiées, aucun montant n'est affiché.",
     },
   ],
 
   finalCta: {
     title: "Parlons d'un terrain dont le prix vous interroge",
-    body: "Apportez une parcelle et le prix demandé : nous vous montrerons comment Fonciable calcule la charge foncière admissible et signale ce qui reste à vérifier.",
+    body: "Apportez une parcelle et le prix demandé : nous vous montrerons comment notre outil calcule la charge foncière admissible et signale ce qui reste à vérifier.",
     label: "Prendre rendez-vous",
   },
 };

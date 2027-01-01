@@ -146,9 +146,9 @@ export const SURFACE_DE_PLANCHER: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable calcule, et ce qu'il ne calcule pas",
+    title: "Ce que notre outil calcule, et ce qu'il ne calcule pas",
     intro:
-      "Fonciable calcule une enveloppe théorique à partir des règles lues. Il n'applique aucune des déductions de l'article R111-22 : la surface de plancher d'un projet se mesure sur plans.",
+      "Notre outil calcule une enveloppe théorique à partir des règles lues. Il n'applique aucune des déductions de l'article R111-22 : la surface de plancher d'un projet se mesure sur plans.",
     items: [
       {
         title: "Surface de plancher maximale théorique",
@@ -240,7 +240,7 @@ export const SURFACE_DE_PLANCHER: MetierPageContent = {
       "L'enveloppe ne tient pas compte des retraits, prospects, gabarits, règles graphiques ou servitudes qui peuvent réduire la surface réalisable.",
       "La hauteur d'étage de 3 m est une hypothèse par défaut : un rez-de-chaussée commercial ou des niveaux plus bas changent le nombre de niveaux.",
       "Un règlement incomplet donne une enveloppe incertaine : l'avertissement le signale, la lecture du règlement en vigueur reste nécessaire.",
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation : la conformité d'un projet se confirme auprès du service urbanisme de la commune.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation : la conformité d'un projet se confirme auprès du service urbanisme de la commune.",
     ],
   },
 
@@ -258,14 +258,14 @@ export const SURFACE_DE_PLANCHER: MetierPageContent = {
       a: "La surface de plancher additionne les surfaces de tous les niveaux, mesurées à l'intérieur. L'emprise au sol est la projection verticale du volume de la construction sur le terrain, débords et surplombs inclus, sans notion de niveaux.",
     },
     {
-      q: "Fonciable calcule-t-il la surface de plancher d'un projet ?",
+      q: "L'outil d'analyse parcellaire calcule-t-il la surface de plancher d'un projet ?",
       a: "Non. Il calcule une surface de plancher maximale théorique à partir de l'emprise au sol, de la hauteur et des espaces verts du règlement de zone, sans les déductions de l'article R111-22.",
     },
   ],
 
   finalCta: {
     title: "Parlons d'une parcelle et de ce qu'elle permet",
-    body: "Apportez une adresse : nous vous montrerons l'enveloppe constructible que Fonciable calcule, la source de chaque règle et ce qui reste à vérifier.",
+    body: "Apportez une adresse : nous vous montrerons l'enveloppe constructible que notre outil calcule, la source de chaque règle et ce qui reste à vérifier.",
     label: "Prendre rendez-vous",
   },
 };

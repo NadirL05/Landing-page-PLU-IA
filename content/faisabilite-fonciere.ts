@@ -40,7 +40,7 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
   eyebrow: "Cadastre · zonage · enveloppe constructible",
   h1: "Étude de faisabilité foncière : cette parcelle mérite-t-elle d'aller plus loin ?",
   lede:
-    "L'étude de faisabilité foncière répond à une seule question, le plus tôt possible : ce terrain peut-il porter une opération ? Cette page explique quelles informations réunir, comment les lire, et ce que Fonciable rassemble automatiquement à partir des données publiques.",
+    "L'étude de faisabilité foncière répond à une seule question, le plus tôt possible : ce terrain peut-il porter une opération ? Cette page explique quelles informations réunir, comment les lire, et ce que notre outil rassemble automatiquement à partir des données publiques.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Tester la faisabilité d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de vos questions de faisabilité.",
@@ -70,7 +70,7 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
   capabilities: {
     title: "Ce que l'outil rassemble pour une première étude de constructibilité",
     intro:
-      "Fonciable reconstitue en une fois le dossier d'entrée d'une étude de faisabilité. Chaque élément indique sa source et son niveau de certitude ; rien n'est calculé sur cette page publique.",
+      "Notre outil reconstitue en une fois le dossier d'entrée d'une étude de faisabilité. Chaque élément indique sa source et son niveau de certitude ; rien n'est calculé sur cette page publique.",
     items: [
       {
         title: "Identification de la parcelle",
@@ -178,7 +178,7 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
       "L'absence de servitude ou de risque dans les bases consultées ne prouve pas leur absence sur le terrain : la vérification en mairie est indispensable.",
       "L'enveloppe constructible affichée est un maximum théorique : prospects, gabarit, règles d'aspect, avis d'un architecte des Bâtiments de France ou prescriptions particulières la réduisent fréquemment.",
       "La surface et le contour cadastraux ne remplacent pas un bornage : seul un géomètre-expert établit les limites de propriété.",
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation, ni aucun acte opposable : c'est une aide à la décision, à confronter aux services compétents.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation, ni aucun acte opposable : c'est une aide à la décision, à confronter aux services compétents.",
     ],
   },
 
@@ -193,15 +193,15 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
     },
     {
       q: "Comment savoir si un terrain est constructible ?",
-      a: "Tout part de la zone du document d'urbanisme qui couvre la parcelle. Fonciable lit cette zone dans le Géoportail de l'Urbanisme et la rattache au document en vigueur. Les zones agricoles (A) et naturelles (N) sont identifiées comme inconstructibles et aucun bilan n'est produit pour elles ; les zones à urbaniser (AU) ne sont pas confondues avec les zones agricoles. Si la commune relève du règlement national d'urbanisme ou si aucun zonage n'est rattaché, aucune règle de zone n'en est déduite. Seule la mairie, par un certificat d'urbanisme, confirme la constructibilité.",
+      a: "Tout part de la zone du document d'urbanisme qui couvre la parcelle. Notre outil lit cette zone dans le Géoportail de l'Urbanisme et la rattache au document en vigueur. Les zones agricoles (A) et naturelles (N) sont identifiées comme inconstructibles et aucun bilan n'est produit pour elles ; les zones à urbaniser (AU) ne sont pas confondues avec les zones agricoles. Si la commune relève du règlement national d'urbanisme ou si aucun zonage n'est rattaché, aucune règle de zone n'en est déduite. Seule la mairie, par un certificat d'urbanisme, confirme la constructibilité.",
     },
     {
       q: "Comment connaître le zonage d'une parcelle ?",
-      a: "Il se lit dans le document d'urbanisme de la commune (PLU ou PLUi). Lorsque ce document est publié sur le Géoportail de l'Urbanisme, Fonciable retrouve la zone à partir de la position de la parcelle, sans saisie. Sinon, c'est le service urbanisme de la mairie qui la communique ; il reste la référence dans tous les cas.",
+      a: "Il se lit dans le document d'urbanisme de la commune (PLU ou PLUi). Lorsque ce document est publié sur le Géoportail de l'Urbanisme, notre outil retrouve la zone à partir de la position de la parcelle, sans saisie. Sinon, c'est le service urbanisme de la mairie qui la communique ; il reste la référence dans tous les cas.",
     },
     {
       q: "Comment est estimée la surface constructible d'une parcelle ?",
-      a: "Fonciable part de la surface cadastrale de la parcelle et de l'emprise au sol maximale autorisée par la zone, ce qui donne l'emprise bâtissable. Le nombre de niveaux est déduit de la hauteur maximale. La surface de plancher potentielle est l'emprise multipliée par ce nombre de niveaux. Ce calcul n'est fait qu'en zone constructible et seulement lorsque l'application des règles à toute la parcelle est vérifiée ; sinon, l'outil le signale au lieu d'afficher un chiffre.",
+      a: "Notre outil part de la surface cadastrale de la parcelle et de l'emprise au sol maximale autorisée par la zone, ce qui donne l'emprise bâtissable. Le nombre de niveaux est déduit de la hauteur maximale. La surface de plancher potentielle est l'emprise multipliée par ce nombre de niveaux. Ce calcul n'est fait qu'en zone constructible et seulement lorsque l'application des règles à toute la parcelle est vérifiée ; sinon, l'outil le signale au lieu d'afficher un chiffre.",
     },
     {
       q: "L'enveloppe constructible affichée est-elle constructible en pratique ?",
@@ -215,7 +215,7 @@ export const FAISABILITE_FONCIERE: MetierPageContent = {
 
   finalCta: {
     title: "Échangeons sur une parcelle avant votre prochaine visite",
-    body: "Apportez un terrain dont vous connaissez déjà le dossier : nous vous montrerons comment Fonciable aide à préparer sa qualification.",
+    body: "Apportez un terrain dont vous connaissez déjà le dossier : nous vous montrerons comment notre outil aide à préparer sa qualification.",
     label: "Prendre rendez-vous",
   },
 };

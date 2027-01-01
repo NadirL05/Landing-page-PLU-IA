@@ -34,7 +34,7 @@ export const ZONAGE_PLU: MetierPageContent = {
   navLabel: "Zonage PLU",
   related: ["/zonage-plu/zone-u", "/zonage-plu/zone-ua", "/zonage-plu/zone-ub", "/zonage-plu/zone-uc", "/zonage-plu/zone-au", "/zonage-plu/zone-a", "/zonage-plu/zone-n", "/terrain-constructible", "/analyse-plu-parcelle", "/emprise-au-sol", "/dent-creuse", "/comparatif-outils-analyse-parcelle"],
 
-  metaTitle: "Zonage PLU : zones U, AU, A, N et sous-secteurs",
+  metaTitle: "Zonage PLU : zones U, AU, A, N et secteurs",
   metaDescription:
     "Zonage PLU : zones U, AU, A et N selon le code de l'urbanisme, pourquoi UA, UB ou AUa varient d'un PLU à l'autre, comment trouver la zone d'une parcelle.",
   dateModified: "2026-10-30",
@@ -42,7 +42,7 @@ export const ZONAGE_PLU: MetierPageContent = {
   eyebrow: "Zones U · AU · A · N · sous-secteurs",
   h1: "Zonage PLU : les zones U, AU, A et N expliquées",
   lede:
-    "Le zonage du plan local d'urbanisme découpe la commune en zones, chacune avec ses règles. Le code de l'urbanisme fixe quatre familles de zones ; chaque commune les subdivise ensuite à sa façon. Cette page explique ce que dit le code, comment lire le nom d'une zone, comment trouver celle d'une parcelle, et ce que Fonciable en lit automatiquement.",
+    "Le zonage du plan local d'urbanisme découpe la commune en zones, chacune avec ses règles. Le code de l'urbanisme fixe quatre familles de zones ; chaque commune les subdivise ensuite à sa façon. Cette page explique ce que dit le code, comment lire le nom d'une zone, comment trouver celle d'une parcelle, et ce que notre outil en lit automatiquement.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Trouver la zone d'une parcelle",
   ctaNote: "Parlons d'une parcelle et de sa zone.",
@@ -125,7 +125,7 @@ export const ZONAGE_PLU: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable lit dans le zonage d'une parcelle",
+    title: "Ce que notre outil lit dans le zonage d'une parcelle",
     intro: "Le zonage est lu à la source, et l'outil dit ce qu'il a trouvé, d'où cela vient, et ce qu'il n'a pas pu établir.",
     items: [
       {
@@ -197,7 +197,7 @@ export const ZONAGE_PLU: MetierPageContent = {
       "Une zone constructible n'emporte pas un droit à construire : règlement, servitudes, risques et réseaux peuvent limiter ou empêcher un projet.",
       "Une modification ou une révision en cours peut changer le zonage avant d'apparaître dans les données publiques.",
       "Les règles d'un sous-secteur (UA, UB, AUa…) n'existent que dans le règlement de la commune : aucune valeur générale ne peut s'y substituer.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -216,17 +216,17 @@ export const ZONAGE_PLU: MetierPageContent = {
     },
     {
       q: "Comment connaître la zone PLU d'une parcelle ?",
-      a: "Sur le Géoportail de l'Urbanisme, quand la commune y publie son document, ou en mairie. Fonciable lit automatiquement la zone à partir de la position de la parcelle et la rattache au document en vigueur, en signalant les cas où elle ne peut pas l'établir.",
+      a: "Sur le Géoportail de l'Urbanisme, quand la commune y publie son document, ou en mairie. Notre outil lit automatiquement la zone à partir de la position de la parcelle et la rattache au document en vigueur, en signalant les cas où elle ne peut pas l'établir.",
     },
     {
       q: "Une parcelle peut-elle être dans deux zones ?",
-      a: "Oui. Une limite de zone peut traverser une parcelle ; chaque partie suit alors les règles de sa zone. Fonciable relève tous les secteurs qui touchent la parcelle plutôt que d'en retenir un seul sans le dire.",
+      a: "Oui. Une limite de zone peut traverser une parcelle ; chaque partie suit alors les règles de sa zone. Notre outil relève tous les secteurs qui touchent la parcelle plutôt que d'en retenir un seul sans le dire.",
     },
   ],
 
   finalCta: {
     title: "Parlons du zonage d'une parcelle que vous étudiez",
-    body: "Apportez une adresse : nous vous montrerons comment Fonciable lit sa zone, son document et son règlement.",
+    body: "Apportez une adresse : nous vous montrerons comment notre outil lit sa zone, son document et son règlement.",
     label: "Prendre rendez-vous",
   },
 };

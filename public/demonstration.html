@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>De la parcelle au dossier, avec Fonciable · Fonciable</title>
-<meta name="description" content="Découvrez Fonciable à partir de captures réelles : synthèse du terrain, documents d’urbanisme, scénario hypothétique et dossier exporté.">
-<link rel="canonical" href="https://fonciable.fr/demonstration.html">
-<link rel="icon" type="image/png" href="/demonstration/icone.png">
+<title>Démonstration en cours de mise à jour | AgentImpact</title>
+<meta name="description" content="La démonstration vidéo de l’outil d’analyse parcellaire AgentImpact est en cours de mise à jour.">
+<link rel="canonical" href="https://plu-ia.agentimpact.fr/demonstration.html">
+<link rel="icon" type="image/svg+xml" href="/brand/parcelle.svg">
 <style>
 @font-face{font-family:"Syne";font-weight:400 800;font-display:swap;src:url(/demonstration/fonts/syne.woff2) format("woff2")}
 @font-face{font-family:"Outfit";font-weight:400;font-display:swap;src:url(/demonstration/fonts/outfit.ttf) format("truetype")}
@@ -24,10 +24,6 @@ body{min-height:100vh;background:radial-gradient(60% 50% at 15% 0%,#FFFFFF,trans
 .marque span{color:var(--doux)}
 h1{font-family:"Syne",sans-serif;font-weight:700;color:var(--marine);font-size:clamp(1.75rem,4.6vw,3.1rem);line-height:1.08;letter-spacing:-.015em;max-width:22ch;border-left:4px solid var(--violet);padding-left:clamp(.75rem,2vw,1.1rem)}
 .chapo{margin:1rem 0 clamp(1.5rem,4vw,2.25rem);max-width:46rem;font-size:clamp(1.05rem,2.2vw,1.2rem)}
-.lecteur{position:relative;aspect-ratio:16/9;width:100%;border-radius:clamp(.6rem,1.5vw,1rem);overflow:hidden;background:var(--marine);border:1px solid var(--trait);box-shadow:0 24px 60px rgba(19,33,61,.14),0 4px 14px rgba(19,33,61,.06)}
-.lecteur video{display:block;width:100%;height:100%;object-fit:contain;background:var(--marine)}
-.legende{margin-top:.7rem;font-size:.9rem;color:var(--doux)}
-.legende i{display:inline-block;width:.5rem;height:.5rem;border-radius:50%;background:var(--terre);margin-right:.45rem;vertical-align:.08em}
 .grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:clamp(1.5rem,4vw,2.5rem) 0 0}
 .grille h2{font-family:"Syne",sans-serif;font-weight:700;font-size:1.1rem;color:var(--marine);margin-bottom:.35rem}
 .grille div{background:#FFFFFF;border:1px solid var(--trait);border-radius:.8rem;padding:1.1rem 1.2rem}
@@ -44,25 +40,17 @@ h1{font-family:"Syne",sans-serif;font-weight:700;color:var(--marine);font-size:c
 </head>
 <body>
 <main class="page">
-  <div class="marque"><img src="/demonstration/icone.png" alt="" width="36" height="36"><b>Fonciable</b><span>· AgentImpact</span></div>
+  <div class="marque"><img src="/brand/parcelle.svg" alt="" width="36" height="36"><b>Analyse parcellaire</b><span>par AgentImpact</span></div>
 
-  <h1>De la parcelle au dossier, avec Fonciable</h1>
-  <p class="chapo">Une démonstration à partir de captures réelles : réunir les informations du terrain, retrouver les documents et préparer un dossier à partager. Captures du 18 octobre 2026 ; la vidéo dure environ 42 secondes, avec musique et sans voix off.</p>
+  <h1>La démonstration vidéo est en cours de mise à jour</h1>
+  <p class="chapo">Une nouvelle version sera publiée ici. En attendant, la page d’accueil présente l’outil, ses sources et ses limites.</p>
 
-  <div class="lecteur">
-    <video controls playsinline preload="metadata" poster="/demonstration/vignette.jpg" src="/demonstration/video.mp4" width="1920" height="1080">
-      <track kind="captions" src="/demonstration/captions.vtt" srclang="fr" label="Français" default>
-      Votre navigateur ne lit pas cette vidéo. <a href="/demonstration/video.mp4">Télécharger la démonstration</a>.
-    </video>
-  </div>
-  <p class="legende"><i></i>Démonstration Fonciable · captures du 18 octobre 2026 · étude indicative · sous-titres disponibles</p>
-
-  <section class="appel" aria-label="Contact">
+  <section class="appel" aria-label="Présentation">
     <p>Vous avez une parcelle à étudier ?</p>
-    <a class="bouton" href="https://app.fonciable.fr/dashboard">Analyser avec Fonciable</a>
+    <a class="bouton" href="/">Voir la présentation de l’outil</a>
   </section>
 
-  <section class="grille" aria-label="Ce que montre la démonstration">
+  <section class="grille" aria-label="Ce que permet l’outil">
     <div><h2>Une lecture commune du terrain</h2><p>Consultez la synthèse des informations disponibles et les points à compléter avant d’avancer.</p></div>
     <div><h2>Les documents à retrouver</h2><p>Accédez aux références des documents d’urbanisme et vérifiez leur applicabilité à votre étude.</p></div>
     <div><h2>Un scénario à explorer</h2><p>Modifiez une hypothèse et comparez les résultats, avec les limites du calcul visibles.</p></div>

@@ -155,9 +155,9 @@ export const PRIX_TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que Fonciable utilise réellement",
+    title: "Ce que notre outil utilise réellement",
     intro:
-      "Fonciable n'estime pas le prix de marché d'un terrain à bâtir. Il utilise DVF pour le prix de vente des logements, c'est-à-dire la recette d'une opération, et calcule le prix qu'une opération peut payer pour le terrain.",
+      "Notre outil n'estime pas le prix de marché d'un terrain à bâtir. Il utilise DVF pour le prix de vente des logements, c'est-à-dire la recette d'une opération, et calcule le prix qu'une opération peut payer pour le terrain.",
     items: [
       {
         title: "Comparables de logements, pas de terrains",
@@ -214,7 +214,7 @@ export const PRIX_TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
   },
 
   sources: {
-    title: "Les sources utilisées par Fonciable",
+    title: "Les sources utilisées par notre outil",
     intro: "Les données publiques réellement interrogées par le produit pour le volet prix.",
     items: [
       "DVF (DGFiP), via l'API d'Etalab ou un miroir : ventes de maisons et d'appartements autour de la parcelle, prix de sortie au m² bâti.",
@@ -230,11 +230,11 @@ export const PRIX_TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
     title: "Ce qu'une estimation ne garantit pas",
     intro: "Une estimation de prix reste une aide à la négociation, pas une valeur opposable.",
     items: [
-      "Fonciable ne donne pas de prix de marché pour un terrain à bâtir ; le prix qu'il calcule est le prix qu'une opération peut payer, selon vos hypothèses.",
+      "Notre outil ne donne pas de prix de marché pour un terrain à bâtir ; le prix qu'il calcule est le prix qu'une opération peut payer, selon vos hypothèses.",
       "Les ventes DVF décrivent des transactions passées, sans les conditions de la vente ni l'état du bien.",
       "Le Haut-Rhin, le Bas-Rhin, la Moselle et Mayotte ne sont pas couverts par DVF.",
       "Une évaluation opposable (succession, expropriation, contentieux) relève d'un expert en évaluation immobilière ou d'un notaire.",
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation : la constructibilité qui fonde le prix se confirme en mairie.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation : la constructibilité qui fonde le prix se confirme en mairie.",
     ],
   },
 
@@ -252,14 +252,14 @@ export const PRIX_TERRAIN_CONSTRUCTIBLE: MetierPageContent = {
       a: "Pas forcément. Le prix du marché se déduit des ventes comparables. La charge foncière admissible se calcule à rebours, à partir de ce qu'une opération rapportera, moins ses coûts et sa marge : c'est le montant maximal que l'opération peut consacrer au terrain, frais d'acquisition compris. La différence entre charge foncière et prix du terrain est détaillée sur la page Charge foncière.",
     },
     {
-      q: "Fonciable estime-t-il le prix d'un terrain ?",
-      a: "Pas le prix de marché. Fonciable utilise les ventes DVF de logements pour estimer le prix de sortie d'une opération, puis calcule en mode compte à rebours le prix maximal du terrain compatible avec votre marge cible.",
+      q: "L'outil d'analyse parcellaire estime-t-il le prix d'un terrain ?",
+      a: "Pas le prix de marché. Notre outil utilise les ventes DVF de logements pour estimer le prix de sortie d'une opération, puis calcule en mode compte à rebours le prix maximal du terrain compatible avec votre marge cible.",
     },
   ],
 
   finalCta: {
     title: "Parlons d'un terrain et de son prix",
-    body: "Apportez une parcelle et le prix demandé : nous vous montrerons ce que Fonciable calcule côté opération, et ce qui reste à vérifier côté marché.",
+    body: "Apportez une parcelle et le prix demandé : nous vous montrerons ce que notre outil calcule côté opération, et ce qui reste à vérifier côté marché.",
     label: "Prendre rendez-vous",
   },
 };

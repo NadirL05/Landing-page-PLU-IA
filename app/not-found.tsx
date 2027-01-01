@@ -26,7 +26,7 @@ export default function NotFound() {
             Cette parcelle du site n’existe pas.
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--ink-soft)" }}>
-            L’adresse a peut-être changé. Revenez à la présentation de Fonciable ou ouvrez directement l’application.
+            L’adresse a peut-être changé. Revenez à la présentation du service ou ouvrez directement l’application.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <Link href="/" className="btn-ghost inline-flex h-12 items-center px-6 text-sm font-medium">Retour à l’accueil</Link>

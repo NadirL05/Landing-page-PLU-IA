@@ -2,7 +2,7 @@ export const dynamic = "force-static";
 
 import { ImageResponse } from "next/og";
 
-export const alt = "Fonciable : analyse foncière, urbanisme et bilan promoteur";
+export const alt = "Analyse parcellaire par AgentImpact : urbanisme et bilan promoteur";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -34,7 +34,7 @@ export default function OpengraphImage() {
             textTransform: "uppercase",
           }}
         >
-          Fonciable
+          Analyse parcellaire par AgentImpact
         </div>
         <div
           style={{

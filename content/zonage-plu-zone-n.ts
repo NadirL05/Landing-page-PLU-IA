@@ -15,7 +15,7 @@ import type { MetierPageContent } from "@/components/metier/types";
  *  - risques Géorisques : src/lib/plu-engine.ts:739 ; PPRI bloquant en zone
  *    rouge : src/config/plu-definitions.ts:73-80, src/lib/plu-engine.ts:2738-2745.
  *
- * Réécriture du 26/10/2026 (bloc « Comment Fonciable traite » et étapes,
+ * Réécriture du 26/10/2026 (bloc « Comment l'outil traite » et étapes,
  * propres à la zone N ; vérifié sur sas-plu-3d commit 85370de) :
  *  - libellé de la contrainte « … la construction neuve y est interdite
  *    (zone naturelle) » : src/lib/plu-engine.ts:2982-2990 ;
@@ -94,7 +94,7 @@ export const ZONE_N: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Comment Fonciable traite une parcelle en zone N",
+    title: "Comment notre outil traite une parcelle en zone N",
     intro: "L'outil n'affiche pas de potentiel là où la zone l'exclut.",
     items: [
       { title: "Contrainte bloquante « zone naturelle »", body: "L'analyse affiche une contrainte bloquante qui nomme la zone et précise que la construction neuve y est interdite, au titre de la zone naturelle. Aucune surface constructible n'est calculée." },
@@ -129,7 +129,7 @@ export const ZONE_N: MetierPageContent = {
     items: [
       "Les possibilités liées au bâti existant ne sont pas évaluées par l'outil.",
       "L'absence de risque dans les bases consultées ne prouve pas son absence sur le terrain.",
-      "Fonciable fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
+      "Notre outil fournit une estimation d'aide à la décision : ce n'est ni un certificat d'urbanisme, ni une autorisation.",
     ],
   },
 
@@ -150,7 +150,7 @@ export const ZONE_N: MetierPageContent = {
 
   finalCta: {
     title: "Parlons d'un terrain à la limite d'une zone naturelle",
-    body: "Apportez une adresse : nous vous montrerons comment Fonciable lit la zone, les risques et ce qui reste à vérifier.",
+    body: "Apportez une adresse : nous vous montrerons comment notre outil lit la zone, les risques et ce qui reste à vérifier.",
     label: "Prendre rendez-vous",
   },
 };

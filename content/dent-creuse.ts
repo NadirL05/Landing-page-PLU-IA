@@ -42,7 +42,7 @@ export const DENT_CREUSE: MetierPageContent = {
   navLabel: "Dent creuse",
   related: ["/prospection-fonciere", "/division-parcellaire", "/zonage-plu", "/analyse-plu-parcelle", "/surface-de-plancher"],
 
-  metaTitle: "Dent creuse en urbanisme : définition, repérage",
+  metaTitle: "Dent creuse (urbanisme) : définition, repérage",
   metaDescription:
     "Qu’est-ce qu’une dent creuse ? Définition, lien avec la densification, comment repérer ces terrains et les pièges à éviter.",
   dateModified: "2026-10-26",
@@ -51,7 +51,7 @@ export const DENT_CREUSE: MetierPageContent = {
   eyebrow: "Dent creuse · densification · gisement foncier",
   h1: "Dent creuse : définition, densification et repérage",
   lede:
-    "Une dent creuse est un terrain non bâti, ou peu bâti, situé au milieu de constructions existantes. Ce n'est pas une catégorie juridique du code de l'urbanisme mais une expression d'usage, très employée depuis que la sobriété foncière pousse à construire dans l'enveloppe urbaine plutôt qu'en extension. Cette page explique la notion, son lien avec la densification, la façon de repérer ces terrains et ce que fait le moteur de gisement de Fonciable.",
+    "Une dent creuse est un terrain non bâti, ou peu bâti, situé au milieu de constructions existantes. Ce n'est pas une catégorie juridique du code de l'urbanisme mais une expression d'usage, très employée depuis que la sobriété foncière pousse à construire dans l'enveloppe urbaine plutôt qu'en extension. Cette page explique la notion, son lien avec la densification, la façon de repérer ces terrains et ce que fait le moteur de gisement de notre outil.",
   ctaPrimaryLabel: "Prendre rendez-vous",
   trialCtaLabel: "Essayer sur une parcelle",
   trialNote: "Les scans de prospection sont réservés aux abonnés.",
@@ -130,9 +130,9 @@ export const DENT_CREUSE: MetierPageContent = {
   },
 
   capabilities: {
-    title: "Ce que fait le moteur de gisement de Fonciable",
+    title: "Ce que fait le moteur de gisement de notre outil",
     intro:
-      "Le moteur de prospection de Fonciable ne qualifie pas une parcelle de « dent creuse » : ce mot n'est pas une catégorie de l'outil. Il calcule un potentiel de surface de plancher résiduelle et classe les candidats selon la fiabilité des données.",
+      "Le moteur de prospection de notre outil ne qualifie pas une parcelle de « dent creuse » : ce mot n'est pas une catégorie de l'outil. Il calcule un potentiel de surface de plancher résiduelle et classe les candidats selon la fiabilité des données.",
     items: [
       {
         title: "Potentiel résiduel",
@@ -209,11 +209,11 @@ export const DENT_CREUSE: MetierPageContent = {
     title: "Ce que le repérage ne dit pas",
     intro: "Une liste de candidats est un point de départ, pas un inventaire de terrains disponibles.",
     items: [
-      "Fonciable ne dit pas si une parcelle est une dent creuse au sens d'un PLU ou d'un SCoT : il calcule un potentiel résiduel à partir des règles lues et du bâti recensé.",
+      "Notre outil ne dit pas si une parcelle est une dent creuse au sens d'un PLU ou d'un SCoT : il calcule un potentiel résiduel à partir des règles lues et du bâti recensé.",
       "Un bâtiment absent du RNB peut exister : les parcelles « occupation inconnue » doivent être vérifiées sur place ou sur une vue aérienne récente.",
       "La volonté de vendre du propriétaire, les servitudes de droit privé et l'état du sol ne figurent dans aucune des données utilisées.",
       "Accès, réseaux et règles graphiques peuvent rendre inconstructible un terrain qui paraît libre.",
-      "Fonciable ne délivre ni certificat d'urbanisme, ni autorisation : la constructibilité se confirme auprès de la mairie.",
+      "Notre outil ne délivre ni certificat d'urbanisme, ni autorisation : la constructibilité se confirme auprès de la mairie.",
     ],
   },
 
@@ -231,14 +231,14 @@ export const DENT_CREUSE: MetierPageContent = {
       a: "Parce que cette loi a inscrit dans le code de l'urbanisme la lutte contre l'artificialisation des sols, qui passe notamment par l'optimisation de la densité des espaces déjà urbanisés (art. L101-2-1). Construire dans une dent creuse densifie sans étendre l'enveloppe urbaine ; selon l'occupation actuelle du terrain, l'opération peut néanmoins compter dans la consommation d'espaces naturels, agricoles et forestiers.",
     },
     {
-      q: "Fonciable détecte-t-il les dents creuses ?",
+      q: "L'outil d'analyse parcellaire détecte-t-il les dents creuses ?",
       a: "Pas en tant que telles. Son moteur de prospection repère les parcelles dont la surface de plancher autorisée dépasse la surface existante estimée, et classe à part celles où aucun bâtiment n'est recensé, en « occupation inconnue ». Une partie de ces candidats peut correspondre à des dents creuses ; la vérification sur place reste nécessaire.",
     },
   ],
 
   finalCta: {
     title: "Parlons d'un territoire que vous connaissez",
-    body: "Apportez une commune : nous vous montrerons comment Fonciable fait remonter un potentiel résiduel et signale les données fragiles.",
+    body: "Apportez une commune : nous vous montrerons comment notre outil fait remonter un potentiel résiduel et signale les données fragiles.",
     label: "Prendre rendez-vous",
   },
 };

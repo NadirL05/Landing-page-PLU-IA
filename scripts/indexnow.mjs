@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Soumet les URL du sitemap de fonciable.fr à IndexNow (Bing, Yandex, Seznam,
+ * Soumet les URL du sitemap de plu-ia.agentimpact.fr à IndexNow (Bing, Yandex, Seznam,
  * Naver… ; Google n'utilise pas IndexNow : pour lui, Search Console).
  *
  * À LANCER PAR NADIR, UNE FOIS LA PRODUCTION À JOUR (IMPLEMENTATION_PLAN E7) :
@@ -8,13 +8,13 @@
  *   node scripts/indexnow.mjs             # envoie réellement
  *
  * Options :
- *   --sitemap=<URL ou chemin>  source des URL (défaut : https://fonciable.fr/sitemap.xml) ;
+ *   --sitemap=<URL ou chemin>  source des URL (défaut : https://plu-ia.agentimpact.fr/sitemap.xml) ;
  *                              un chemin local (ex. .next/server/app/sitemap.xml.body)
  *                              permet un essai sans aucun appel réseau avec --dry-run.
  *   --dry-run                  n'envoie rien à IndexNow.
  *
  * La clé est PUBLIQUE par conception (protocole IndexNow) : elle doit être
- * servie telle quelle à https://fonciable.fr/<clé>.txt (fichier public/<clé>.txt).
+ * servie telle quelle à https://plu-ia.agentimpact.fr/<clé>.txt (fichier public/<clé>.txt).
  * Ce n'est pas un secret ; aucune variable d'environnement n'est lue.
  * Aucune dépendance : Node 18+ (fetch natif).
  */
@@ -22,7 +22,7 @@ import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
-const HOST = "fonciable.fr";
+const HOST = "plu-ia.agentimpact.fr";
 const ORIGIN = `https://${HOST}`;
 const KEY = "beffcce7030c7b5a8ce480cf8bf02f16";
 const KEY_LOCATION = `${ORIGIN}/${KEY}.txt`;
@@ -39,7 +39,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 async function readSitemap(source) {
   if (/^https?:\/\//.test(source)) {
-    const response = await fetch(source, { headers: { "user-agent": "fonciable-indexnow-script" } });
+    const response = await fetch(source, { headers: { "user-agent": "agentimpact-indexnow-script" } });
     if (!response.ok) throw new Error(`Sitemap illisible (${response.status}) : ${source}`);
     return response.text();
   }

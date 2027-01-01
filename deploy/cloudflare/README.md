@@ -1,4 +1,4 @@
-# Vitrine Fonciable sur Cloudflare Workers
+# Vitrine « Analyse parcellaire » sur Cloudflare Workers
 
 Cette cible publie la vitrine publique. Les pages et les médias sont exportés depuis Next.js. Le Worker sert les URL publiques, les en-têtes de Next, les redirections tarifaires et le tunnel navigateur Sentry limité au projet déjà configuré. Les vidéos acceptent les requêtes HTTP Range.
 
@@ -16,7 +16,7 @@ Dans un second terminal, lancer `npm run test:worker`. Le test contrôle chaque 
 
 ## Publier pour recette
 
-Après le build, `npm run deploy:worker` publie le Worker **fonciable-vitrine** sur le sous-domaine workers.dev du compte connecté. La configuration ne contient aucun domaine personnalisé. Les réponses workers.dev portent X-Robots-Tag: noindex. Les URL canoniques restent sur https://fonciable.fr.
+Après le build, `npm run deploy:worker` publie le Worker **fonciable-vitrine** (identifiant technique conservé) sur le sous-domaine workers.dev du compte connecté. La configuration ne contient aucun domaine personnalisé. Les réponses workers.dev portent X-Robots-Tag: noindex. Les URL canoniques restent sur https://plu-ia.agentimpact.fr.
 
 Pour Cloudflare Workers Builds, sélectionner la racine du dépôt, la commande de build `npm run build:worker` et la commande de déploiement `npm run deploy:worker`. Les réglages publics d’analytics, s’ils sont utilisés, doivent être identiques à la version de référence au moment du build.
 
